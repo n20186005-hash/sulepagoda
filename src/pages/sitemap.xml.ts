@@ -1,5 +1,7 @@
 import type { APIRoute } from 'astro';
 import { languagesList, buildAlternates } from '../i18n/ui';
+import { siteConfig } from '../config';
+import { topics } from '../lib/topics';
 
 export const prerender = true;
 
@@ -13,14 +15,15 @@ const hreflang: Record<string, string> = {
 };
 
 /**
- * 只收录各语言首页：条款 / 隐私 / Cookie 设置页已标记 noindex，不应出现在 sitemap 中。
- * 每个 URL 附带 xhtml:link 多语言互指，帮助 Google 按用户所在地区匹配对应语种版本。
+ * 收录各语言首页（条款 / 隐私 / Cookie 设置页已 noindex，不收录），
+ * 以及英文长尾专题页。每个 URL 附带 xhtml:link 多语言互指，帮助 Google 按地区匹配。
  */
 export const GET: APIRoute = () => {
   const alts = buildAlternates('');
   const lastmod = new Date().toISOString();
+  const base = siteConfig.baseUrl.replace(/\/+$/, '');
 
-  const urls = languagesList
+  const homeUrls = languagesList
     .map((lang) => {
       const alternates = [
         ...languagesList.map(
@@ -39,9 +42,25 @@ export const GET: APIRoute = () => {
     })
     .join('\n');
 
+  // 专题页目前仅英文版本，hreflang 仅声明 en + x-default。
+  const topicUrls = topics
+    .map((t) => {
+      const loc = `${base}/en/${t.slug}/`;
+      return [
+        '  <url>',
+        `    <loc>${loc}</loc>`,
+        `    <lastmod>${lastmod}</lastmod>`,
+        `    <xhtml:link rel="alternate" hreflang="en" href="${loc}" />`,
+        `    <xhtml:link rel="alternate" hreflang="x-default" href="${loc}" />`,
+        '  </url>',
+      ].join('\n');
+    })
+    .join('\n');
+
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${urls}
+${homeUrls}
+${topicUrls}
 </urlset>
 `;
 

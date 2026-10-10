@@ -22,6 +22,7 @@ import Gallery from '../../components/Gallery.astro';
 import FeaturedQuotes from '../../components/FeaturedQuotes.astro';
 import HiddenRules from '../../components/HiddenRules.astro';
 import Reviews from '../../components/Reviews.astro';
+import TopicLinks from '../../components/TopicLinks.astro';
 import MapEmbed from '../../components/MapEmbed.astro';
 import NightAndNearby from '../../components/NightAndNearby.astro';
 import DeepDive from '../../components/DeepDive.astro';
@@ -35,7 +36,7 @@ export const prerender = false;
 const { lang, messages } = getI18n(Astro.url);
 
 // 仅接受受支持的语言前缀，避免产生重复内容页。
-if (!languagesList.includes(lang)) {
+if (!(languagesList as readonly string[]).includes(lang)) {
   return new Response(null, { status: 404 });
 }
 
@@ -81,6 +82,7 @@ const faqLd = (() => {
   <NightAndNearby />
   <Downloads />
   <FAQ />
+  {lang === 'en' && <TopicLinks />}
   <OutdoorMuseum />
   <Gallery />
   <FeaturedQuotes />

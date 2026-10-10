@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: 'Sule Pagoda',
-  baseUrl: 'https://sulepagoda.org',
+  baseUrl: 'https://www.sulepagoda.org',
   slug: 'sule-pagoda',
   locales: ['zh', 'en', 'my', 'ja', 'ko'] as const,
 };
@@ -44,9 +44,9 @@ export const entityConfig = {
   /** {{POSTAL_CODE}} */
   postalCode: '11141',
   /** {{LATITUDE}} */
-  latitude: 16.7744222,
+  latitude: 16.7833,
   /** {{LONGITUDE}} */
-  longitude: 96.1587556,
+  longitude: 96.1667,
   /** Google Plus Code */
   plusCode: 'Q5F5+WG Yangon, Myanmar (Burma)',
   telephone: '+951371561',
@@ -54,7 +54,7 @@ export const entityConfig = {
   /** {{MAPS_SHARE_URL}} */
   mapsShareUrl: 'https://maps.app.goo.gl/ux28gsEjSyso9gAF9',
   /** {{MAPS_EMBED_SRC}} */
-  mapsEmbedSrc: 'https://www.google.com/maps?q=16.7744222,96.1587556&hl=en&z=17&output=embed',
+  mapsEmbedSrc: 'https://www.google.com/maps?q=16.7833,96.1667&hl=en&z=17&output=embed',
   /** {{NEARBY_LANDMARK_1}} */
   nearbyLandmark1: 'Maha Bandula Park',
   /** {{NEARBY_LANDMARK_2}} */
@@ -74,12 +74,12 @@ export const entityConfig = {
   /** 评分与评价（来源：Google 地图，随最新评价同步更新） */
   rating: {
     value: '4.4',
-    count: 6586,
+    count: 6618,
     best: '5',
     worst: '1',
     sourceName: 'Google Maps',
     sourceUrl: 'https://maps.app.goo.gl/ux28gsEjSyso9gAF9',
-    asOf: '2026-09',
+    asOf: '2026-10',
   },
   openingHours: {
     opens: '04:00',

@@ -1,0 +1,30 @@
+---
+import { topics } from '../lib/topics';
+import { siteConfig } from '../config';
+
+const base = siteConfig.baseUrl.replace(/\/+$/, '');
+---
+
+<section id="topic-links" class="section-padding" style="background: var(--bg-secondary);">
+  <div class="max-w-5xl mx-auto px-4">
+    <div class="max-w-3xl mx-auto text-center mb-10">
+      <h2 class="font-display text-3xl sm:text-4xl font-semibold mb-3" style="color: var(--text-primary);">In-depth guides to Sule Pagoda</h2>
+      <p class="text-base sm:text-lg leading-relaxed" style="color: var(--text-secondary);">
+        Dedicated pages on tickets, opening hours, history, directions, photography and nearby sights — so you can plan every part of your visit.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      {topics.map((t) => (
+        <a
+          href={`${base}/en/${t.slug}/`}
+          class="block rounded-3xl p-6 border h-full transition hover:shadow-md"
+          style="background: var(--card-bg); border-color: var(--border-color);"
+        >
+          <p class="font-display text-lg font-semibold mb-2" style="color: var(--text-primary);">{t.h1}</p>
+          <p class="text-sm leading-relaxed" style="color: var(--text-secondary);">{t.description}</p>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>

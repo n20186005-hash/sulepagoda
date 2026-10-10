@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TopicPage from '../../components/TopicPage.astro';
+import { topics } from '../../lib/topics';
+import { siteConfig } from '../../config';
+
+// 专题页为静态预渲染（无实时数据），仅英文版本存在。
+export const prerender = true;
+
+export function getStaticPaths() {
+  return topics.map((topic) => ({
+    params: { topic: topic.slug },
+    props: { topic },
+  }));
+}
+
+const { topic } = Astro.props;
+const base = siteConfig.baseUrl.replace(/\/+$/, '');
+const selfUrl = `${base}/en/${topic.slug}/`;
+// 仅英文存在：hreflang 声明 en + x-default，避免指向尚未创建的语种页面。
+const alternates = { en: selfUrl, xDefault: selfUrl };
+---
+
+<BaseLayout
+  title={topic.title}
+  description={topic.description}
+  entityLd={false}
+  alternates={alternates}
+>
+  <TopicPage topic={topic} />
+</BaseLayout>

@@ -14,20 +14,25 @@ interface Props {
   robots?: string;
   /** 是否输出景点实体结构化数据；非景点主题页应关闭，避免实体信号与页面主题冲突 */
   entityLd?: boolean;
+  /**
+   * 自定义 hreflang / canonical 映射。专题页（仅部分语种存在）传入仅含实际可用语种的映射，
+   * 避免 hreflang 指向尚未创建的页面。缺省时按 path 由 buildAlternates 推导全部语种。
+   */
+  alternates?: Record<string, string>;
 }
 
-const { title, description, path = '', robots, entityLd = true } = Astro.props;
+const { title, description, path = '', robots, entityLd = true, alternates } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const htmlLang = htmlLangAttr(lang);
-const alts = buildAlternates(path);
-const canonical = alts[lang] ?? alts.zh;
+const alts = alternates ?? buildAlternates(path);
+const canonical = (alts[lang] ?? alts.en ?? alts[Object.keys(alts)[0]]) as string;
 const { messages } = getI18n(Astro.url);
 const attractionName = messages.header?.siteName ?? messages.footer?.siteName ?? messages.meta.title;
 
 // hreflang 值与 <html lang> 保持一致（zh → zh-CN），便于 Google 按语种精确匹配
-const hreflangLinks = siteConfig.locales.map((code) => ({
-  code: htmlLangAttr(code),
-  href: alts[code],
+const hreflangLinks = Object.entries(alts).map(([code, href]) => ({
+  code: code === 'xDefault' ? 'x-default' : htmlLangAttr(code),
+  href,
 }));
 
 // 站点与实体绑定（见 src/config.ts 变量表）

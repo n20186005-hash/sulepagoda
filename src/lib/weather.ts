@@ -12,13 +12,13 @@
  * 按「出行穿搭 / 游玩安排 / 随身物品」三类输出，风险项单独置顶。
  */
 
-const LATITUDE = 16.7744222;
-const LONGITUDE = 96.1587556;
+const LATITUDE = 16.7833;
+const LONGITUDE = 96.1667;
 const TIMEZONE = 'Asia/Yangon';
 
 const MEMORY_TTL_MS = 10 * 60 * 1000;
 const EDGE_TTL_SECONDS = 30 * 60;
-const CACHE_KEY = 'https://sulepagoda.org/__internal/weather/v2';
+const CACHE_KEY = 'https://www.sulepagoda.org/__internal/weather/v2';
 
 export interface CurrentConditions {
   temperature: number;
