@@ -22,7 +22,7 @@ export function nearbyAlternates(path = '') {
 }
 
 export function mapFor(place: NearbyPlace) {
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.en}, ${place.address}, Yangon, Myanmar`)}`;
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQuery(place))}`;
 }
 
 export function placeImage(place: NearbyPlace) {
@@ -178,4 +178,26 @@ export function visitDetails(place: NearbyPlace, lang: NearbyLanguage) {
   const venue = venueDetails[place.slug];
   const [hours, admission] = venue?.notes[lang] ?? [generalHours, generalAdmission];
   return { hours, admission, photos, source: venue?.source };
+}
+
+export function mapQuery(place: NearbyPlace) {
+  return `${place.en}, ${place.address}, Yangon, Myanmar`;
+}
+
+const outsideDowntown = new Set([
+  'shwedagon-pagoda', 'maha-wizaya-pagoda', 'chaukhtatgyi-buddha-temple',
+  'ngahtatgyi-buddha-temple', 'kaba-aye-pagoda', 'national-museum-yangon',
+  'kandawgyi-lake', 'karaweik-palace', 'yangon-zoological-gardens',
+  'peoples-square-park', 'inya-lake', 'national-theatre-yangon',
+]);
+
+export function routeFromSule(place: NearbyPlace) {
+  const mode = outsideDowntown.has(place.slug) ? 'driving' : 'walking';
+  const params = new URLSearchParams({
+    api: '1',
+    origin: 'Sule Pagoda, Yangon, Myanmar',
+    destination: mapQuery(place),
+    travelmode: mode,
+  });
+  return { url: `https://www.google.com/maps/dir/?${params}`, mode };
 }

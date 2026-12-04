@@ -1,0 +1,16 @@
+{
+  "the-secretariat": {
+    "path": "/nearby/the-secretariat-detail.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:2016_Rangun%2C_Budynek_Sekretariatu_%28Budynek_Ministr%C3%B3w%29_%2803%29.jpg",
+    "credit": "Marcin Konsek",
+    "width": 960,
+    "height": 540
+  },
+  "yangon-city-hall": {
+    "path": "/nearby/yangon-city-hall-detail.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Yangon%2C_Yangon_City_Hall%2C_Myanmar.jpg",
+    "credit": "Vyacheslav Argenberg",
+    "width": 933,
+    "height": 700
+  }
+}

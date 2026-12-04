@@ -1,0 +1,802 @@
+{
+  "yangon-city-hall": {
+    "en": {
+      "history": "Completed in 1936, the building paired a formal municipal frontage with Burmese roof forms. Look below the tiered roofs for peacock, lotus and guardian motifs, then compare the roof profile with Central Station, also designed by Sithu U Tin.",
+      "photoTip": "From the Maha Bandula Park side, line up the middle roof tower with the entrance below it. Step off the centerline for a second frame that shows the depth of the projecting wings.",
+      "stewardship": "The Yangon City Development Committee (YCDC) uses City Hall as its municipal offices. Plan this stop around the public frontage."
+    },
+    "zh": {
+      "history": "市政厅于1936年落成，把对称的市政办公立面与缅式多层屋顶组合起来。抬头找孔雀、莲花和护卫兽装饰，再与同由悉都吴丁设计的中央火车站对照。",
+      "photoTip": "从班杜拉公园一侧将正门和中央屋塔对齐，再偏离中轴拍一张，带出两翼向前伸出的层次。",
+      "stewardship": "仰光市发展委员会（YCDC）在市政厅办公。游览从公开街面看建筑外观。"
+    },
+    "my": {
+      "history": "၁၉၃၆ ခုနှစ်တွင် ပြီးစီးခဲ့သော မြို့တော်ခန်းမတွင် အချိုးညီရုံးမျက်နှာစာနှင့် မြန်မာ့ပြာသာဒ်တို့ ပေါင်းစပ်ထားသည်။ ဒေါင်း၊ ကြာပန်းနှင့် အစောင့်ရုပ်များကို ရှာကြည့်ပြီး ဦးတင် ဒီဇိုင်းဆွဲသည့် ဘူတာကြီးနှင့် ယှဉ်ကြည့်ပါ။",
+      "photoTip": "မဟာဗန္ဓုလပန်းခြံဘက်မှ အလယ်ပြာသာဒ်နှင့် ဝင်ပေါက်ကို တစ်တန်းတည်းထား၍ ရိုက်ပါ။ ဘေးသို့ရွှေ့ပြီး အဆောင်နှစ်ဖက်၏ အနက်ကို ဖမ်းပါ။",
+      "stewardship": "ရန်ကုန်မြို့တော်စည်ပင်သာယာရေးကော်မတီသည် ဤအဆောက်အအုံကို မြို့တော်ရုံးအဖြစ် အသုံးပြုသည်။ အများသုံးလမ်းမှ အပြင်ကို ကြည့်ပါ။"
+    },
+    "ja": {
+      "history": "1936年に完成した庁舎は、整然とした正面にミャンマー式の多層屋根を載せています。クジャクやハスの装飾にも注目し、同じ設計者の中央駅と見比べましょう。",
+      "photoTip": "公園側で中央の屋根と玄関を重ね、少し横にずれて両翼の奥行きも写します。",
+      "stewardship": "ヤンゴン市開発委員会は市役所として使用しています。外観は公共の歩道から見学します。"
+    },
+    "ko": {
+      "history": "1936년 완공된 청사는 대칭 정면과 미얀마식 다층 지붕을 결합했습니다. 공작과 연꽃 장식을 찾은 뒤 같은 건축가의 중앙역과 비교해 보세요.",
+      "photoTip": "공원에서 중앙 지붕과 입구를 맞춰 찍고, 옆으로 이동해 양쪽 날개의 깊이를 담으세요.",
+      "stewardship": "양곤시개발위원회가 시청을 행정 사무실로 사용합니다. 외관은 공공 보도에서 관람하세요."
+    },
+    "managementSource": "https://travelyangon.com/heritage-buildings-and-historical-legacy-of-yangon/"
+  },
+  "maha-bandula-park": {
+    "en": {
+      "history": "The park is a useful starting point for reading the old civic district. The Independence Monument commemorates independence in 1948, while the buildings around the lawn show how the colonial street grid was later reused for municipal and public life.",
+      "photoTip": "At the end of a garden path, use the obelisk as a vertical foreground feature and leave room for the court clock tower or City Hall roof along one edge.",
+      "stewardship": "Yangon City Development Committee oversees municipal work in the park, including water management at the site."
+    },
+    "zh": {
+      "history": "这里适合先读懂仰光老市政区。独立纪念碑纪念1948年独立，草地四周的公共建筑则展示了殖民时期的街道格局如何延续至今天。",
+      "photoTip": "从园路尽头取景，将方尖碑放在前景一侧，另一侧留给法院钟楼或市政厅屋顶。",
+      "stewardship": "仰光市发展委员会负责园内的市政维护事务，包括园区水务工程。"
+    },
+    "my": {
+      "history": "လွတ်လပ်ရေးကျောက်တိုင်သည် ၁၉၄၈ ခုနှစ် လွတ်လပ်ရေးကို အထိမ်းအမှတ်ပြုသည်။ မြက်ခင်းပတ်လည် အဆောက်အအုံများက ကိုလိုနီခေတ်လမ်းကွက်တွင် မြို့ပြအသုံးပြုပုံကို ပြသည်။",
+      "photoTip": "ဥယျာဉ်လမ်းအဆုံးမှ ကျောက်တိုင်ကို ရှေ့တစ်ဖက်တွင်ထားပြီး နာရီစင် သို့မဟုတ် မြို့တော်ခန်းမခေါင်မိုးကို ဘေးတွင် ထည့်ရိုက်ပါ။",
+      "stewardship": "ဥယျာဉ်အတွင်း ရေစီမံရေးအပါအဝင် စည်ပင်လုပ်ငန်းများကို ရန်ကုန်မြို့တော်စည်ပင်သာယာရေးကော်မတီ ကြီးကြပ်သည်။"
+    },
+    "ja": {
+      "history": "独立記念塔は1948年の独立を記念します。芝生を囲む公共建築から、植民地期の街路が現在の行政や市民生活にも使われていることが分かります。",
+      "photoTip": "園路の端から記念塔を手前の片側に置き、旧法院の時計塔か市庁舎の屋根を反対側に入れます。",
+      "stewardship": "園内の水管理を含む市の維持事業はヤンゴン市開発委員会が担当します。"
+    },
+    "ko": {
+      "history": "독립기념탑은 1948년의 독립을 기립니다. 잔디밭을 둘러싼 공공 건물에서 식민지기 가로망이 오늘날 시민 생활에 이어지는 모습을 볼 수 있습니다.",
+      "photoTip": "산책로 끝에서 기념탑을 화면 한쪽 앞에 두고 법원 시계탑이나 시청 지붕을 반대편에 담으세요.",
+      "stewardship": "양곤시개발위원회가 공원의 물 관리 등 시정 유지 업무를 맡습니다."
+    },
+    "managementSource": "https://www.moi.gov.mm/moi%3Aeng/news/13574"
+  },
+  "high-court-building": {
+    "en": {
+      "history": "Built between 1905 and 1911, the former court housed successive high judicial bodies. At the park-side elevation, paired windows and bands of pale trim break up the red masonry, while the tower gives the block a clear landmark.",
+      "photoTip": "Use the park path to frame the clock tower above the trees, then compare the composition from the Pansodan Street corner. Keep the entrances clear.",
+      "stewardship": "The Union judiciary and Ministry of Construction have overseen restoration planning in coordination with the Department of Archaeology and National Museum. See the building from the adjacent public streets."
+    },
+    "zh": {
+      "history": "旧法院建于1905至1911年，先后由不同的高级司法机关使用。从公园望去，成对窗洞和浅色石饰将长段红砖立面分成几个部分，钟楼标出街区转角。",
+      "photoTip": "在公园步道把钟楼放到树冠上方，再到班梭丹街角试拍侧立面，给出入口留出空间。",
+      "stewardship": "联邦司法机构与建设部参与修缮安排，并与考古及国家博物馆部门协调。游客可从相邻的公共街道观赏外观。"
+    },
+    "my": {
+      "history": "၁၉၀၅ မှ ၁၉၁၁ ခုနှစ်အတွင်း တည်ဆောက်ခဲ့ပြီး အဆင့်မြင့်တရားရုံးများ အဆက်ဆက် အသုံးပြုခဲ့သည်။ ပန်းခြံဘက်မျက်နှာစာ၌ ပြတင်းပေါက်အတွဲများနှင့် ကျောက်အရောင်ဖျော့အနားများက အုတ်နီနံရံကို အပိုင်းခွဲထားသည်။",
+      "photoTip": "ပန်းခြံလမ်းမှ သစ်ပင်အပေါ် နာရီစင်ကို ထည့်ရိုက်ပြီး ပန်းဆိုးတန်းထောင့်မှ ဘေးမျက်နှာစာကို ကြည့်ပါ။",
+      "stewardship": "တရားစီရင်ရေးအဖွဲ့နှင့် ဆောက်လုပ်ရေးဝန်ကြီးဌာနတို့သည် ရှေးဟောင်းသုတေသနနှင့် အမျိုးသားပြတိုက်ဦးစီးဌာနနှင့် ညှိနှိုင်း၍ ပြုပြင်ရေးကို ကြီးကြပ်သည်။ အများသုံးလမ်းမှ ကြည့်ပါ။"
+    },
+    "ja": {
+      "history": "1905年から1911年に建てられ、歴代の上級裁判機関が使った建物です。公園側から窓の対と明色の石帯、赤れんがとの組み合わせを観察します。",
+      "photoTip": "園路から木立の上の時計塔を撮り、次にパンソーダン通りの角から側面を見ます。",
+      "stewardship": "連邦の司法機関と建設省が考古・国立博物館局と連携して修復計画を進めています。外観は周囲の公道から見学します。"
+    },
+    "ko": {
+      "history": "1905년부터 1911년까지 건설되어 여러 상급 사법 기관이 사용했습니다. 공원 쪽에서 한 쌍씩 놓인 창과 밝은 석재 띠가 붉은 벽을 나누는 방식을 살펴보세요.",
+      "photoTip": "공원 산책로에서 나무 위로 솟은 시계탑을 담고 판소단 스트리트 모퉁이에서 측면을 보세요.",
+      "stewardship": "연방 사법 기관과 건설부가 고고학·국립박물관 부서와 협력해 복원 계획을 맡았습니다. 인근 공공 도로에서 외관을 살펴보세요."
+    },
+    "managementSource": "https://www.moi.gov.mm/nlm/file-download/download/public/4383#page=4"
+  },
+  "the-secretariat": {
+    "en": {
+      "history": "Work on the former colonial administrative complex began in 1889. A guided visit puts the broad courtyard, deep verandas and south wing iron stairs in context and explains the building’s role in the transition to independence.",
+      "photoTip": "Start with an exterior corner frame at Thein Phyu Road. From a permitted courtyard position, include a stretch of arcade to show the scale. Follow the venue’s camera rules.",
+      "stewardship": "The Secretariat Conservation Group oversees conservation at the site. The venue organizes public access and guided heritage visits through its designated entrances."
+    },
+    "zh": {
+      "history": "旧行政建筑群于1889年动工。参加导览，可以把宽阔庭院、深长外廊和南翼铁楼梯放进同一段参观路线，理解这里与缅甸独立进程的关系。",
+      "photoTip": "先从登漂路街角拍外观，再在庭院允许停留的位置取一段连拱廊。拍摄设备按场馆规定使用。",
+      "stewardship": "秘书处保护小组负责遗址的保护与修缮。公共参观和历史导览由场馆通过指定入口安排。"
+    },
+    "my": {
+      "history": "ကိုလိုနီအုပ်ချုပ်ရေး အဆောက်အအုံကို ၁၈၈၉ ခုနှစ်တွင် စတင်တည်ဆောက်ခဲ့သည်။ လမ်းညွှန်နှင့်အတူ ခြံဝင်း၊ ဝရန်တာရှည်များနှင့် တောင်ဆောင်သံလှေကားကို ကြည့်လျှင် လွတ်လပ်ရေးကာလနှင့် ဆက်စပ်ပုံကို သိရသည်။",
+      "photoTip": "သိမ်ဖြူလမ်းထောင့်မှ အပြင်ပိုင်းကို စရိုက်ပါ။ ခြံဝင်းအတွင်း ခွင့်ပြုနေရာမှ မုခ်တန်းကို ထည့်ရိုက်ပါ။",
+      "stewardship": "ဝန်ကြီးများရုံး ထိန်းသိမ်းရေးအဖွဲ့က ပြုပြင်ထိန်းသိမ်းသည်။ သတ်မှတ်တံခါးများမှ ဧည့်ဝင်ခွင့်နှင့် လမ်းညွှန်ခရီးစဉ် စီစဉ်သည်။"
+    },
+    "ja": {
+      "history": "1889年に旧政庁の建設が始まりました。ガイドツアーでは広い中庭、深いベランダ、南棟の鉄製階段を見ながら独立期の歴史をたどれます。",
+      "photoTip": "テインピュー通りの角から外観を撮り、中庭では許可された位置からアーケードの一部を写します。",
+      "stewardship": "旧政庁保存グループが保全を担当します。一般見学と歴史ツアーは指定された入口で案内されます。"
+    },
+    "ko": {
+      "history": "옛 식민 행정 단지는 1889년에 공사를 시작했습니다. 안내 관람에서는 넓은 안뜰과 깊은 베란다, 남쪽 동의 철제 계단을 보며 독립기의 역사를 짚어볼 수 있습니다.",
+      "photoTip": "테인퓨 로드 모퉁이에서 외관을 찍고 허용된 안뜰 위치에서 아케이드 일부를 담으세요.",
+      "stewardship": "옛 청사 보존 그룹이 보존을 담당합니다. 지정 출입구에서 일반 관람과 역사 안내를 진행합니다."
+    },
+    "managementSource": "https://thesecretariatyangon.com/visitors-info/"
+  },
+  "bogyoke-aung-san-market": {
+    "en": {
+      "history": "Opened in 1926 as Scott Market, the complex still expresses its original purpose in the covered passages. Look back from a junction to see how the main aisle serves as a spine for shorter trading lanes.",
+      "photoTip": "Photograph the main façade from a clear stretch of public pavement on Bogyoke Aung San Road. Indoors, keep the center aisle open and ask stallholders before photographing their work.",
+      "stewardship": "Yangon City Development Committee oversees municipal market improvements. Individual traders set their own hours within the market."
+    },
+    "zh": {
+      "history": "市场1926年以斯科特市场之名开业。有顶通道延续了最初的商业布局。走到交叉口回望，主通道连着向两侧展开的短巷，很容易辨认方向。",
+      "photoTip": "从昂山路有空间停留的人行道拍入口立面。到室内把主通道让给行人，拍店主或商品前先询问。",
+      "stewardship": "仰光市发展委员会负责市场的市政改造。场内各摊商自行安排营业时间。"
+    },
+    "my": {
+      "history": "၁၉၂၆ ခုနှစ်တွင် စကော့ဈေးအဖြစ် ဖွင့်ခဲ့သည်။ အမိုးပါလမ်းကြားဆုံရာမှ ပြန်ကြည့်လျှင် ပင်မလမ်းက ဆိုင်လမ်းတိုများကို ချိတ်ထားပုံ မြင်ရသည်။",
+      "photoTip": "ဗိုလ်ချုပ်အောင်ဆန်းလမ်း လူသွားလမ်းမှ မျက်နှာစာကို ရိုက်ပါ။ အတွင်း၌ လမ်းဖယ်ပေးပြီး ဆိုင်ရှင်ကို မေးပါ။",
+      "stewardship": "ဈေးပြုပြင်ရေးကို ရန်ကုန်မြို့တော်စည်ပင်သာယာရေးကော်မတီ ကြီးကြပ်ပြီး ဆိုင်များက မိမိတို့ဖွင့်ချိန် သတ်မှတ်သည်။"
+    },
+    "ja": {
+      "history": "1926年にスコット市場として開場しました。屋根付き通路の交差点から振り返ると、主通路を軸に短い商店街が伸びる構成が分かります。",
+      "photoTip": "ボージョー・アウンサン通りの空いた歩道から正面を撮ります。店や商品を写す前に店主に聞きましょう。",
+      "stewardship": "ヤンゴン市開発委員会が市場の施設整備を担当し、各店が個別に営業時間を定めています。"
+    },
+    "ko": {
+      "history": "1926년 스콧 시장으로 문을 열었습니다. 지붕 있는 통로 교차점에서 돌아보면 주 통로에 짧은 상점 골목이 연결되는 구조가 보입니다.",
+      "photoTip": "보족 아웅산 로드의 여유 있는 보도에서 정면을 찍으세요. 실내에서는 통로를 비우고 진열을 찍기 전에 물어보세요.",
+      "stewardship": "양곤시개발위원회가 시장 시설 개선을 맡으며 개별 점포의 영업 시간은 점포마다 다릅니다."
+    },
+    "managementSource": "https://www.mdn.gov.mm/en/market-facilities-be-upgraded-yangon-almost-immediately"
+  },
+  "yangon-central-station": {
+    "en": {
+      "history": "The previous station was destroyed during World War II. The replacement, opened in 1954, gave the railway a conspicuous Burmese roofline: look for the way the tiered central hall rises above the lower passenger wings.",
+      "photoTip": "Use the public forecourt to fit both wings in the frame and keep back from vehicle lanes. A tighter second frame can isolate the central roof and the entrance sign."
+    },
+    "zh": {
+      "history": "旧站在二战中被毁，现站于1954年启用。站前最显眼的是缅式多层屋顶，中央大厅高出两侧的旅客用房。",
+      "photoTip": "在公共站前广场拍下两翼，避开车道。再用近景记录中央屋顶与入口站名。"
+    },
+    "my": {
+      "history": "ဒုတိယကမ္ဘာစစ်အတွင်း ဘူတာဟောင်း ပျက်စီးခဲ့ပြီး ဘူတာသစ်ကို ၁၉၅၄ တွင် ဖွင့်ခဲ့သည်။ အလယ်ခန်းမ၏ ပြာသာဒ်က ဘေးဆောင်များထက် မြင့်သည်။",
+      "photoTip": "ဘူတာရှေ့ လူသွားနေရာမှ အဆောင်နှစ်ဖက်လုံးကို ထည့်ရိုက်ပါ။ နောက်တစ်ပုံတွင် ခေါင်မိုးနှင့် ဘူတာဆိုင်းဘုတ်ကို ထည့်ပါ။"
+    },
+    "ja": {
+      "history": "旧駅は第二次大戦で失われ、現在の駅は1954年に開業しました。中央ホールの多層屋根が左右の旅客棟より高い点に注目します。",
+      "photoTip": "駅前広場から車道に入らず両翼を収め、次に中央屋根と駅名を切り取ります。"
+    },
+    "ko": {
+      "history": "옛 역은 제2차 세계대전 때 파괴됐고 현재 역은 1954년 문을 열었습니다. 중앙 홀의 다층 지붕이 양쪽 여객 동보다 높은 점을 보세요.",
+      "photoTip": "차도를 피해 역 앞 광장에서 양쪽 동을 담고, 중앙 지붕과 역명 표지판을 가까이 찍으세요."
+    }
+  },
+  "holy-trinity-cathedral": {
+    "en": {
+      "history": "The Anglican cathedral brings Gothic Revival details to a busy retail street. Compare the narrow pointed openings with the wider market entrances nearby to see how a church and trading hall address the same street differently.",
+      "photoTip": "Find a legal crossing and use the opposite pavement for the tower and pointed windows in one frame. From the gate, a closer frame picks out the brickwork."
+    },
+    "zh": {
+      "history": "圣公会座堂把哥特复兴式细部带到昂山路。可以把教堂狭长的尖拱窗与附近市场宽阔的入口对照，看看两种建筑怎样面向同一条街。",
+      "photoTip": "从合适的位置过街，在对侧人行道把塔楼和尖拱窗一并拍下；在门外再近看砖砌细部。"
+    },
+    "my": {
+      "history": "ဤအင်္ဂလီကန် ဘုရားကျောင်း၏ ချွန်မုခ်များတွင် Gothic Revival ဟန်ကို မြင်ရသည်။ အနီးရှိ ဈေးဝင်ပေါက်ကျယ်များနှင့် ယှဉ်ကြည့်ပါ။",
+      "photoTip": "သတ်မှတ်လမ်းကူးရာမှ ကူးပြီး တစ်ဖက်လူသွားလမ်းမှ မျှော်စင်နှင့် ချွန်ပြတင်းများကို ရိုက်ပါ။"
+    },
+    "ja": {
+      "history": "英国国教会系の大聖堂にはゴシック・リバイバルの特徴が見えます。細長い尖頭窓を近くの市場の幅広い入口と比べます。",
+      "photoTip": "横断歩道を使い、向かいの歩道から塔と尖頭窓を一枚に収めます。"
+    },
+    "ko": {
+      "history": "성공회 대성당에는 고딕 리바이벌 양식이 보입니다. 좁고 긴 첨두창을 인근 시장의 넓은 입구와 비교해 보세요.",
+      "photoTip": "횡단보도를 건너 맞은편 보도에서 탑과 첨두창을 한 화면에 담으세요."
+    }
+  },
+  "st-marys-cathedral": {
+    "en": {
+      "history": "The Catholic cathedral took shape around the turn of the twentieth century. Paired spires above patterned masonry mark the street front; a sequence of arches leads the eye down the nave when the interior is open.",
+      "photoTip": "Stand back along Bo Aung Kyaw Street for the paired towers, then frame the entrance arch at an angle to capture the brick pattern."
+    },
+    "zh": {
+      "history": "教堂在20世纪之交逐渐成形。双尖塔和有纹样的砖墙标出正面，开放参观时则可以沿连续拱券看向中殿深处。",
+      "photoTip": "在波昂觉街退后取双塔全景，再斜向拍入口拱券，带出砖墙上的纹样。"
+    },
+    "my": {
+      "history": "၂၀ ရာစုအကူးတွင် ဤကက်သလစ်ဘုရားကျောင်း ပေါ်ပေါက်လာသည်။ အုတ်ပုံဖော်နံရံအပေါ် အမွှာမျှော်စင်များ ရှိပြီး အတွင်း၌ ဆက်တိုက်မုခ်များက ခန်းမအဆုံးဘက်ကို ဦးတည်သည်။",
+      "photoTip": "ဗိုလ်အောင်ကျော်လမ်းမှ နောက်ဆုတ်၍ မျှော်စင်နှစ်ခုကို ရိုက်ပြီး မုခ်၏ အုတ်ပုံစံကို စောင်းရိုက်ပါ။"
+    },
+    "ja": {
+      "history": "20世紀への変わり目に形づくられたカトリック大聖堂です。正面には双塔と模様のあるれんが積み、内部には身廊を導くアーチが並びます。",
+      "photoTip": "ボーアウンチョー通りで双塔全体を撮ってから、入口を斜めから見てれんが模様を写します。"
+    },
+    "ko": {
+      "history": "20세기 전환기에 모습을 갖춘 가톨릭 대성당입니다. 정면에는 쌍첨탑과 무늬 벽돌이, 실내에는 본당 깊숙이 이어지는 아치가 보입니다.",
+      "photoTip": "보 아웅 쪼 스트리트에서 뒤로 물러나 쌍탑을 담고, 입구 아치를 비스듬히 찍어 벽돌 무늬를 살리세요."
+    }
+  },
+  "musmeah-yeshua-synagogue": {
+    "en": {
+      "history": "The late nineteenth-century synagogue reflects the Baghdadi Jewish community that settled in trading-era Yangon. Inside, the reading platform is central to the arrangement, with seating and the upper gallery set around the prayer space.",
+      "photoTip": "From 26th Street, include the entrance sign and its narrow street context. With permission inside, look along the central aisle toward the ark.",
+      "stewardship": "The Samuels family has served as caretaker for this synagogue. Coordinate entry with the synagogue before planning an interior visit."
+    },
+    "zh": {
+      "history": "这座19世纪末的会堂见证了巴格达犹太社群在贸易兴盛时期定居仰光。入内后可以读懂空间的中心，读经台位于主要祈祷空间，座席和上层廊座围绕它展开。",
+      "photoTip": "从26街拍入口标识及周围窄街。获准室内拍摄时，从中轴通道朝经柜方向构图。",
+      "stewardship": "会堂长期由塞缪尔斯家族照料。计划入内参观时，可提前向会堂安排访客时段。"
+    },
+    "my": {
+      "history": "၁၉ ရာစုနှောင်းပိုင်း ဘုရားကျောင်းသည် ကုန်သွယ်ရေးခေတ် ရန်ကုန်တွင် အခြေချခဲ့သော ဘဂ္ဂဒက်အနွယ် ဂျူးအသိုက်အဝန်းကို ပြသည်။ ဆုတောင်းခန်းအလယ်တွင် ကျမ်းစာဖတ်စင်ရှိသည်။",
+      "photoTip": "၂၆ လမ်းမှ အဝင်ဆိုင်းဘုတ်နှင့် လမ်းကျဉ်းကို တွဲရိုက်ပါ။ ခွင့်ရလျှင် အလယ်လမ်းမှ ကျမ်းစာထည့်ရာဘက် ရိုက်ပါ။",
+      "stewardship": "ဂျူးဘုရားကျောင်းကို ဆမ်မြူရယ်မိသားစု ထိန်းသိမ်းလာခဲ့သည်။ အတွင်းဝင်မည်ဆိုလျှင် ဘုရားကျောင်းနှင့် ကြိုတင်ညှိနှိုင်းပါ။"
+    },
+    "ja": {
+      "history": "19世紀末の会堂は、交易都市ヤンゴンに定住したバグダード系ユダヤ人の歴史を伝えます。中央の朗読台を囲んで座席と上階の回廊があります。",
+      "photoTip": "26番通りから看板と狭い通りを一緒に写し、館内では許可を得て中央通路から聖櫃を望みます。",
+      "stewardship": "サミュエルズ家が会堂を代々世話してきました。内部を見たいときは会堂に事前に問い合わせます。"
+    },
+    "ko": {
+      "history": "19세기 말 회당은 무역 도시 양곤에 정착한 바그다드계 유대인의 역사를 전합니다. 중앙 낭독대 주위에 좌석과 위층 회랑이 놓여 있습니다.",
+      "photoTip": "26번가에서 입구 표지와 좁은 거리 풍경을 함께 담고, 실내에서는 허락을 받아 중앙 통로에서 성궤 방향을 찍으세요.",
+      "stewardship": "새뮤얼스 가족이 회당을 돌봐 왔습니다. 내부 관람은 회당에 미리 문의하세요."
+    },
+    "managementSource": "https://www.lonelyplanet.com/points-of-interest/musmeah-yeshua-synagogue/1368213"
+  },
+  "kheng-hock-keong": {
+    "en": {
+      "history": "The Hokkien community’s temple near the old port honors Mazu, traditionally invoked by seafarers. Compare the bright roof ridge with the darker timber and red entrance columns to see how different materials organize the façade.",
+      "photoTip": "Fit the decorated ridge and the street entrance in a frame from the public frontage. Step aside from worshippers for a separate close view of the roof figures.",
+      "stewardship": "Yangon’s Hokkien community maintains the temple. The gate leads into a working place of worship, so give ceremonies and offerings room."
+    },
+    "zh": {
+      "history": "旧港口附近的这座福建社群庙宇供奉航海者敬奉的妈祖。鲜亮的屋脊、较深的木构与红柱形成清楚的层次。",
+      "photoTip": "从临街公开位置先把屋脊与入口同框，再避开进出信众，从侧面拍屋顶装饰。",
+      "stewardship": "庆福宫由仰光福建社群维护，仍是日常礼拜场所。入庙参观时给祭祀和供奉活动留出空间。"
+    },
+    "my": {
+      "history": "ဆိပ်ကမ်းဟောင်းနားရှိ ဟော့ကိန်းဘုရားကျောင်းတွင် သင်္ဘောသားများ ကိုးကွယ်သော မာဇူးကို ကိုးကွယ်သည်။ အရောင်တောက်ခေါင်မိုး၊ သစ်သားနှင့် အနီတိုင်များကို ယှဉ်ကြည့်ပါ။",
+      "photoTip": "လမ်းဘက်မှ ခေါင်မိုးနှင့် မုခ်ကို တွဲရိုက်ပါ။ ဝတ်ပြုသူများကို လမ်းဖယ်ပေးပြီး ဘေးမှ ခေါင်မိုးရုပ်များကို ရိုက်ပါ။",
+      "stewardship": "ရန်ကုန် ဟော့ကိန်းအသိုက်အဝန်းက ဘုရားကျောင်းကို ထိန်းသိမ်းသည်။ ဝတ်ပြုပွဲနှင့် ပူဇော်မှုများကို နေရာပေးပါ။"
+    },
+    "ja": {
+      "history": "旧港近くの福建系の廟は航海者が信仰した媽祖を祀ります。鮮やかな棟飾り、色の濃い木材、赤い柱が正面に奥行きを作ります。",
+      "photoTip": "公道から屋根の飾りと門を一枚に収め、参拝者の動線を避けて横から屋根飾りを撮ります。",
+      "stewardship": "ヤンゴンの福建系コミュニティが廟を維持します。儀式や供物を捧げる人の通路を空けましょう。"
+    },
+    "ko": {
+      "history": "옛 항구 가까이의 푸젠계 사원은 항해자들이 섬기던 마조를 모십니다. 화려한 용마루와 짙은 목재, 붉은 입구 기둥을 비교해 보세요.",
+      "photoTip": "공공 보도에서 지붕 장식과 입구를 함께 담고 참배객을 비켜 옆에서 지붕 조각을 찍으세요.",
+      "stewardship": "양곤 푸젠계 공동체가 사원을 유지합니다. 의식과 봉헌이 진행될 때는 충분한 공간을 비워 주세요."
+    },
+    "managementSource": "https://travelyangon.com/kheng-hock-keong-temple/"
+  },
+  "guanyin-gumiao": {
+    "en": {
+      "history": "The temple preserves the Cantonese side of Chinatown’s religious heritage. Its corner setting keeps the ridge ornaments visible above street activity, while the threshold separates the busy market pavement from the offering area.",
+      "photoTip": "Stand on the Latha Street side where the pavement allows a pause. Frame the green and gold roof above the shops and leave the entrance unobstructed.",
+      "stewardship": "The temple’s management committee organizes its activities alongside the local Cantonese community. Plan a short visit around ongoing worship."
+    },
+    "zh": {
+      "history": "古庙保留了唐人街粤籍社群的信仰传统。转角位置使装饰屋脊能从摊档上方露出，跨过门槛便从繁忙街面进入供奉空间。",
+      "photoTip": "在拉达街一侧找可停留的位置，把店铺上方的绿金屋顶拍入画面，避免占住门口。",
+      "stewardship": "观音古庙的管理委员会与当地粤籍社群共同参与庙务活动。参观以现场的日常礼拜动线为先。"
+    },
+    "my": {
+      "history": "တရုတ်တန်း ကန်တုံနွယ် ရပ်ရွာ၏ ဘာသာရေးအမွေအနှစ်ကို ဤကျောင်းက ထိန်းထားသည်။ လမ်းထောင့်တွင် ဆိုင်တန်းအပေါ် ခေါင်မိုးအလှများကို မြင်နိုင်သည်။",
+      "photoTip": "လသာလမ်းဘက် ရပ်နိုင်ရာမှ ဆိုင်အပေါ်က အစိမ်းနှင့် ရွှေရောင်ခေါင်မိုးကို ရိုက်ပါ။ အဝင်လမ်းကို ဖွင့်ထားပါ။",
+      "stewardship": "ကျောင်းစီမံရေးကော်မတီနှင့် ဒေသခံ ကန်တုံအသိုက်အဝန်းတို့က ကျောင်းပွဲများ စီစဉ်သည်။ လည်ပတ်ရာတွင် ဝတ်ပြုမှုကို ဦးစားပေးပါ။"
+    },
+    "ja": {
+      "history": "中華街の広東系住民の信仰を伝える廟です。角地なので店先の上に棟飾りが見え、敷居を越えると供物を捧げる空間に変わります。",
+      "photoTip": "ラター通り側の立ち止まれる歩道から店の上の緑と金の屋根を撮り、門を塞がないようにします。",
+      "stewardship": "廟の管理委員会が地元の広東系コミュニティと活動を運営します。見学時は日々の参拝の流れを優先します。"
+    },
+    "ko": {
+      "history": "차이나타운 광둥계 주민의 신앙을 간직한 사원입니다. 모퉁이에 있어 가게 위로 지붕 장식이 보이고 문턱 안쪽으로 봉헌 공간이 이어집니다.",
+      "photoTip": "라타 스트리트의 멈춰 설 수 있는 곳에서 가게 위 녹색과 금색 지붕을 담고 입구를 비워 주세요.",
+      "stewardship": "사원 관리위원회가 현지 광둥계 공동체와 함께 활동을 운영합니다. 관람할 때는 일상 예배 동선을 우선하세요."
+    },
+    "managementSource": "https://lineageproject.ca/taoism/en/tree/entries/wg26_guanyin/"
+  },
+  "immanuel-baptist-church": {
+    "en": {
+      "history": "The congregation represents the Baptist tradition in downtown Yangon. Look at the light façade and central spire before turning back toward the park, where the neighboring civic buildings give a sense of the church’s compact corner footprint.",
+      "photoTip": "From the park edge use a vertical frame for the tower. Then walk to the corner to photograph how narrow the building looks against the length of the park frontage."
+    },
+    "zh": {
+      "history": "这座教堂体现了市中心的浸信会传统。先看浅色正面与中央尖塔，再回到公园对照周边长立面的公共建筑，能看出教堂紧凑的转角用地。",
+      "photoTip": "在公园边缘用竖幅收下塔楼，再到街角拍教堂前面与公园长边形成的比例。"
+    },
+    "my": {
+      "history": "ဤကျောင်းသည် ရန်ကုန်မြို့လယ် နှစ်ခြင်းအသင်းတော်အစဉ်အလာကို ပြသည်။ အရောင်ဖျော့မျက်နှာစာနှင့် အလယ်မျှော်စင်ကို ပန်းခြံနားရှိ ရုံးအဆောက်အအုံများနှင့် ယှဉ်ကြည့်ပါ။",
+      "photoTip": "ပန်းခြံအနားမှ မျှော်စင်ကို ဒေါင်လိုက်ရိုက်ပါ။ လမ်းထောင့်ရောက်လျှင် ကျောင်း၏ ကျဉ်းသောမျက်နှာစာကို ထည့်ရိုက်ပါ။"
+    },
+    "ja": {
+      "history": "中心街のバプテスト教会の歴史を伝えます。明るい正面と塔を見たあと、公園側から近くの幅広い公共建築と比べると角地の小ささが分かります。",
+      "photoTip": "公園の縁から塔を縦構図で、次に角から公園の長辺に対する教会の幅を写します。"
+    },
+    "ko": {
+      "history": "도심 침례교 전통을 보여 주는 교회입니다. 밝은 정면과 첨탑을 본 뒤 공원 쪽에서 넓은 공공 건물들과 비교하면 모퉁이 부지의 규모가 보입니다.",
+      "photoTip": "공원 가장자리에서 탑을 세로로 담은 뒤 모퉁이로 이동해 긴 공원 변과 교회의 폭을 함께 찍으세요."
+    }
+  },
+  "the-strand-yangon": {
+    "en": {
+      "history": "Strand Road put the 1901 hotel beside the commercial life of the wharves. Look up from the pavement at the regular rows of windows and compare the restrained hotel front with the more emphatic corner treatment of the nearby public buildings.",
+      "photoTip": "Use a public point on Strand Road for a head-on image of the central entrance. From farther along the block, include the lower arcade and the lines leading toward the post office."
+    },
+    "zh": {
+      "history": "酒店1901年开业时，斯特兰德路紧挨繁忙码头。抬头观察整齐的窗列，再把较为克制的酒店立面与附近公共建筑突出的转角设计对照。",
+      "photoTip": "在人行道上正对中央入口拍一张，再沿街稍走远，把底层廊道和通往邮政总局的街景收入画面。"
+    },
+    "my": {
+      "history": "၁၉၀၁ ခုနှစ် ဖွင့်လှစ်စဉ် ဟိုတယ်သည် ကုန်သွယ်ဆိပ်ကမ်းနှင့် နီးခဲ့သည်။ ညီညာသော ပြတင်းတန်းများကို အနီးရှိ ရုံးအဆောက်အအုံထောင့်များနှင့် ယှဉ်ကြည့်ပါ။",
+      "photoTip": "ကမ်းနားလမ်းမှ အလယ်ဝင်ပေါက်ကို စတင်ရိုက်ပြီး ဝေးရာမှ အောက်ထပ်မုခ်တန်းနှင့် စာတိုက်ဘက်လမ်းကို တွဲရိုက်ပါ။"
+    },
+    "ja": {
+      "history": "1901年開業のホテルは旧商港に隣接していました。整然と並ぶ窓を、近くの公共建築の強調された角部と見比べます。",
+      "photoTip": "ストランド通りの歩道から中央玄関を正面に撮り、少し離れて下階のアーケードと郵便局方向の通りを写します。"
+    },
+    "ko": {
+      "history": "1901년에 문을 연 호텔은 당시 번화한 부두와 가까웠습니다. 규칙적인 창 배열을 주변 공공 건물의 강조된 모퉁이와 비교해 보세요.",
+      "photoTip": "스트랜드 로드 보도에서 중앙 입구를 정면으로 촬영한 뒤 조금 물러서 저층 아케이드와 우체국 방향 거리도 담으세요."
+    }
+  },
+  "yangon-general-post-office": {
+    "en": {
+      "history": "The old waterfront concentrated communications as well as trade. At the post office, turn the corner to see how the long wall of repeated openings and its shorter street elevation meet at the junction.",
+      "photoTip": "Begin with an angled shot from a public pavement, capturing both street faces. Leave the service doors and waiting customers out of the frame where practicable."
+    },
+    "zh": {
+      "history": "旧江岸不仅集中了贸易活动，也承担通信服务。绕过邮局转角，可以看清重复排列的长立面怎样接到较短的一侧。",
+      "photoTip": "从公共人行道斜拍，让两条街的立面同框，尽量避开办事入口和排队的人。"
+    },
+    "my": {
+      "history": "ဆိပ်ကမ်းဟောင်းသည် ကုန်သွယ်ရေးသာမက ဆက်သွယ်ရေးဗဟိုဖြစ်ခဲ့သည်။ စာတိုက်ထောင့်တွင် ရှည်သော ပြတင်းတန်းနှင့် ဘေးနံရံတို ဆုံပုံကို ကြည့်ပါ။",
+      "photoTip": "လူသွားလမ်းမှ စောင်းရိုက်၍ လမ်းနှစ်ဖက်မျက်နှာစာကို ထည့်ပါ။ ဝင်ပေါက်နှင့် တန်းစီသူများကို ရှောင်ပါ။"
+    },
+    "ja": {
+      "history": "旧河岸には交易と通信が集まりました。角を回ると、開口部が反復する長い立面と短い立面が交差点で出会います。",
+      "photoTip": "歩道から両側の立面を斜めに収め、利用者や出入口への配慮を忘れずに。"
+    },
+    "ko": {
+      "history": "옛 강변에는 무역과 통신 기능이 모였습니다. 모퉁이를 돌면 창이 반복되는 긴 벽과 짧은 쪽 입면이 교차로에서 만나는 모습을 볼 수 있습니다.",
+      "photoTip": "공공 보도에서 두 면이 보이게 비스듬히 찍고 출입구와 대기 중인 이용객은 되도록 프레임에서 빼세요."
+    }
+  },
+  "yangon-custom-house": {
+    "en": {
+      "history": "The Customs House marks the point where shipping and duties were administered along Strand Road. Its clock tower and pale horizontal bands stand out against red brick and make the long façade easy to read from the pavement.",
+      "photoTip": "Frame the customs tower first, then take an oblique view to record the repeated window bays. Remain on the public pavement outside working entrances."
+    },
+    "zh": {
+      "history": "海关大楼标记了旧江岸办理航运与关税事务的一段。钟楼与浅色横向石饰在红砖上格外醒目，从人行道就能读清长立面的节奏。",
+      "photoTip": "先拍钟楼，再斜向取景记录成列窗洞；停留在公共人行道上，给办公入口留出通行空间。"
+    },
+    "my": {
+      "history": "ကမ်းနားလမ်းရှိ အကောက်ခွန်ရုံးက သင်္ဘောကုန်သွယ်ရေးနှင့် အခွန်လုပ်ငန်းများကို ပြသည်။ နာရီစင်နှင့် ကျောက်တန်းဖျော့များသည် အုတ်နီနံရံပေါ် ထင်ရှားသည်။",
+      "photoTip": "နာရီစင်ကို အရင်ရိုက်ပြီး ပြတင်းတန်းများကို စောင်း၍ ရိုက်ပါ။ ရုံးဝင်ပေါက်ရှေ့ မရပ်ပါနှင့်။"
+    },
+    "ja": {
+      "history": "税関はストランド通りで船舶と関税を扱った場所です。赤れんがに時計塔と明るい石帯が際立ち、長い立面に規則性が見えます。",
+      "photoTip": "時計塔を撮ったあと、斜めから窓の反復を収めます。業務用の出入口を空けます。"
+    },
+    "ko": {
+      "history": "세관은 스트랜드 로드에서 선박과 관세 업무를 맡았던 곳입니다. 시계탑과 밝은 가로 띠가 붉은 벽돌의 긴 정면에서 두드러집니다.",
+      "photoTip": "먼저 시계탑을 찍고 비스듬한 각도에서 반복되는 창을 담으세요. 업무 출입구를 비워 주세요."
+    }
+  },
+  "myanma-port-authority-building": {
+    "en": {
+      "history": "The building’s place at the end of Pansodan Street makes the link between downtown commerce and port administration visible. Look for the tower rising over the arched lower frontage as you approach from inland.",
+      "photoTip": "Take the first frame from the final public block of Pansodan Street. Rotate toward Strand Road for a second view that shows the corner without entering port areas."
+    },
+    "zh": {
+      "history": "港务局位于班梭丹街通向江岸的一端，站在街上就能理解市中心贸易与港务办公之间的关系。由内街靠近时，留意拱形下部立面上方的塔楼。",
+      "photoTip": "先从班梭丹街临江的公共路段拍摄，再转向斯特兰德路取转角构图，留在港区之外。"
+    },
+    "my": {
+      "history": "ပန်းဆိုးတန်းလမ်းအဆုံးရှိ နေရာက မြို့လယ်ကုန်သွယ်ရေးနှင့် ဆိပ်ကမ်းလုပ်ငန်း ဆက်စပ်ပုံကို ပြသည်။ အောက်ထပ်မုခ်တန်းအပေါ် မျှော်စင်ကို ကြည့်ပါ။",
+      "photoTip": "ပန်းဆိုးတန်းလမ်းအဆုံး အများသုံးလမ်းပိုင်းမှ စရိုက်ပါ။ ဆိပ်ကမ်းဝင်းမဝင်ဘဲ ကမ်းနားလမ်းဘက်လှည့်၍ ထောင့်ကို ရိုက်ပါ။"
+    },
+    "ja": {
+      "history": "パンソーダン通りの突き当たりに建ち、中心街の商業と港の管理を結びつけます。街側から近づくとアーチの下階の上に塔が立ちます。",
+      "photoTip": "パンソーダン通りの最後の公共区間から撮り、港湾区域に入らずストランド通り側に向きを変えて角も写します。"
+    },
+    "ko": {
+      "history": "판소단 스트리트 끝의 위치가 도심 상업과 항만 행정의 관계를 보여 줍니다. 안쪽 거리에서 접근하며 아래층 아치 위로 솟은 탑을 살펴보세요.",
+      "photoTip": "판소단 스트리트 마지막 공개 구간에서 먼저 찍고 항만 구역에 들어가지 않은 채 스트랜드 로드 방향으로 돌려 모퉁이도 담으세요."
+    }
+  },
+  "botahtaung-pagoda": {
+    "en": {
+      "history": "The riverside pagoda was rebuilt after wartime destruction. Its relic chamber gives the stupa an interior route; compare the glint of the enclosed surfaces with the open view of the tower as you return to the forecourt.",
+      "photoTip": "From the forecourt, use the path leading to the stupa to show its position in the compound. At the river end, turn back for a view that separates the spire from the street traffic."
+    },
+    "zh": {
+      "history": "江边佛塔毁于战火后重建。塔内设舍利供奉通道，可以把室内反光的表面与回到前院后看到的开阔塔身对照。",
+      "photoTip": "在前院沿通往佛塔的步道取景，让路径交代塔的位置；到临江一侧再回望，把塔尖从街面车流中分离出来。"
+    },
+    "my": {
+      "history": "စစ်ကာလတွင် ပျက်စီးခဲ့သော မြစ်ကမ်းဘုရားကို ပြန်တည်ခဲ့သည်။ ဓာတ်တော်အခန်း အတွင်းလမ်းနှင့် ရင်ပြင်မှ မြင်ရသော ရွှေစေတီကို ယှဉ်ကြည့်ပါ။",
+      "photoTip": "ရင်ပြင်မှ စေတီသို့ သွားသောလမ်းကို ထည့်ရိုက်ပြီး မြစ်ကမ်းဘက်မှ စေတီထိပ်ကို ပြန်ကြည့်ပါ။"
+    },
+    "ja": {
+      "history": "川辺の仏塔は戦災のあと再建されました。仏舎利を祀る内部通路のきらめきと、前庭から見た開放的な塔の姿を見比べます。",
+      "photoTip": "前庭から塔へ続く通路を入れて撮り、川側では振り返って尖塔を通りの交通から離して写します。"
+    },
+    "ko": {
+      "history": "강변 불탑은 전쟁 피해 뒤 재건됐습니다. 사리 봉안 통로 안쪽의 반짝이는 표면과 앞마당에서 본 탑의 열린 풍경을 비교해 보세요.",
+      "photoTip": "앞마당에서 탑으로 이어지는 길을 담고 강변 쪽에서 돌아보며 차로와 탑 꼭대기를 분리해 찍으세요."
+    }
+  },
+  "shwedagon-pagoda": {
+    "en": {
+      "history": "The great stupa developed over successive periods of royal support and repair. From the main platform, follow the stacked forms upward from the terraces and bell-shaped body to the ornamental umbrella. At ground level, the planetary posts show how the complex remains a place of worship.",
+      "photoTip": "Leave the center of the processional path clear. From beside a smaller shrine, frame its roof against the gilded stupa for a sense of scale."
+    },
+    "zh": {
+      "history": "大金塔经历历代王室支持、增建与修缮。站在平台上从层层基座看向覆钵形塔身和塔刹，再沿外围观察信众礼拜的星期供奉点。",
+      "photoTip": "靠小佛殿侧边取景，让小殿屋檐与金塔同框，留出绕塔通道，也能表现主塔尺度。"
+    },
+    "my": {
+      "history": "ရွှေတိဂုံကို ခေတ်အဆက်ဆက် ထောက်ပံ့ပြုပြင်ခဲ့ကြသည်။ ရင်ပြင်မှ အောက်ခြေပစ္စယာ၊ ခေါင်းလောင်းပုံနှင့် ထီးတော်ကို အဆင့်ဆင့် ကြည့်ပါ။ မွေးနေ့ထောင့်များတွင် ဝတ်ပြုမှုကို တွေ့ရသည်။",
+      "photoTip": "လှည့်ပတ်လမ်းအလယ်ကို ဖယ်ထားပါ။ ဘုရားဆောင်ငယ်အနားမှ အမိုးနှင့် စေတီကြီးကို တွဲဖက်ရိုက်ပါ။"
+    },
+    "ja": {
+      "history": "仏塔は王朝の支援と修復を重ねてきました。基壇から鐘形の塔身、傘蓋へ視線を上げ、足もとでは生まれ曜日ごとの参拝所を巡ります。",
+      "photoTip": "巡礼の動線を空け、小祠の脇から軒と金色の大塔を重ねると大きさが伝わります。"
+    },
+    "ko": {
+      "history": "큰 불탑은 역대 왕실의 후원과 보수를 거쳤습니다. 기단과 종 모양 몸체, 꼭대기의 장식까지 올려다보고 단 위에서 태어난 요일별 참배 지점도 살펴보세요.",
+      "photoTip": "순례 동선 한가운데를 비우고 작은 불전 옆에서 처마와 금빛 대탑을 함께 담아 규모를 보여 주세요."
+    }
+  },
+  "maha-wizaya-pagoda": {
+    "en": {
+      "history": "This modern pagoda stands immediately south of the much older Shwedagon complex. Its accessible central chamber and encircling exterior platform give two ways to experience the same building, so allow time for both.",
+      "photoTip": "Use the approach to frame the tapering golden structure above the entrance. Inside, leave space for prayer and follow local signs before photographing."
+    },
+    "zh": {
+      "history": "这座近现代佛塔就在历史更久的大金塔南侧。中央礼拜空间与绕行的室外平台提供两种视角，值得分别停留。",
+      "photoTip": "在入口通道上先拍向上收拢的金色塔身。入内后观察指示，再从不打扰礼拜的位置取景。"
+    },
+    "my": {
+      "history": "ခေတ်သစ်စေတီသည် ရွှေတိဂုံတောင်ဘက်တွင် ရှိသည်။ ဗဟိုအတွင်းခန်းနှင့် အပြင်ရင်ပြင်မှ တစ်ဆူတည်းကို မတူသောမြင်ကွင်းများဖြင့် ကြည့်နိုင်သည်။",
+      "photoTip": "ချဉ်းကပ်လမ်းမှ မုခ်ပေါ်ရှိ ရွှေစေတီကို ရိုက်ပါ။ အတွင်း၌ ဆိုင်းဘုတ်ကို လိုက်နာပြီး ဝတ်ပြုသူများကို နေရာပေးပါ။"
+    },
+    "ja": {
+      "history": "古いシュエダゴンのすぐ南に立つ近現代の仏塔です。中央の礼拝室と外周の基壇では同じ建物が異なる姿を見せます。",
+      "photoTip": "参道から入口の上に細く伸びる金色の塔身を写します。内部では掲示を確認し、礼拝の空間を空けます。"
+    },
+    "ko": {
+      "history": "오래된 슈웨다곤 바로 남쪽에 자리한 근현대 불탑입니다. 중앙 예배실과 외부 순환 단에서 같은 건물을 다른 각도로 보게 됩니다.",
+      "photoTip": "접근로에서 입구 위로 가늘어지는 금빛 탑을 담으세요. 실내에서는 안내를 확인하고 예배 공간을 비워 주세요."
+    }
+  },
+  "chaukhtatgyi-buddha-temple": {
+    "en": {
+      "history": "The modern reclining image is the focal point of a large covered hall. Start with the bodily pose and then read the symbols set across the soles. From the foot end, the length of the image becomes easier to appreciate.",
+      "photoTip": "Compose from the aisle rather than crowding the face of the image. A second frame at the foot end can show the pattern panels without blocking people reading them."
+    },
+    "zh": {
+      "history": "现有大型卧佛是有顶佛殿的中心。先看卧姿，再到足端读足底分格图案，从这里回望更能体会佛像长度。",
+      "photoTip": "在通道侧边拍整体，再到足端近拍纹样，给正在阅读或礼拜的人留出空间。"
+    },
+    "my": {
+      "history": "အမိုးပါဆောင်၏ အဓိကမှာ ယခုခေတ် လျောင်းတော်မူရုပ်ပွားတော်ကြီးဖြစ်သည်။ ဟန်ပန်ကို ကြည့်ပြီး ခြေဖဝါးပေါ် အကွက်ပုံများကို ဖတ်ပါ။",
+      "photoTip": "မျက်နှာဘက်၌ လူစုမနေဘဲ လမ်းဘေးမှ ဆင်းတုတစ်ခုလုံးကို ရိုက်ပါ။ ခြေဖဝါးပုံများကို ဘေးမှ ရိုက်ပါ။"
+    },
+    "ja": {
+      "history": "大きな堂の中心は現代の寝仏です。まず横たわる姿を見てから足裏の区画に並ぶ図柄を読み、足側から全長を眺めます。",
+      "photoTip": "通路の脇から全体を撮り、足裏の図柄を撮るときは読み解く人の視界を空けます。"
+    },
+    "ko": {
+      "history": "큰 전각의 중심은 오늘날의 거대한 와불입니다. 누운 자세를 보고 발바닥 칸의 문양을 읽은 뒤 발끝에서 전체 길이를 느껴 보세요.",
+      "photoTip": "얼굴 앞에 몰리지 말고 통로 옆에서 전체를 찍으세요. 발바닥 문양을 찍을 때는 다른 관람객의 시야를 가리지 마세요."
+    }
+  },
+  "ngahtatgyi-buddha-temple": {
+    "en": {
+      "history": "The seated Buddha is raised above the hall floor, so the layered backing and wood carving are as important to the composition as the figure itself. Compare this vertical emphasis with the long reclining figure across the road.",
+      "photoTip": "Use the center aisle for an aligned frame if the hall is quiet, then move to a side aisle to pick out the carved layers without interrupting worship."
+    },
+    "zh": {
+      "history": "坐佛高于殿堂地面，背屏与木雕和佛像本身共同组成画面。可以把这里向上展开的空间与对面卧佛寺横向延伸的构图对照。",
+      "photoTip": "殿内安静时从中轴取对称画面，再到侧廊拍木雕层次，给礼拜者留出通道。"
+    },
+    "my": {
+      "history": "ထိုင်တော်မူရုပ်ပွားတော်ကို ခန်းမကြမ်းပြင်ထက် မြင့်ရာတွင် ထားသည်။ နောက်ခံအဆင့်များနှင့် သစ်ထွင်းအလှကို လမ်းတစ်ဖက်ရှိ လျောင်းတော်မူနှင့် ယှဉ်ကြည့်ပါ။",
+      "photoTip": "ခန်းမတိတ်ဆိတ်ချိန်တွင် အလယ်လမ်းမှ အချိုးညီပုံရိုက်ပြီး ဘေးလမ်းမှ သစ်ထွင်းအဆင့်များကို ကြည့်ပါ။"
+    },
+    "ja": {
+      "history": "坐仏は床より高い位置にあり、背後の層と木彫りも構図を作ります。通りの向こうの長い寝仏と縦横の違いを比べます。",
+      "photoTip": "静かなときに中央通路から左右対称に撮り、次は脇から木彫りの重なりを捉えます。"
+    },
+    "ko": {
+      "history": "좌불이 바닥보다 높게 배치되어 뒤쪽의 겹장식과 목조 조각도 시선을 이끕니다. 길 건너 와불의 긴 수평 구도와 비교해 보세요.",
+      "photoTip": "조용할 때 중앙 통로에서 대칭으로 찍은 뒤 옆으로 이동해 목조 장식의 층을 담으세요."
+    }
+  },
+  "kaba-aye-pagoda": {
+    "en": {
+      "history": "Built in the era of the Sixth Buddhist Council, the World Peace Pagoda’s circular geometry sets it apart from the octagonal form at Sule. Walking the outer ring makes the relationship between the entrances and central structure clear.",
+      "photoTip": "From the start of the circular approach, include a gateway in the foreground to frame the stupa. Walk a quarter-turn to see how the geometry changes with your angle."
+    },
+    "zh": {
+      "history": "世界和平塔建于第六次佛教结集时期。圆形布局与苏雷佛塔的八角造型不同，绕外圈走一段便能看清入口围绕主体排列的方式。",
+      "photoTip": "从环形路线起点用门楼框住塔身，沿外圈走约四分之一圈，再换角度看圆形布局。"
+    },
+    "my": {
+      "history": "ဆဋ္ဌသင်္ဂါယနာခေတ် တည်ဆောက်ခဲ့သော ကမ္ဘာအေးစေတီသည် စက်ဝိုင်းပုံဖြစ်၍ ဆူးလေ၏ ရှစ်မြှောင့်ပုံနှင့် မတူပါ။ အပြင်ပတ်လမ်းမှ မုခ်နှင့် စေတီဗဟို ဆက်သွယ်ပုံကို ကြည့်ပါ။",
+      "photoTip": "လမ်းစမှ မုခ်ကို ရှေ့ခံထား၍ စေတီကို ရိုက်ပါ။ လေးပုံတစ်ပုံခန့် ပတ်ပြီး ထောင့်ပြောင်းကြည့်ပါ။"
+    },
+    "ja": {
+      "history": "第六回仏典結集の時代に造られた世界平和仏塔です。外周を歩くと、円形の塔と入口の関係がスーレーの八角形と対照的です。",
+      "photoTip": "外周の起点から門越しに塔を写し、四分の一周ほど歩いて角度を変えます。"
+    },
+    "ko": {
+      "history": "제6차 불교 경전 결집 시기에 지은 세계평화 불탑입니다. 바깥을 돌면 술레의 팔각형과 다른 원형 배치와 입구의 관계를 볼 수 있습니다.",
+      "photoTip": "접근로 시작점에서 문을 앞에 두고 탑을 담은 뒤 사분원 정도 이동해 각도를 바꿔 보세요."
+    }
+  },
+  "national-museum-yangon": {
+    "en": {
+      "history": "The museum brings court objects, sculpture and regional collections together on Pyay Road. Start with the Lion Throne and look for the lion figures within its tiered carving, then compare how wood and ornament are used in a separate display.",
+      "photoTip": "For a photograph of the building, leave space in the frame for the tall vertical divisions across the frontage. In exhibition rooms, check the photography instructions before using a camera."
+    },
+    "zh": {
+      "history": "博物馆集中展出王室器物、雕塑和各地藏品。先看狮子王座，在分层雕刻中辨认狮子，再到另一展区比较木材与装饰的处理。",
+      "photoTip": "拍外观时从卑谬路入口侧为立面高直的分隔留出空间；进展厅后先看摄影指示。"
+    },
+    "my": {
+      "history": "ပြည်လမ်းရှိ ပြတိုက်တွင် နန်းတွင်းပစ္စည်း၊ ပန်းပုနှင့် ဒေသဆိုင်ရာပစ္စည်းများကို စုစည်းထားသည်။ သီဟာသနပလ္လင်၏ အဆင့်လိုက်သစ်ထွင်းတွင် ခြင်္သေ့ရုပ်များကို ရှာပြီး တစ်ခြားပြခန်းနှင့် ယှဉ်ကြည့်ပါ။",
+      "photoTip": "အပြင်ပုံတွင် ရှေ့မျက်နှာစာ အမြင့်မျဉ်းများကို ထည့်ပါ။ ပြခန်းတွင် ဓာတ်ပုံညွှန်ကြားချက်ကို ကြည့်ပါ။"
+    },
+    "ja": {
+      "history": "王室調度、彫刻、各地域の資料が集まる博物館です。まず獅子の玉座の彫刻から獅子を探し、別の展示で木材や装飾の使い方を比べます。",
+      "photoTip": "外観は正面の縦の区切りが入る位置から。展示室内では撮影案内を確認します。"
+    },
+    "ko": {
+      "history": "왕실 기물과 조각, 지역 자료를 모아 전시합니다. 사자 왕좌의 층층이 새긴 장식에서 사자를 찾은 뒤 다른 전시의 목재와 장식도 비교하세요.",
+      "photoTip": "건물 정면의 수직 구획이 모두 들어오게 촬영하세요. 전시실에서는 촬영 안내부터 확인하세요."
+    }
+  },
+  "kandawgyi-lake": {
+    "en": {
+      "history": "The lake formed part of Yangon’s municipal water system. The contrast between open water, the planted shore and Shwedagon’s high silhouette is clearest where the public path opens out from the trees.",
+      "photoTip": "Use the shore as a foreground line and keep the opposite skyline above the waterline. At the eastern end, choose a separate angle for the Karaweik barge.",
+      "stewardship": "Yangon City Development Committee manages the lake’s water level through its water and sanitation engineering department. The lakeshore facilities have their own entrances."
+    },
+    "zh": {
+      "history": "湖泊是仰光市政水系的一部分。走到树荫遮挡较少的岸段，开阔水面、湖岸植被与远处大金塔高出的轮廓呈现出分明的层次。",
+      "photoTip": "用岸线引导视线，让对岸天际线留在水面上方。到东岸再另选角度拍卡拉威宫船形建筑。",
+      "stewardship": "仰光市发展委员会的水务与环卫工程部门负责湖泊水位管理。沿岸各设施设有独立入口。"
+    },
+    "my": {
+      "history": "ကန်သည် ရန်ကုန်မြို့ရေစနစ်၏ အစိတ်အပိုင်းဖြစ်သည်။ သစ်ပင်ကင်းပြီး မြင်ကွင်းပွင့်သော လမ်းပိုင်းမှ ရေပြင်၊ ကမ်းစပ်အပင်နှင့် ရွှေတိဂုံကို တွဲမြင်ရသည်။",
+      "photoTip": "ကမ်းမျဉ်းကို ရှေ့ခံသုံးပါ။ အရှေ့ဘက်တွင် ကရဝိက်ဖောင်ကို သီးခြားထောင့်မှ ရိုက်ပါ။",
+      "stewardship": "ကန်ရေအဆင့်ကို ရန်ကုန်မြို့တော်စည်ပင်သာယာရေးကော်မတီ၏ ရေနှင့် သန့်ရှင်းမှု အင်ဂျင်နီယာဌာနက စီမံသည်။ ကမ်းစပ်နေရာများတွင် သီးခြားဝင်ပေါက်ရှိသည်။"
+    },
+    "ja": {
+      "history": "湖は都市の水道システムの一部を担いました。木立が途切れる岸辺で水面、緑、遠いシュエダゴンの輪郭が重なります。",
+      "photoTip": "手前の岸を導線にして対岸の屋根を水面の上に置き、東岸ではカラウェイクの船形建築を別の角度から撮ります。",
+      "stewardship": "湖の水位はヤンゴン市開発委員会の水・衛生技術部門が管理します。湖畔の各施設にはそれぞれ入口があります。"
+    },
+    "ko": {
+      "history": "호수는 양곤의 도시 상수 체계 일부였습니다. 나무 사이로 시야가 열리는 길에서 수면과 호숫가 수목, 슈웨다곤 윤곽이 겹쳐 보입니다.",
+      "photoTip": "물가 선을 앞에 두고 맞은편 경관을 수면 위에 담으세요. 동쪽에서는 까라웨익을 별도 각도에서 찍으세요.",
+      "stewardship": "양곤시개발위원회의 물·위생 기술 부서가 호수 수위를 관리합니다. 호숫가 시설마다 출입구가 따로 있습니다."
+    },
+    "managementSource": "https://www.myanmaritv.com/news/maintenance-lakes-measures-prevent-floods-roads-yangon"
+  },
+  "karaweik-palace": {
+    "en": {
+      "history": "Architect U Ngwe Hlaing designed Karaweik as a royal-barge-inspired building. It opened in 1974. The paired mythical birds are easiest to distinguish from across a stretch of water, where reflections make the bow shape clear.",
+      "photoTip": "Use a wider lake-edge composition before approaching the entrance. A closer side angle can show the grain of the decorative detail without cutting through the bird heads.",
+      "stewardship": "Karaweik Palace handles restaurant, performance and event arrangements through its venue team. Reserve with the venue if you plan to go inside for a meal or show."
+    },
+    "zh": {
+      "history": "建筑由吴威莱设计，取意王室御舟，1974年启用。隔着一段水面看最容易辨清成对的神鸟，连同倒影一起看还能读出船首轮廓。",
+      "photoTip": "入内前先在湖边拍带水面的宽画幅，再从侧边拉近拍装饰，注意保留完整的鸟首。",
+      "stewardship": "卡拉威宫由场馆团队安排餐厅、演出及活动。计划入内用餐或观看表演时，直接向场馆预约。"
+    },
+    "my": {
+      "history": "ဦးငွေလှိုင် ဒီဇိုင်းဆွဲသော ကရဝိက်ကို တော်ဝင်ဖောင်ပုံစံဖြင့် တည်ဆောက်ပြီး ၁၉၇၄ တွင် ဖွင့်ခဲ့သည်။ ရေပြင်တစ်ဖက်မှ ငှက်နှစ်ကောင်နှင့် အရိပ်ကို ပိုရှင်းစွာ မြင်ရသည်။",
+      "photoTip": "ဝင်ပေါက်မရောက်မီ ကမ်းဘေးမှ မြင်ကွင်းကျယ်ကို ရိုက်ပြီး ဘေးထောင့်မှ ငှက်ခေါင်းများ အပြည့်ပါအောင် ရိုက်ပါ။",
+      "stewardship": "ကရဝိက်နန်းတော်အဖွဲ့က စားသောက်ဆိုင်၊ ဖျော်ဖြေပွဲနှင့် အခမ်းအနားများ စီစဉ်သည်။ အတွင်းသွားမည်ဆိုလျှင် နန်းတော်တွင် ကြိုတင်စာရင်းပေးပါ။"
+    },
+    "ja": {
+      "history": "ウー・ングエ・フラインが王室の御座船を模して設計し、1974年に開業しました。水越しに見ると二羽の霊鳥と船首の形が分かります。",
+      "photoTip": "入口に行く前に岸から広く撮り、近づいたら鳥の頭を切らないよう横から装飾を写します。",
+      "stewardship": "レストラン、公演、催事はカラウェイクの運営チームが取り扱います。食事や観演は会場へ直接予約します。"
+    },
+    "ko": {
+      "history": "우 응웨 흘라잉이 왕실 배를 본떠 설계했고 1974년에 개장했습니다. 물을 사이에 두고 보면 두 전설의 새와 배 앞부분의 모양이 분명합니다.",
+      "photoTip": "입구에 가기 전 호숫가에서 넓게 찍고, 가까이에서는 새의 머리를 자르지 않도록 측면에서 장식을 담으세요.",
+      "stewardship": "까라웨익 시설 운영팀이 식당, 공연과 행사를 맡습니다. 식사나 공연 관람은 시설에 직접 예약하세요."
+    },
+    "managementSource": "https://www.karaweikpalace.com/karaweik-palace"
+  },
+  "yangon-zoological-gardens": {
+    "en": {
+      "history": "The early twentieth-century zoo occupies a separate enclosure beside the lake. The entrance functions as a clear change from the lakeside street to a landscaped network of visitor paths and animal areas.",
+      "photoTip": "Take an entrance photograph before going through the gate, then use only visitor paths at exhibits. Pick one part of the zoo map for a shorter family circuit.",
+      "stewardship": "Htoo Zoos and Gardens lists Yangon Zoological Gardens among the sites it operates under its agreement with the forestry department."
+    },
+    "zh": {
+      "history": "动物园在20世纪初开园，在湖畔设有独立园界。从入口迈过临湖街道，便进入由参观步道与动物展区组织起来的园区。",
+      "photoTip": "入园前先拍大门，到展区后从游客通道取景。亲子行程可在园区图上只圈一部分，安排较短的环线。",
+      "stewardship": "赫图动物园与园林事业部将仰光动物园列为其与林业部门合作经营的园区之一。"
+    },
+    "my": {
+      "history": "၂၀ ရာစုအစောပိုင်းက ဖွင့်ခဲ့သော ဥယျာဉ်တွင် ကန်ဘေး၌ သီးခြားခြံဝင်း ရှိသည်။ ဝင်ပေါက်မှ ကန်ဘေးလမ်းနှင့် တိရစ္ဆာန်ပြကွက်လမ်းများ ခွဲခြားသွားသည်။",
+      "photoTip": "တံခါးမဝင်မီ မုခ်ကို ရိုက်ပါ။ အတွင်း၌ ဧည့်လမ်းများကို သုံး၍ မိသားစုအတွက် မြေပုံတစ်ပိုင်းသာ ရွေးပါ။",
+      "stewardship": "ထူးတိရစ္ဆာန်ဥယျာဉ်နှင့် ပန်းခြံလုပ်ငန်းအဖွဲ့က သစ်တောဦးစီးဌာနနှင့် လုပ်ကိုင်သည့်နေရာများတွင် ရန်ကုန်တိရစ္ဆာန်ဥယျာဉ်ကို ထည့်သွင်းဖော်ပြထားသည်။"
+    },
+    "ja": {
+      "history": "20世紀初頭に開いた動物園は湖のそばに独立した敷地を持ちます。門を抜けると湖岸の通りから園路と動物の展示区画へ切り替わります。",
+      "photoTip": "門は入園前に撮り、展示では見学者用の通路から撮影します。家族なら園内図から短い一周を選べます。",
+      "stewardship": "ヤンゴン動物園は、森林局との契約に基づきフトゥー・ズーズ・アンド・ガーデンズが運営する施設の一つです。"
+    },
+    "ko": {
+      "history": "20세기 초 개장한 동물원은 호숫가에 별도 구역을 갖고 있습니다. 문을 지나면 호숫가 거리에서 산책로와 동물 전시 구역이 이어지는 공간으로 들어갑니다.",
+      "photoTip": "들어가기 전에 정문을 담고 전시장에서는 관람객 통로만 이용하세요. 가족 방문이라면 지도에서 짧은 순환 코스를 고르세요.",
+      "stewardship": "투 동물원·정원 사업부는 산림 부서와의 협약에 따라 운영하는 시설로 양곤 동물원을 안내합니다."
+    },
+    "managementSource": "https://www.htoozng.com/"
+  },
+  "peoples-square-park": {
+    "en": {
+      "history": "The public square west of Shwedagon gains much of its character from the long open view toward the stupa. The paved space and adjacent tree-lined paths serve different purposes, so start on the open side and use the garden paths for the rest of the walk.",
+      "photoTip": "Stand to one side of an open path and keep the distant Shwedagon spire above the foreground line. The longer view works better if you leave space around the skyline.",
+      "stewardship": "Yangon City Development Committee oversees municipal public park provision. Within this complex, separate venues and attractions have their own admission arrangements."
+    },
+    "zh": {
+      "history": "大金塔西侧的公共广场以面向佛塔的长视线为特色。开阔铺地和旁边的树荫园路适合不同停留方式，可先到广场看塔，再进园路散步。",
+      "photoTip": "站在开阔步道的一侧，让远处大金塔塔尖高出前景线条，并给天际线留一点空白。",
+      "stewardship": "仰光市发展委员会负责市属公共公园事务。广场园区里的独立设施按各自的入场规定使用。"
+    },
+    "my": {
+      "history": "ရွှေတိဂုံအနောက်ဘက် ရင်ပြင်မှ စေတီကို ပွင့်လင်းစွာ မြင်ရသည်။ အရင်ရင်ပြင်မှာ ကြည့်ပြီးနောက် အရိပ်ရဥယျာဉ်လမ်းများကို လျှောက်ပါ။",
+      "photoTip": "လမ်းဘေးမှ အဝေးရှိ စေတီထိပ်ကို ရှေ့မြင်ကွင်းလိုင်းအထက်တွင် ထားပြီး ကောင်းကင်နေရာ ချန်ပါ။",
+      "stewardship": "မြို့ပိုင်အများသုံးပန်းခြံရေးရာကို ရန်ကုန်မြို့တော်စည်ပင်သာယာရေးကော်မတီ ကြီးကြပ်သည်။ ခြံဝင်းအတွင်း နေရာတစ်ခုချင်း ဝင်ခွင့်စည်းကမ်း သီးခြားရှိသည်။"
+    },
+    "ja": {
+      "history": "シュエダゴン西側にあり、仏塔を長く見通せる広場です。初めに開けた側で塔を見て、散歩の後半は木陰の園路を歩きましょう。",
+      "photoTip": "開けた道の脇から遠くの尖塔を手前の線より上に置き、空に余裕を取って写します。",
+      "stewardship": "市営公園はヤンゴン市開発委員会の所管です。園内の個別施設ではそれぞれの入場案内に従います。"
+    },
+    "ko": {
+      "history": "슈웨다곤 서쪽에 있으며 불탑으로 향하는 긴 전망이 특징입니다. 먼저 열린 광장에서 탑을 보고 나머지는 나무 그늘 산책로로 걸으세요.",
+      "photoTip": "열린 길 옆에서 먼 첨탑을 전경 선보다 높게 두고 하늘에 여백을 남겨 촬영하세요.",
+      "stewardship": "양곤시개발위원회가 시립 공원 업무를 관할합니다. 단지 안 개별 시설의 입장은 시설 안내를 따르세요."
+    },
+    "managementSource": "https://openjicareport.jica.go.jp/pdf/12122529_02.pdf#page=64"
+  },
+  "inya-lake": {
+    "en": {
+      "history": "The city’s northern reservoir dates to the colonial period and remains part of its water infrastructure. The shoreline around Pyay Road can be read as a series of public approaches rather than a single continuous loop.",
+      "photoTip": "From a signed public shore path, choose a view that keeps the horizon open and uses the nearest stretch of bank as a leading line. Turn back when access changes.",
+      "stewardship": "Yangon City Development Committee manages the water level through its water and sanitation engineering department. Use the signed public lake approaches for visits."
+    },
+    "zh": {
+      "history": "这座北部水库始于殖民时期，今天仍是仰光水系的一部分。卑谬路一带适合按公开入口分段探访，岸线并非连续环湖路线。",
+      "photoTip": "从有标识的公共湖岸步道取景，用近处湖岸作引导线，为远处水天线留出空间；走到公共路段尽头便折返。",
+      "stewardship": "仰光市发展委员会的水务与环卫工程部门负责湖泊水位管理。游览从设有公共通行标识的入口开始。"
+    },
+    "my": {
+      "history": "ကိုလိုနီခေတ်က စတင်ခဲ့သော မြို့မြောက်ပိုင်း ရေလှောင်ကန်သည် မြို့ရေစနစ်တွင် ပါဝင်နေဆဲဖြစ်သည်။ ပြည်လမ်းဘက်တွင် အများသုံးဝင်ပေါက်အလိုက် ကမ်းပိုင်းရွေးပါ။",
+      "photoTip": "အမှတ်အသားပါ လမ်းမှ ကမ်းလိုင်းကို ရှေ့ခံရိုက်ပါ။ အများသုံးလမ်းဆုံးတွင် ပြန်လှည့်ပါ။",
+      "stewardship": "ကန်ရေအဆင့်ကို ရန်ကုန်မြို့တော်စည်ပင်သာယာရေးကော်မတီ၏ ရေနှင့် သန့်ရှင်းမှု အင်ဂျင်နီယာဌာနက စီမံသည်။ အများသုံးဆိုင်းဘုတ်ပါ ဝင်ပေါက်ကို သုံးပါ။"
+    },
+    "ja": {
+      "history": "植民地期に設けられた北部の貯水池で、今も都市の水系の一部です。ピィ通り側は一周を考えるより公共の入口ごとに岸辺を選びます。",
+      "photoTip": "標識のある公共の岸から手前の岸を導線にして撮り、通行できる区間の終わりで引き返します。",
+      "stewardship": "湖の水位はヤンゴン市開発委員会の水・衛生技術部門が管理します。見学は標識のある公共入口から。"
+    },
+    "ko": {
+      "history": "식민지기에 조성된 북쪽 저수지로 지금도 도시 수자원 시설의 일부입니다. 삐 로드 쪽에서는 호수를 한 바퀴 돌기보다 공개 진입로를 기준으로 구간을 선택하세요.",
+      "photoTip": "표시된 공개 산책로에서 가까운 호숫가를 시선 유도선으로 쓰고 수평선에 여백을 주세요. 공개 구간 끝에서 돌아오세요.",
+      "stewardship": "양곤시개발위원회의 물·위생 기술 부서가 수위를 관리합니다. 표시된 공개 진입로로 방문하세요."
+    },
+    "managementSource": "https://www.myanmaritv.com/news/maintenance-lakes-measures-prevent-floods-roads-yangon"
+  },
+  "national-theatre-yangon": {
+    "en": {
+      "history": "The national theatre was built as a venue for music and performing arts and reopened after a major renovation in 2022. On arrival, look at the broad front, set back from the street to give audiences room to gather.",
+      "photoTip": "From the public edge of Myoma Kyaung Road, keep the entrance centered and the front steps in the lower frame. For a performance, check the organizer’s camera rules.",
+      "stewardship": "The theatre is under the Fine Arts Department of Myanmar’s Ministry of Religious Affairs and Culture. Performance access is arranged through the event organizer."
+    },
+    "zh": {
+      "history": "国家剧院为音乐及舞台演出兴建，2022年完成大型翻修后重新开放。抵达时看建筑退离街道的开阔正面，入口前的空间可供观众集散。",
+      "photoTip": "在缪马学校路的公共路边将入口居中，把前阶收入下半部。演出期间按主办方的摄影规定。",
+      "stewardship": "剧院隶属缅甸宗教事务与文化部美术司。演出的购票和入场按活动主办方安排。"
+    },
+    "my": {
+      "history": "တေးဂီတနှင့် ဇာတ်သဘင်အတွက် တည်ဆောက်ခဲ့ပြီး ၂၀၂၂ ပြုပြင်မှုနောက် ပြန်ဖွင့်ခဲ့သည်။ လမ်းနှင့် ခွာထားသည့် မျက်နှာစာရှေ့တွင် ပရိသတ်စုဝေးနိုင်သည်။",
+      "photoTip": "မြို့မကျောင်းလမ်းမှ အဝင်ကို အလယ်ထားပြီး လှေကားကို အောက်ဘက်တွင် ထည့်ရိုက်ပါ။ ပွဲတွင် စီစဉ်သူ၏ စည်းကမ်းကို ကြည့်ပါ။",
+      "stewardship": "ဇာတ်ရုံသည် သာသနာရေးနှင့် ယဉ်ကျေးမှုဝန်ကြီးဌာန အနုပညာဦးစီးဌာန လက်အောက်တွင်ရှိသည်။ ပွဲဝင်ခွင့်ကို စီစဉ်သူထံ မေးပါ။"
+    },
+    "ja": {
+      "history": "音楽や舞台芸術のための国立劇場で、大規模改修後の2022年に再開しました。道路から引いた広い正面と、観客が集まる余地に注目します。",
+      "photoTip": "ミョーマチャウン通りの公共部分から入口を中央にして階段を下に入れ、公演撮影は主催者の案内に従います。",
+      "stewardship": "劇場はミャンマー宗教文化省の芸術局に所属します。公演の入場は主催者の案内に従います。"
+    },
+    "ko": {
+      "history": "음악과 공연을 위한 국립극장으로 대규모 정비 뒤 2022년 다시 문을 열었습니다. 관객이 모일 수 있게 도로에서 물러난 넓은 정면을 보세요.",
+      "photoTip": "묘마 짜웅 로드의 공공 구간에서 입구를 가운데, 계단을 프레임 아래에 두세요. 공연 촬영은 주최 측 지침을 따르세요.",
+      "stewardship": "미얀마 종교문화부 예술국 소속 극장입니다. 공연 입장은 행사 주최 측의 안내를 따르세요."
+    },
+    "managementSource": "https://www.moi.gov.mm/moi%3Aeng/news/9077"
+  },
+  "bengali-sunni-jameh-mosque": {
+    "en": {
+      "history": "Built for Yangon’s Bengali Muslim community, the mosque is an active place of Friday prayer beside Sule. Its paired towers project above street level, a useful landmark when nearby shops make the lower frontage difficult to read.",
+      "photoTip": "Take a vertical photograph from a clear stretch of public pavement, including both domed tower tops if possible. Leave the prayer entrance clear, especially on Fridays.",
+      "stewardship": "The mosque serves the Bengali Sunni congregation. Ask at the entrance about visitor access around prayers."
+    },
+    "zh": {
+      "history": "清真寺为仰光孟加拉穆斯林社群而建，至今仍是聚礼场所。周围店铺紧凑，从街面抬头先找成对高塔，更容易辨认主立面。",
+      "photoTip": "在人行道上用竖幅收下两座塔顶，尽量留出周五礼拜等时段的入口通道。",
+      "stewardship": "这里是孟加拉逊尼派社群使用的清真寺。想入内可在门口询问礼拜时段之外的访客安排。"
+    },
+    "my": {
+      "history": "ဆူးလေအနီးရှိ ဤဗလီသည် ရန်ကုန် ဘင်္ဂါလီမွတ်စလင်များ၏ သောကြာဝတ်ပြုရာဖြစ်သည်။ လမ်းဘေးဆိုင်များအထက် မျှော်စင်နှစ်ခုကို အရင်ရှာကြည့်ပါ။",
+      "photoTip": "လူသွားလမ်း လွတ်ရာမှ မျှော်စင်နှစ်ခုကို ဒေါင်လိုက်ထည့်ရိုက်ပါ။ အထူးသဖြင့် သောကြာနေ့၌ အဝင်ကို ဖယ်ထားပါ။",
+      "stewardship": "ဤဗလီတွင် ဘင်္ဂါလီဆွန်နီအသိုက်အဝန်း ဝတ်ပြုသည်။ ဧည့်ဝင်ခွင့်ကို တံခါးဝတွင် မေးပါ။"
+    },
+    "ja": {
+      "history": "ベンガル系ムスリムのために建てられ、今も金曜礼拝の場です。店が並ぶ街路から二つの塔を目印にすると正面が見つかります。",
+      "photoTip": "空いた公共歩道から二つの塔頂を縦構図に入れ、特に金曜は礼拝入口を空けます。",
+      "stewardship": "ベンガル系スンニ派の信徒が礼拝に使うモスクです。見学できる時間は入口で尋ねます。"
+    },
+    "ko": {
+      "history": "벵골계 무슬림 공동체를 위해 세워져 지금도 금요 예배에 쓰입니다. 가까운 상점들 위로 보이는 두 탑을 먼저 찾으면 정면을 알아보기 쉽습니다.",
+      "photoTip": "여유 있는 공공 보도에서 두 탑 꼭대기를 세로로 담고, 특히 금요일에는 예배 입구를 비워 두세요.",
+      "stewardship": "벵골계 수니파 신도들이 사용하는 모스크입니다. 예배 시간 외에 관람할 수 있는지 입구에서 문의하세요."
+    },
+    "managementSource": "https://travelyangon.com/bengali-sunni-jameh-mosque/"
+  },
+  "gandhi-hall-yangon": {
+    "en": {
+      "history": "The hall on Merchant Street is part of the story of Indian organizations and public gathering in colonial and postcolonial Yangon. The corner view shows the repeated tall openings on both street faces and the way the upper building rises above the active retail frontage.",
+      "photoTip": "Stand back on the public pavement at Merchant Street and Bo Aung Kyaw Street. Take an angled picture with both elevations before walking toward Strand Road."
+    },
+    "zh": {
+      "history": "商人街的甘地纪念堂记录了仰光印度社群团体和公共集会的一段历史。转角能同时看到两侧反复出现的高窗，以及楼上立面如何高出临街店面。",
+      "photoTip": "在商人街与波昂觉街交会处人行道上退开，从斜角拍下两面立面，再向江岸方向走。"
+    },
+    "my": {
+      "history": "ကုန်သည်လမ်းရှိ ခန်းမသည် ရန်ကုန် အိန္ဒိယနွယ်အဖွဲ့များနှင့် လူထုစုဝေးပွဲများ၏ သမိုင်းကို ပြသည်။ ထောင့်မှ အပေါ်ထပ် ပြတင်းမြင့်များ ဆက်တိုက်ပေါ်နေသည်ကို ကြည့်ပါ။",
+      "photoTip": "ကုန်သည်လမ်းနှင့် ဗိုလ်အောင်ကျော်လမ်းထောင့် လူသွားလမ်းမှ မျက်နှာစာနှစ်ဖက်ကို စောင်းရိုက်ပြီး ကမ်းနားဘက် ဆက်သွားပါ။"
+    },
+    "ja": {
+      "history": "マーチャント通りの会館はインド系団体と集会の歴史を伝えます。角からは両側に並ぶ背の高い開口部と店先の上の外壁が見えます。",
+      "photoTip": "マーチャント通りとボーアウンチョー通りの歩道で少し下がり、二つの立面を斜めに写します。"
+    },
+    "ko": {
+      "history": "머천트 스트리트의 기념관은 인도계 단체와 공개 집회의 역사를 보여 줍니다. 모퉁이에서 두 거리 쪽의 높은 창과 상점 위 외벽을 동시에 볼 수 있습니다.",
+      "photoTip": "머천트 스트리트와 보 아웅 쪼 스트리트의 보도에서 물러나 두 면을 비스듬히 담은 뒤 강변으로 걸으세요."
+    }
+  },
+  "surti-sunni-jamah-mosque": {
+    "en": {
+      "history": "This 35th Street mosque reflects the Surti trading community’s history in colonial Yangon. Its place among narrow frontages means that a view from down the street often makes the tower easier to pick out than standing directly at the door.",
+      "photoTip": "From an open point on 35th Street, use the local shopfronts as context and include the upper mosque tower. Give people arriving for prayer priority at the entrance.",
+      "stewardship": "The mosque continues to serve the Surti Muslim congregation for daily prayers. For a visit beyond the public street view, ask at the entrance."
+    },
+    "zh": {
+      "history": "35街的清真寺见证了苏尔蒂社群在仰光经商和定居的历史。周围立面密集，沿街稍往后走，比站在门前更容易看见塔楼。",
+      "photoTip": "从35街有空间停留的一侧取景，画面下方带一点街边店铺，上方保留塔楼。礼拜时让出通道。",
+      "stewardship": "清真寺至今仍供苏尔蒂穆斯林社群日常礼拜。在街边看过外观后，若想入内可在入口询问。"
+    },
+    "my": {
+      "history": "၃၅ လမ်းဗလီသည် ကိုလိုနီခေတ် ဆူရတီကုန်သည်အသိုက်အဝန်း သမိုင်းကို ပြသည်။ လမ်းကျဉ်း၌ တံခါးဝထက် ခပ်ဝေးဝေးမှ မျှော်စင်ကို ပိုမြင်ရသည်။",
+      "photoTip": "၃၅ လမ်း လွတ်ရာမှ ဆိုင်တန်းနှင့် ဗလီမျှော်စင်ကို တွဲရိုက်ပါ။ ဝတ်ပြုသူများကို လမ်းဖယ်ပေးပါ။",
+      "stewardship": "ဆူရတီမွတ်စလင်အသိုက်အဝန်းက ဤဗလီတွင် နေ့စဉ်ဝတ်ပြုသည်။ လမ်းပေါ်မှ အပြင်ကြည့်ပြီး အတွင်းဝင်လိုပါက တံခါးဝတွင် မေးပါ။"
+    },
+    "ja": {
+      "history": "35番通りのモスクはスルティ系商人の歴史を伝えます。間口が密集する街路では入口の前より少し離れた方が塔を見つけやすくなります。",
+      "photoTip": "35番通りの空いた地点から店先とモスクの塔を一緒に写し、礼拝の入口を空けます。",
+      "stewardship": "スルティ系の信徒が日々の礼拝に使うモスクです。公道からの見学に加え、内部を見たい場合は入口で尋ねます。"
+    },
+    "ko": {
+      "history": "35번가 모스크는 수르티 상인 공동체의 역사를 전합니다. 밀집한 거리에서는 문 앞보다 조금 물러서야 탑이 잘 보입니다.",
+      "photoTip": "35번가에서 공간이 있는 지점을 골라 점포와 모스크 탑을 함께 담고 예배객에게 입구를 양보하세요.",
+      "stewardship": "수르티 무슬림 공동체가 일상 예배를 드리는 모스크입니다. 길에서 외관을 본 뒤 입장을 원하면 입구에서 문의하세요."
+    },
+    "managementSource": "https://travelyangon.com/heritage-buildings-and-historical-legacy-of-yangon/"
+  }
+}

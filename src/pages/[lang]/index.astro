@@ -24,7 +24,8 @@ import HiddenRules from '../../components/HiddenRules.astro';
 import Reviews from '../../components/Reviews.astro';
 import TopicLinks from '../../components/TopicLinks.astro';
 import MapEmbed from '../../components/MapEmbed.astro';
-import { nearbyLabels } from '../../lib/nearby';
+import { nearbyLabels, places, placeText, type NearbyLanguage } from '../../lib/nearby';
+import { editorialLabels } from '../../lib/nearby-editorial';
 import NightAndNearby from '../../components/NightAndNearby.astro';
 import DeepDive from '../../components/DeepDive.astro';
 import Downloads from '../../components/Downloads.astro';
@@ -80,11 +81,18 @@ const faqLd = (() => {
   <Stewardship />
   <Lodging />
   <MapEmbed />
-  <div class="max-w-6xl mx-auto px-4 pb-8">
+  <section id="nearby-guides" aria-labelledby="nearby-guides-title" class="max-w-6xl mx-auto px-4 pb-8">
+    <h2 id="nearby-guides-title" class="font-display text-2xl font-semibold mb-3">{nearbyLabels[lang]}</h2>
+    <p class="mb-4">{editorialLabels[lang as NearbyLanguage].homeIntro}</p>
+    <ul class="mb-4 grid grid-cols-2 sm:grid-cols-3 gap-3">
+      {places.filter((place) => ['maha-bandula-park', 'yangon-city-hall', 'the-secretariat', 'botahtaung-pagoda', 'bogyoke-aung-san-market', 'kandawgyi-lake'].includes(place.slug)).map((place) => (
+        <li><a class="block h-full rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] px-4 py-3 text-[var(--accent)]" href={`/${lang}/nearby/${place.slug}/`}>{placeText(place, lang as NearbyLanguage).name}</a></li>
+      ))}
+    </ul>
     <a href={`/${lang}/nearby/`} class="inline-flex rounded-2xl border border-[var(--border-color)] bg-[var(--card-bg)] px-5 py-3 font-semibold text-[var(--accent)]">
       {nearbyLabels[lang]}
     </a>
-  </div>
+  </section>
   <NightAndNearby />
   <Downloads />
   <FAQ />

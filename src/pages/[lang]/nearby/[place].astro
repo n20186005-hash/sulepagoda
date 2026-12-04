@@ -1,7 +1,8 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { siteConfig } from '../../../config';
-import { heritageSource, mapFor, nearbyAlternates, nearbyCopyFor, nearbyLabels, nearbyLanguages, placeImage, places, placeText, tourismMap, visitDetails, type NearbyLanguage, type NearbyPlace } from '../../../lib/nearby';
+import { aboutHeading, editorialFor, editorialLabels } from '../../../lib/nearby-editorial';
+import { heritageSource, mapFor, nearbyAlternates, nearbyCopyFor, nearbyLabels, nearbyLanguages, placeImage, places, placeText, routeFromSule, tourismMap, visitDetails, type NearbyLanguage, type NearbyPlace } from '../../../lib/nearby';
 
 export const prerender = true;
 export function getStaticPaths() {
@@ -15,6 +16,10 @@ const { place } = Astro.props as { place: NearbyPlace };
 const { name, body: description, route } = placeText(place, lang);
 const image = placeImage(place);
 const map = mapFor(place);
+const travel = routeFromSule(place);
+const copy = editorialLabels[lang];
+const editorial = editorialFor(place, lang);
+const next = places.find((other) => other.slug === editorial.nextSlug);
 const alternates = nearbyAlternates(`${place.slug}/`);
 const index = nearbyAlternates();
 const { hours, admission, photos, source } = visitDetails(place, lang);
@@ -26,7 +31,7 @@ const faq = [
   [local('Where is it?', '景点在哪里？'), place.address + ', Yangon'],
   [local('When should I visit?', '什么时候去合适？'), hours],
   [local('What does a visit cost?', '参观要花多少钱？'), admission],
-  [local('Where can I take photos?', '在哪里拍照合适？'), photos],
+  [local('Where can I take photos?', '在哪里拍照合适？'), editorial.photoTip],
   [local('How should I plan my first stop?', '到达后先去哪里？'), route],
 ];
 const crumbs = [
@@ -71,6 +76,16 @@ const structuredData = [
         </figure>
       </header>
 
+      <section aria-labelledby="about-place" class="rounded-2xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5 sm:p-6">
+        <h2 id="about-place" class="font-display text-2xl font-semibold mb-3">{aboutHeading(lang, name)}</h2>
+        {editorial.stewardship
+          ? <p class="mb-3">{editorial.stewardship}</p>
+          : place.manager && <p class="mb-3"><strong>{copy.manager}</strong> · <span lang="en">{place.manager}</span></p>}
+        <h3 class="font-display text-lg font-semibold mb-2">{copy.history}</h3>
+        <p class="leading-relaxed">{editorial.history}</p>
+        {editorial.managementSource && <a class="mt-3 inline-block text-sm underline" href={editorial.managementSource}>{copy.contact}</a>}
+      </section>
+
       <section class="rounded-2xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5">
         <h2 class="font-display text-2xl font-semibold mb-4">{local('Essential information', '基础信息')}</h2>
         <dl class="space-y-3">
@@ -84,19 +99,31 @@ const structuredData = [
 
       <section>
         <h2 class="font-display text-2xl font-semibold mb-3">{local('Visit route', '游览路线')}</h2>
-        <p>{route}</p>
+        <ol class="list-decimal pl-6 space-y-2">
+          <li><a class="underline text-[var(--accent)]" href={travel.url}>{copy.fromSule}</a></li>
+          <li>{route}</li>
+          {next && <li><a class="underline text-[var(--accent)]" href={`/${lang}/nearby/${next.slug}/`}>{local('Explore nearby', '探索周边')} · {placeText(next, lang).name}</a></li>}
+        </ol>
       </section>
 
       <section>
         <h2 class="font-display text-2xl font-semibold mb-3">{local('Photography and visiting tips', '拍照机位与游览须知')}</h2>
+        <p class="mb-3">{editorial.photoTip}</p>
         <p>{photos}</p>
+        {editorial.extraPhoto && <figure class="mt-5">
+          <img src={editorial.extraPhoto.path} alt={name} width={editorial.extraPhoto.width} height={editorial.extraPhoto.height} class="w-full h-auto rounded-2xl" loading="lazy" />
+          <figcaption class="mt-2 text-sm text-[var(--text-muted)]">{editorial.extraPhoto.credit} · <a class="underline" href={editorial.extraPhoto.source}>{local('Photo source', '照片来源')}</a></figcaption>
+        </figure>}
       </section>
 
       <section>
         <h2 class="font-display text-2xl font-semibold mb-3">{local('Getting there', '交通指南')}</h2>
-        <p>{local('Use the address below as your destination when planning a walk or arranging a taxi from Sule Pagoda.', '从苏雷佛塔步行或打车出发时，用下方地址作为目的地。')}</p>
+        <p>{travel.mode === 'walking' ? copy.walk : copy.drive}</p>
         <p class="my-2">{place.address}, Yangon</p>
-        <a class="font-semibold text-[var(--accent)]" href={map}>{local('Map and directions', '地图与路线')}</a>
+        <div class="flex flex-wrap gap-x-5 gap-y-3">
+          <a class="font-semibold text-[var(--accent)]" href={map}>{local('Map and directions', '查看景点地图')}</a>
+          <a class="font-semibold text-[var(--accent)]" href={travel.url}>{copy.fromSule}</a>
+        </div>
       </section>
 
       <section>
@@ -108,6 +135,10 @@ const structuredData = [
         <h2 class="font-display text-2xl font-semibold mb-3">{local('Frequently asked questions', '常见问题')}</h2>
         <div class="space-y-3">
           {faq.map(([question, answer]) => <details class="rounded-2xl border border-[var(--border-color)] bg-[var(--card-bg)] p-4"><summary class="cursor-pointer font-semibold">{question}</summary><p class="mt-3">{answer}</p></details>)}
+          {next && <details class="rounded-2xl border border-[var(--border-color)] bg-[var(--card-bg)] p-4">
+            <summary class="cursor-pointer font-semibold">{copy.next}</summary>
+            <a class="mt-3 inline-block underline text-[var(--accent)]" href={`/${lang}/nearby/${next.slug}/`}>{placeText(next, lang).name}</a>
+          </details>}
         </div>
       </section>
 
