@@ -2,6 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { siteConfig } from '../../../config';
 import { guideFor } from '../../../lib/nearby-guide';
+import { managementName } from '../../../lib/nearby-management';
 import { aboutHeading, editorialFor, editorialLabels } from '../../../lib/nearby-editorial';
 import { heritageSource, mapFor, nearbyAlternates, nearbyCopyFor, nearbyLabels, nearbyLanguages, placeImage, places, placeText, routeFromSule, tourismMap, visitDetails, type NearbyLanguage, type NearbyPlace } from '../../../lib/nearby';
 
@@ -21,6 +22,7 @@ const travel = routeFromSule(place);
 const copy = editorialLabels[lang];
 const editorial = editorialFor(place, lang);
 const guide = guideFor(place, lang);
+const manager = managementName(place, lang);
 const labels = guide.labels;
 const next = places.find((other) => other.slug === editorial.nextSlug);
 const alternates = nearbyAlternates(`${place.slug}/`);
@@ -113,7 +115,7 @@ const structuredData = [
         <h2 id="about-place" class="font-display text-2xl font-semibold mb-3">{aboutHeading(lang, name)}</h2>
         {editorial.stewardship
           ? <p class="leading-relaxed">{editorial.stewardship}</p>
-          : place.manager && <p><strong>{copy.manager}</strong> · <span lang="en">{place.manager}</span></p>}
+          : manager && <p><strong>{copy.manager}</strong> · {manager}</p>}
         {editorial.managementSource && <a class="mt-3 inline-block text-sm underline" href={editorial.managementSource}>{copy.contact}</a>}
       </section>
 
@@ -123,7 +125,7 @@ const structuredData = [
           <tbody class="divide-y divide-[var(--border-color)]">
             <tr><th scope="row" class="w-1/3 py-3 pr-3 text-start align-top">{labels.type}</th><td class="py-3">{guide.type}</td></tr>
             <tr><th scope="row" class="py-3 pr-3 text-start align-top">{local('Address', '地址')}</th><td class="py-3" lang="en">{address}</td></tr>
-            {place.manager && <tr><th scope="row" class="py-3 pr-3 text-start align-top">{local('Management', '管理主体')}</th><td class="py-3" lang="en">{place.manager}</td></tr>}
+            {manager && <tr><th scope="row" class="py-3 pr-3 text-start align-top">{local('Management', '管理主体')}</th><td class="py-3">{manager}</td></tr>}
             <tr><th scope="row" class="py-3 pr-3 text-start align-top">{labels.hours}</th><td class="py-3"><a class="underline text-[var(--accent)]" href="#opening-hours">{hours}</a></td></tr>
             <tr><th scope="row" class="py-3 pr-3 text-start align-top">{labels.tickets}</th><td class="py-3"><a class="underline text-[var(--accent)]" href="#tickets">{admission}</a></td></tr>
             <tr><th scope="row" class="py-3 pr-3 text-start align-top">{labels.timeZone}</th><td class="py-3">UTC+06:30</td></tr>

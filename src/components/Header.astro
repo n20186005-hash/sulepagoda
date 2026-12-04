@@ -6,6 +6,7 @@ interface Props {
 }
 
 const { alternateUrls } = Astro.props;
+const menuLabel: Record<string, string> = { en: 'Toggle menu', zh: '展开或收起菜单', my: 'မီနူး ဖွင့်ရန် သို့မဟုတ် ပိတ်ရန်', ja: 'メニューを開閉する', ko: '메뉴 열기 또는 닫기' };
 const availableLanguages = languagesList.filter((locale) => !alternateUrls || alternateUrls[locale]);
 
 const { lang, messages } = getI18n(Astro.url);
@@ -34,7 +35,7 @@ const switchTo = (l: string) => alternateUrls?.[l] ?? (pageSeg ? `/${l}/${pageSe
     </nav>
 
     <div class="flex items-center gap-2 sm:gap-3">
-      <button type="button" id="mobile-menu-toggle" class="md:hidden w-9 h-9 rounded-lg border flex items-center justify-center text-lg" style="border-color: var(--border-color); color: var(--text-primary);" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+      <button type="button" id="mobile-menu-toggle" class="md:hidden w-9 h-9 rounded-lg border flex items-center justify-center text-lg" style="border-color: var(--border-color); color: var(--text-primary);" aria-label={menuLabel[lang]} aria-expanded="false" aria-controls="mobile-menu">
         ☰
       </button>
 
