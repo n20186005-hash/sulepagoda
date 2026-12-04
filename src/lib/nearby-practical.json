@@ -1,0 +1,706 @@
+{
+  "yangon-city-hall": {
+    "en": {
+      "tip": "Read the Burmese-style roof silhouette from Maha Bandula Park, then cross at the junction to see the covered entrance and its relationship to Sule Pagoda. This stop fits into a civic-square walk; allow more time for the park and former court than for the municipal frontage alone.",
+      "highlight": "Tiered central tower, symmetrical wings and a clear park-side view."
+    },
+    "zh": {
+      "tip": "在班杜拉公园先看缅式屋顶轮廓，再从路口横过街道看门廊与苏雷佛塔的相对位置。把这里排进市政广场步行线，公园和旧法院值得多留一点时间。",
+      "highlight": "中央多层屋塔、对称两翼、公园一侧的全景。"
+    },
+    "my": {
+      "tip": "မဟာဗန္ဓုလပန်းခြံမှ မြန်မာ့ခေါင်မိုးပုံကို ကြည့်ပြီး လမ်းဆုံမှ ကူးကာ ဝင်မုခ်နှင့် ဆူးလေဘုရား၏ နေရာဆက်စပ်ပုံကို ကြည့်ပါ။ ပန်းခြံနှင့် တရားရုံးဟောင်းအတွက် အချိန်ပိုချန်ပါ။",
+      "highlight": "အဆင့်ဆင့် အလယ်မျှော်စင်၊ အချိုးညီအတောင်နှစ်ဖက်နှင့် ပန်းခြံဘက်မြင်ကွင်း။"
+    },
+    "ja": {
+      "tip": "マハバンドゥーラ公園からミャンマー式の屋根を眺め、交差点を渡って玄関とスーレー・パゴダの位置関係を見ます。公園と旧法院にも時間を配分しましょう。",
+      "highlight": "重層の中央塔、左右対称の翼棟、公園側からの全景。"
+    },
+    "ko": {
+      "tip": "마하 반둘라 공원에서 미얀마식 지붕을 본 뒤 교차로에서 건너 현관과 술레 파고다의 위치를 비교하세요. 공원과 옛 법원을 볼 시간도 남겨 두세요.",
+      "highlight": "다층 중앙탑, 대칭 날개 건물, 공원 쪽 전경."
+    }
+  },
+  "maha-bandula-park": {
+    "en": {
+      "tip": "Enter on the Sule side for the obelisk, then use the paths along the edge for views of City Hall and the former High Court. Put the lawn crossing early in the walk and use the shaded edges for breaks later.",
+      "highlight": "The Independence Monument, open lawn and the skyline of the civic square."
+    },
+    "zh": {
+      "tip": "从苏雷佛塔一侧入园先看独立纪念碑，再沿边缘步道转向市政厅和旧法院。把横穿开阔草坪的路段排在前面，稍后在边缘的树荫下休息。",
+      "highlight": "独立纪念碑、开阔草坪、市政广场的建筑轮廓。"
+    },
+    "my": {
+      "tip": "ဆူးလေဘုရားဘက်မှ ဝင်ပြီး လွတ်လပ်ရေးကျောက်တိုင်ကို ကြည့်ပါ။ အစွန်းလမ်းမှ မြို့တော်ခန်းမနှင့် တရားရုံးဟောင်းကို မြင်ရသည်။ မြက်ခင်းလမ်းကို အစောပိုင်းလျှောက်ပြီး အရိပ်တွင် နားပါ။",
+      "highlight": "လွတ်လပ်ရေးကျောက်တိုင်၊ မြက်ခင်းနှင့် မြို့ပြအဆောက်အအုံများ၏ ပုံရိပ်။"
+    },
+    "ja": {
+      "tip": "スーレー側から記念塔へ進み、園縁の道から市庁舎と旧法院を見ます。芝生沿いを先に歩き、後で木陰を休憩に使います。",
+      "highlight": "独立記念塔、広い芝生、市庁舎前広場の街並み。"
+    },
+    "ko": {
+      "tip": "술레 쪽에서 기념탑으로 들어간 뒤 가장자리 길에서 시청과 옛 법원을 보세요. 열린 잔디밭 구간을 먼저 걷고 그늘에서 쉬세요.",
+      "highlight": "독립기념탑, 넓은 잔디밭, 시청 광장의 건물 윤곽."
+    }
+  },
+  "high-court-building": {
+    "en": {
+      "tip": "The park gives room to see the full frontage; Pansodan Street gives the side view of the repeated windows. If you only have a short stop, use the park side first to see the clock tower without entering any office grounds.",
+      "highlight": "Red-brick masonry, rows of arched windows and the park-facing clock tower."
+    },
+    "zh": {
+      "tip": "公园一侧留有观看长立面的空间，班梭丹街则适合观察重复排列的侧窗。时间短就先去公园一侧，从公共区域看清钟楼。",
+      "highlight": "红砖立面、成排拱窗、面向公园的钟楼。"
+    },
+    "my": {
+      "tip": "ပန်းခြံဘက်မှ မျက်နှာစာအပြည့်၊ ပန်းဆိုးတန်းဘက်မှ ပြတင်းတန်းကို ကြည့်ပါ။ အချိန်တိုလျှင် ရုံးဝင်းမဝင်ဘဲ ပန်းခြံဘက်မှ နာရီစင်ကို အရင်ကြည့်ပါ။",
+      "highlight": "အုတ်နီမျက်နှာစာ၊ မုခ်ဝိုင်းပြတင်းတန်းနှင့် ပန်းခြံဘက် မျှော်စင်နာရီ။"
+    },
+    "ja": {
+      "tip": "公園側から正面全体、パンソーダン通りから連続する側窓を見ます。短時間なら公園側から時計塔を先に眺めましょう。",
+      "highlight": "赤れんがの壁、連続するアーチ窓、公園側から見える時計塔。"
+    },
+    "ko": {
+      "tip": "공원 쪽에서는 정면 전체, 판소단 스트리트에서는 반복되는 측면 창을 볼 수 있습니다. 시간이 짧다면 공원에서 시계탑부터 보세요.",
+      "highlight": "붉은 벽돌, 이어지는 아치 창, 공원 쪽 시계탑."
+    }
+  },
+  "the-secretariat": {
+    "en": {
+      "tip": "Book the heritage tour around its departure time and arrive through the designated visitor entrance. Use any wait before the tour for the brick frontage and courtyard sightline; keep interior rooms for the guided portion.",
+      "highlight": "Red-brick wings, a broad courtyard and a guided route through part of the former government complex."
+    },
+    "zh": {
+      "tip": "按发团时段安排历史建筑导览，从指定访客入口进入。等候时先看红砖外立面和庭院的视线，室内房间留给讲解行程。",
+      "highlight": "红砖侧翼、开阔庭院、穿过部分旧行政建筑的讲解路线。"
+    },
+    "my": {
+      "tip": "လမ်းညွှန်ခရီးစဉ်အချိန်ကို ကြိုရွေးပြီး ဧည့်ဝင်ပေါက်မှ ဝင်ပါ။ စောင့်ချိန်တွင် အုတ်နီမျက်နှာစာနှင့် ခြံဝင်းကို ကြည့်ပြီး အတွင်းခန်းများကို လမ်းညွှန်နှင့် ကြည့်ပါ။",
+      "highlight": "အုတ်နီအတောင်များ၊ ကျယ်ဝန်းသော ခြံဝင်းနှင့် အစိုးရရုံးဟောင်း တစ်စိတ်တစ်ပိုင်းသို့ လမ်းညွှန်ခရီး။"
+    },
+    "ja": {
+      "tip": "ツアーの出発時刻に合わせて指定入口へ。待ち時間は赤れんがの外観と中庭の見通しに使い、屋内はガイドに沿って見学します。",
+      "highlight": "赤れんがの翼棟、広い中庭、旧官庁建築の一部を巡るツアー。"
+    },
+    "ko": {
+      "tip": "해설 출발 시간에 맞춰 지정 입구로 가세요. 대기 중에는 붉은 벽돌 정면과 안뜰을 보고 실내는 해설 동선에서 관람하세요.",
+      "highlight": "붉은 벽돌 날개동, 넓은 마당, 옛 행정 청사 일부를 둘러보는 해설."
+    }
+  },
+  "bogyoke-aung-san-market": {
+    "en": {
+      "tip": "Use the main entrance as a meeting point and take one aisle at a time. For textiles, look at the weave and finish before comparing price; for lacquerware, check the lid and rim where wear is easy to see.",
+      "highlight": "Historic market arcades with longyi fabrics, lacquerware and jewelry sold in separate stalls."
+    },
+    "zh": {
+      "tip": "把市场主入口定为会合点，再逐条走内巷。买布料先摸织纹、看收边再比价，挑漆器时留意盖口和器沿是否磨损。",
+      "highlight": "历史市集的拱廊，以及分布在不同摊位的笼基布料、漆器和珠宝。"
+    },
+    "my": {
+      "tip": "ဈေးအဝင်ကို ဆုံရာထားပြီး လမ်းတစ်ကြောင်းစီ လျှောက်ပါ။ အထည်ဝယ်လျှင် ရက်သားနှင့် အနားသတ်ကို ကြည့်ပြီး ဈေးနှိုင်းပါ။ ယွန်းထည်အဖုံးနှင့် အနားကို စစ်ပါ။",
+      "highlight": "သမိုင်းဝင် ဈေးမုခ်တန်းနှင့် သီးခြားဆိုင်များရှိ လုံချည်အထည်၊ ယွန်းထည်နှင့် လက်ဝတ်ရတနာ။"
+    },
+    "ja": {
+      "tip": "正面入口を集合場所にして通路を一本ずつ回ります。布は織り目と端の仕上げ、漆器はふたや縁を見て選びます。",
+      "highlight": "歴史ある市場のアーケードと、店ごとに並ぶロンジー生地、漆器、宝飾品。"
+    },
+    "ko": {
+      "tip": "정문에서 만나기로 하고 골목을 하나씩 둘러보세요. 직물은 짜임과 끝단을, 칠기는 뚜껑과 테두리를 확인하세요.",
+      "highlight": "오래된 시장 아케이드와 점포별 론지 직물, 칠기, 장신구."
+    }
+  },
+  "yangon-central-station": {
+    "en": {
+      "tip": "View the tiered roof from the forecourt before moving inside for train information. If you are continuing by rail, use the actual departure board for your platform and keep the architecture stop separate from the time you need to board.",
+      "highlight": "Tiered station roofs, a broad forecourt and an active rail concourse below."
+    },
+    "zh": {
+      "tip": "先在站前广场看层叠屋顶，再进站查看列车信息。要乘车，就按出发屏确认站台，把拍建筑和赶车的时间分开算。",
+      "highlight": "层叠车站屋顶、开阔站前广场，以及仍在使用的铁路大厅。"
+    },
+    "my": {
+      "tip": "ဘူတာရှေ့မှ ပြာသာဒ်ပုံကို ကြည့်ပြီး ရထားအချက်အလက်အတွက် ဝင်ပါ။ ရထားစီးမည်ဆိုလျှင် ထွက်ခွာပြစာရင်းကို ကြည့်၍ စင်္ကြံရွေးပါ။",
+      "highlight": "အဆင့်ဆင့် ဘူတာအမိုး၊ ဘူတာရှေ့ နေရာကျယ်နှင့် လက်ရှိ အသုံးပြုနေသော ရထားခန်းမ။"
+    },
+    "ja": {
+      "tip": "駅前で重層屋根を眺めてから列車案内へ進みます。乗車する場合は出発案内でホームを確認し、建物を見る時間とは分けて計画します。",
+      "highlight": "駅舎の重層屋根、広い駅前広場、現役の鉄道コンコース。"
+    },
+    "ko": {
+      "tip": "역 광장에서 다층 지붕을 본 뒤 열차 안내를 확인하세요. 승차할 경우 출발 게시판에서 승강장을 확인하고 건축을 보는 시간과 구분하세요.",
+      "highlight": "겹지붕 역 건물, 넓은 역 광장, 운영 중인 철도 대합실."
+    }
+  },
+  "holy-trinity-cathedral": {
+    "en": {
+      "tip": "Pair the cathedral with Bogyoke Market on foot. Pause across the road to see the roof and main entrance together, then go to the gate for visitor arrangements outside services.",
+      "highlight": "A market-street cathedral with an Anglican worship space and a prominent entrance façade."
+    },
+    "zh": {
+      "tip": "从昂山市场步行顺访座堂。先在对面看屋顶和主入口的全貌，再去门口了解礼拜时段以外的参观安排。",
+      "highlight": "位于市集街道旁的圣公会座堂，正门立面醒目。"
+    },
+    "my": {
+      "tip": "ဗိုလ်ချုပ်ဈေးနှင့် တွဲလျှောက်ပါ။ လမ်းတစ်ဖက်မှ အမိုးနှင့် ဝင်မုခ်ကို ကြည့်ပြီး ဝတ်ပြုချိန်ပြင်ပ ဧည့်ဝင်ခွင့်ကို တံခါးဝတွင် မေးပါ။",
+      "highlight": "ဈေးလမ်းဘေး အင်္ဂလီကန် ဝတ်ပြုဘုရားကျောင်းနှင့် ထင်ရှားသော ဝင်ပေါက်မျက်နှာစာ။"
+    },
+    "ja": {
+      "tip": "ボージョー市場と徒歩で組み合わせます。道路の向かいから屋根と正面入口を見て、礼拝以外の見学は門で尋ねます。",
+      "highlight": "市場通りに立つ聖公会の礼拝堂と存在感のある入口正面。"
+    },
+    "ko": {
+      "tip": "보족 시장과 도보로 묶어 보세요. 길 건너에서 지붕과 정문을 함께 보고 예배 외 관람은 입구에서 문의하세요.",
+      "highlight": "시장 거리 옆 성공회 예배 공간과 눈에 띄는 정면 입구."
+    }
+  },
+  "st-marys-cathedral": {
+    "en": {
+      "tip": "Start at the Bo Aung Kyaw Street frontage for a straight view of the two towers. If the visitor entrance is open outside Mass, pause inside for the nave and stained glass; keep the exterior walk as the core of a short visit.",
+      "highlight": "Twin towers from Bo Aung Kyaw Street, with a long nave and stained glass inside."
+    },
+    "zh": {
+      "tip": "先在波昂觉街正面看双塔。弥撒之外遇到访客入口开放，就进内看中殿与彩窗；只安排短停时，以外观步行为主。",
+      "highlight": "从波昂觉街可见的双塔，以及室内纵深中殿和彩绘玻璃。"
+    },
+    "my": {
+      "tip": "ဗိုလ်အောင်ကျော်လမ်းမှ မျှော်စင်နှစ်ခုကို တည့်တည့်ကြည့်ပါ။ မစ္ဆားချိန်ပြင်ပ ဝင်ခွင့်ရှိလျှင် ခန်းမနှင့် မှန်ရောင်စုံကို ကြည့်ပါ။",
+      "highlight": "ဗိုလ်အောင်ကျော်လမ်းမှ မြင်ရသော မျှော်စင်နှစ်ခု၊ အတွင်းခန်းမရှည်နှင့် မှန်ရောင်စုံ။"
+    },
+    "ja": {
+      "tip": "ボーアウンチョー通りから双塔を正面に見ます。ミサの時間を外して見学入口が開いていれば、身廊とステンドグラスへ進みます。",
+      "highlight": "ボーアウンチョー通りから見える双塔、内部の長い身廊とステンドグラス。"
+    },
+    "ko": {
+      "tip": "보 아웅 쪼 스트리트에서 두 탑을 정면으로 보세요. 미사 외 시간에 관람 입구가 열려 있으면 본당과 스테인드글라스를 둘러보세요.",
+      "highlight": "보 아웅 쪼 스트리트에서 보이는 쌍탑, 긴 본당, 스테인드글라스."
+    }
+  },
+  "musmeah-yeshua-synagogue": {
+    "en": {
+      "tip": "Save the house number before walking down 26th Street: it is a small doorway in a narrow street. Arrange interior access with the congregation before making it the centerpiece of your Chinatown outing.",
+      "highlight": "A discreet 26th Street entrance and an interior connected with Yangon's Jewish community."
+    },
+    "zh": {
+      "tip": "进26街前记下门牌，窄街上的会堂门面容易走过。计划把室内参观作为唐人街行程重点时，先与会堂社群安排到访。",
+      "highlight": "26街上低调的门面，与仰光犹太社群历史有关的会堂内部。"
+    },
+    "my": {
+      "tip": "၂၆ လမ်းထဲမဝင်မီ အိမ်နံပါတ် မှတ်ထားပါ။ လမ်းကျဉ်းထဲ တံခါးပေါက်သေးသည်။ အတွင်းကြည့်လိုလျှင် အသင်းဝင်များနှင့် ကြိုတင်စီစဉ်ပါ။",
+      "highlight": "၂၆ လမ်းရှိ သေးငယ်သော ဝင်ပေါက်နှင့် ရန်ကုန် ဂျူးအသိုင်းအဝိုင်းနှင့် ဆက်နွှယ်သော အတွင်းခန်း။"
+    },
+    "ja": {
+      "tip": "26番街に入る前に番地を控えます。細い通りに小さな入口があり、屋内を旅程の中心にするなら会衆と見学を調整します。",
+      "highlight": "26番街の控えめな入口と、ヤンゴンのユダヤ人社会に結びつく内部。"
+    },
+    "ko": {
+      "tip": "26번가에 들어가기 전 번지를 저장하세요. 좁은 거리에 작은 문이 있습니다. 실내 방문이 일정의 중심이라면 회중과 입장을 미리 조율하세요.",
+      "highlight": "26번가의 작은 입구와 양곤 유대인 공동체의 내력을 보여 주는 실내."
+    }
+  },
+  "kheng-hock-keong": {
+    "en": {
+      "tip": "Approach from Strand Road and look up before stepping over the threshold: the roof figures and lanterns are two distinct layers. Leave the center path to worshippers and look at the altar from the side.",
+      "highlight": "Sculpted roof ridges, hanging lanterns and a working altar in the Strand Road temple."
+    },
+    "zh": {
+      "tip": "从斯特兰德路到庙门，跨门槛前先抬头看屋脊人物与下方灯笼的两层装饰；入内给进香者留出中路，从侧边看供台。",
+      "highlight": "斯特兰德路庙宇的雕塑屋脊、悬挂灯笼和日常供奉的神坛。"
+    },
+    "my": {
+      "tip": "ကမ်းနားလမ်းဘက်မှ ရောက်လျှင် တံခါးမကျော်မီ အမိုးရုပ်များနှင့် မီးပုံးတန်းကို ကြည့်ပါ။ ဝတ်ပြုသူများအတွက် အလယ်လမ်းဖယ်၍ ဘေးမှ ပူဇော်စင်ကို ကြည့်ပါ။",
+      "highlight": "ကမ်းနားလမ်းဘုရားကျောင်း၏ အမိုးရုပ်တန်း၊ မီးပုံးနှင့် လက်ရှိ ပူဇော်စင်။"
+    },
+    "ja": {
+      "tip": "ストランド通りから進み、敷居を越える前に棟飾りと提灯の二層を見ます。参拝の中央動線を空け、祭壇は脇から眺めます。",
+      "highlight": "ストランド通りの廟の棟飾り、吊り提灯、日々の祭壇。"
+    },
+    "ko": {
+      "tip": "스트랜드 로드에서 접근해 문턱을 넘기 전에 지붕 조각과 등 장식을 보세요. 참배객 통로를 비우고 제단은 옆에서 보세요.",
+      "highlight": "스트랜드 로드 사원의 지붕 조각, 등, 지금도 쓰는 제단."
+    }
+  },
+  "guanyin-gumiao": {
+    "en": {
+      "tip": "Find the Maha Bandula Road and Latha Street corner before threading through the market lanes. Look at the street-facing roofline first, then step aside by the entrance to observe how the offering space sits behind the busy threshold.",
+      "highlight": "A roofline set above Chinatown market streets and an offering area just inside the threshold."
+    },
+    "zh": {
+      "tip": "先认准班杜拉路与拉达街的转角，再进市场街巷。先看朝街屋脊，随后站到门侧，观察供奉空间怎样接在繁忙的门槛之后。",
+      "highlight": "唐人街市场巷道上方的庙宇屋脊，与紧邻门槛的供奉空间。"
+    },
+    "my": {
+      "tip": "ဈေးလမ်းကြားမဝင်မီ မဟာဗန္ဓုလလမ်းနှင့် လသာလမ်းထောင့်ကို ရှာပါ။ လမ်းဘက်ခေါင်မိုးကို အရင်ကြည့်ပြီး တံခါးဘေးမှ ပူဇော်ရာနေရာကို ကြည့်ပါ။",
+      "highlight": "တရုတ်တန်း ဈေးလမ်းအပေါ် မြင်ရသော အမိုးနှင့် ဝင်ပေါက်အတွင်း ပူဇော်ရာ။"
+    },
+    "ja": {
+      "tip": "市場の路地へ入る前にマハバンドゥーラ通りとラター通りの角を確認します。通り側の屋根を先に見て、入口の脇から奥の供物の空間を眺めます。",
+      "highlight": "中華街の市場通りに面した屋根と、敷居のすぐ内側の供物の場所。"
+    },
+    "ko": {
+      "tip": "시장 골목에 들어가기 전 마하 반둘라 로드와 라타 스트리트의 모퉁이를 찾으세요. 거리 쪽 지붕을 본 뒤 입구 옆에서 공양 공간을 살펴보세요.",
+      "highlight": "차이나타운 시장 거리 위의 지붕선과 문턱 안쪽 공양 공간."
+    }
+  },
+  "immanuel-baptist-church": {
+    "en": {
+      "tip": "Start on the park edge for the tower and move toward the street corner for the narrow façade. Arrange an interior visit outside worship instead of counting on the entrance being open throughout your walk.",
+      "highlight": "The tall tower frames a street corner just beside Maha Bandula Park."
+    },
+    "zh": {
+      "tip": "先在公园边看塔楼，再走到街角看窄立面。想入内就在礼拜之外安排参观，步行线以可以从街上看到的外观为重点。",
+      "highlight": "高耸塔楼标记了班杜拉公园旁的街角。"
+    },
+    "my": {
+      "tip": "ပန်းခြံအစွန်းမှ မျှော်စင်ကို ကြည့်ပြီး လမ်းထောင့်တွင် ကျဉ်းသောမျက်နှာစာကို ကြည့်ပါ။ အတွင်းကြည့်ရန် ဝတ်ပြုချိန်ပြင်ပ စီစဉ်ပါ။",
+      "highlight": "မဟာဗန္ဓုလပန်းခြံဘေး လမ်းထောင့်တွင် ထင်ရှားသော မျှော်စင်။"
+    },
+    "ja": {
+      "tip": "公園の縁から塔を見て、街角で細い正面に回ります。屋内を希望する場合は礼拝以外の見学時間を調整します。",
+      "highlight": "マハバンドゥーラ公園の角を示す高い塔。"
+    },
+    "ko": {
+      "tip": "공원 가장자리에서 탑을 본 뒤 모퉁이에서 좁은 정면을 보세요. 내부 방문은 예배 외 시간에 조율하세요.",
+      "highlight": "마하 반둘라 공원 옆 모퉁이에 솟은 교회 탑."
+    }
+  },
+  "the-strand-yangon": {
+    "en": {
+      "tip": "Use the Strand Road pavement for the full frontage before approaching the guest entrance. A meal or stay gives you more time with the building; pair a short exterior stop with the nearby post office instead.",
+      "highlight": "The Strand Road frontage, tall entrance and a short walk to the old postal and port buildings."
+    },
+    "zh": {
+      "tip": "先在斯特兰德路的人行道看完整立面，再走向酒店入口。想在建筑里多停留可以安排用餐或住宿，短停则适合接着步行看邮政总局。",
+      "highlight": "斯特兰德路的酒店立面、高入口，以及步行可接上的邮政和港务建筑。"
+    },
+    "my": {
+      "tip": "ဧည့်သည်ဝင်ပေါက်သို့ မသွားမီ ကမ်းနားလမ်းမှ မျက်နှာစာအပြည့်ကို ကြည့်ပါ။ စားသောက်ခြင်း သို့မဟုတ် တည်းခိုခြင်း စီစဉ်နိုင်ပြီး အချိန်တိုလျှင် စာတိုက်ကြီးဘက် ဆက်လျှောက်ပါ။",
+      "highlight": "ကမ်းနားလမ်း မျက်နှာစာ၊ မြင့်သောဝင်ပေါက်နှင့် စာတိုက်၊ ဆိပ်ကမ်းအဆောက်အအုံများသို့ ခဏလျှောက်ရသော လမ်း။"
+    },
+    "ja": {
+      "tip": "ストランド通りの歩道から正面全体を見てから宿泊客の入口へ。建物で長く過ごすなら食事や宿泊を手配し、短い外観見学なら郵便局へ歩きます。",
+      "highlight": "ストランド通りの正面、高い玄関、徒歩で続く郵便局と港湾建築。"
+    },
+    "ko": {
+      "tip": "스트랜드 로드 보도에서 정면 전체를 보고 투숙객 입구로 가세요. 식사나 숙박으로 시간을 더 보내거나 짧게 외관을 본 뒤 우체국으로 걸으세요.",
+      "highlight": "스트랜드 로드 정면과 높은 입구, 도보로 이어지는 우체국과 항만 건물."
+    }
+  },
+  "yangon-general-post-office": {
+    "en": {
+      "tip": "Walk around the corner from Strand Road to Bo Aung Kyaw Street to compare the two street fronts. Keep the counter entrance clear for customers and leave this visit as an exterior stop unless you have postal business.",
+      "highlight": "A two-street corner façade on the waterfront and a post office in daily use."
+    },
+    "zh": {
+      "tip": "从斯特兰德路绕到波昂觉街，比对两面立面。给办邮政业务的人留出柜台入口；只是看建筑，就沿公共人行道参观。",
+      "highlight": "江岸两条道路相接处的转角立面，以及仍在日常使用的邮局。"
+    },
+    "my": {
+      "tip": "ကမ်းနားလမ်းမှ ဗိုလ်အောင်ကျော်လမ်းထောင့်ကို ပတ်၍ မျက်နှာစာနှစ်ဖက်ကို ကြည့်ပါ။ စာတိုက်အသုံးပြုသူများအတွက် အဝင်ကို ဖယ်ထားပါ။",
+      "highlight": "မြစ်ကမ်း လမ်းနှစ်လမ်းဆုံ ရုံးမျက်နှာစာနှင့် လက်ရှိ အသုံးပြုနေသော စာတိုက်။"
+    },
+    "ja": {
+      "tip": "ストランド通りからボーアウンチョー通りへ角を回り、二つの立面を見比べます。利用者の入口を空け、建物見学は歩道から行います。",
+      "highlight": "河岸の二つの通りに面した角の立面と、現役の郵便局。"
+    },
+    "ko": {
+      "tip": "스트랜드 로드에서 보 아웅 쪼 스트리트로 돌아 두 입면을 비교하세요. 우편 업무를 보는 사람의 입구를 비워 두고 보도에서 외관을 보세요.",
+      "highlight": "강변 두 거리를 향한 모서리 입면과 운영 중인 우체국."
+    }
+  },
+  "yangon-custom-house": {
+    "en": {
+      "tip": "Walk the public frontage to see the clock tower and repeated window bays at different angles. Add the Port Authority building at the end of Pansodan Street for a short waterfront architecture pair.",
+      "highlight": "The waterfront clock tower and the rhythm of the Custom House windows."
+    },
+    "zh": {
+      "tip": "沿公开临街一侧，从不同角度观察钟楼与成排窗洞，再搭配班梭丹街尽头的港务局大楼，完成一段短距离滨江建筑步行。",
+      "highlight": "江岸钟楼与海关大楼的成列窗洞。"
+    },
+    "my": {
+      "tip": "အများသုံးလမ်းမှ နာရီစင်နှင့် ပြတင်းတန်းကို ထောင့်ပြောင်းကြည့်ပါ။ ပန်းဆိုးတန်းလမ်းအဆုံး ဆိပ်ကမ်းအာဏာပိုင်ရုံးနှင့် တွဲလျှောက်ပါ။",
+      "highlight": "မြစ်ကမ်း နာရီမျှော်စင်နှင့် အကောက်ခွန်ရုံး၏ ပြတင်းတန်းများ။"
+    },
+    "ja": {
+      "tip": "公道側を歩きながら時計塔と続く窓の角度を変えて眺めます。パンソーダン通り端の港湾庁舎とセットにすると短くまとまります。",
+      "highlight": "河岸の時計塔と税関の連続する窓。"
+    },
+    "ko": {
+      "tip": "공공 보도를 걸으며 시계탑과 반복되는 창을 다른 각도에서 보세요. 판소단 스트리트 끝 항만청 건물과 짧은 강변 코스로 묶으세요.",
+      "highlight": "강변 시계탑과 세관 창의 반복."
+    }
+  },
+  "myanma-port-authority-building": {
+    "en": {
+      "tip": "Follow Pansodan Street toward the waterfront for the long approach to the tower. Use the corner pavement to see the arched lower frontage and turn back through the city streets without entering operational port areas.",
+      "highlight": "An arch-lined base and an inland sightline down Pansodan Street to the tower."
+    },
+    "zh": {
+      "tip": "沿班梭丹街走向江岸，在长街视线中看塔楼。转角人行道可以看清下层拱廊，随后从公开街道折返，避开港口作业区域。",
+      "highlight": "下层成列拱廊，以及沿班梭丹街通向塔楼的长街视线。"
+    },
+    "my": {
+      "tip": "ပန်းဆိုးတန်းလမ်းမှ မြစ်ကမ်းဘက်သို့ လျှောက်ကာ မျှော်စင်ကို ကြည့်ပါ။ ထောင့်လူသွားလမ်းမှ အောက်မုခ်တန်းကို ကြည့်ပြီး ဆိပ်ကမ်းဝင်းမဝင်ဘဲ ပြန်လှည့်ပါ။",
+      "highlight": "အောက်ထပ် မုခ်တန်းနှင့် ပန်းဆိုးတန်းလမ်းတစ်လျှောက် မြင်ရသော မျှော်စင်။"
+    },
+    "ja": {
+      "tip": "パンソーダン通りを川へ向かい、長い通りの先の塔を見ます。角の歩道から下階のアーチを眺め、港湾区域に入らず折り返します。",
+      "highlight": "下層のアーチ列と、パンソーダン通りの先に見える塔。"
+    },
+    "ko": {
+      "tip": "판소단 스트리트를 따라 강변으로 걸으며 긴 거리 끝의 탑을 보세요. 모퉁이 보도에서 아래층 아치를 보고 항만 작업 구역에는 들어가지 마세요.",
+      "highlight": "아래층의 아치 열과 판소단 스트리트 끝 멀리 보이는 탑."
+    }
+  },
+  "botahtaung-pagoda": {
+    "en": {
+      "tip": "Start with the stupa courtyard before queuing for the interior. Keep shoes ready to remove at the sacred precinct and leave room to add the riverside after the visit, rather than using the waterfront as a shortcut into the shrine.",
+      "highlight": "The walk-through stupa interior and the contrast with the open riverside courtyard."
+    },
+    "zh": {
+      "tip": "先在院内看塔身，再排队走塔内空间。进入礼拜区域前准备脱鞋，参观结束后可另走江岸，把塔内与塔外的行程分开。",
+      "highlight": "可步入的佛塔内部，与开敞江岸院落形成的对照。"
+    },
+    "my": {
+      "tip": "အတွင်းဝင်ရန် တန်းမစီမီ ရင်ပြင်မှ စေတီကို ကြည့်ပါ။ ဖိနပ်ချွတ်ရန် ပြင်ဆင်ပြီး ဘုရားဖူးအပြီး မြစ်ကမ်းသို့ သီးခြား လျှောက်ပါ။",
+      "highlight": "အတွင်းလျှောက်နိုင်သော စေတီနှင့် မြစ်ကမ်းဘက် ဖွင့်လှစ်နေသော ရင်ပြင်။"
+    },
+    "ja": {
+      "tip": "内部に並ぶ前に境内から塔を見ます。礼拝区域で履物を脱げるようにし、川辺は参拝のあとに歩きます。",
+      "highlight": "中を歩ける仏塔と、開放的な川辺の境内。"
+    },
+    "ko": {
+      "tip": "실내에 줄 서기 전 뜰에서 불탑을 보세요. 신성 구역에서 신발을 벗을 준비를 하고 참배 후 강변을 별도로 걷습니다.",
+      "highlight": "안으로 걸어 들어가는 불탑과 열린 강변 뜰의 대비."
+    }
+  },
+  "shwedagon-pagoda": {
+    "en": {
+      "tip": "Name your entrance when arranging a drop-off, then take a circuit of the main platform and leave enough time to return to that same gate. Start with the central stupa and use the smaller shrines to observe details on the second part of the circuit.",
+      "highlight": "A golden central stupa ringed by satellite shrines, approached from four sides."
+    },
+    "zh": {
+      "tip": "打车时说明要从哪个门下车，在主平台绕塔一周并给返回同一入口留时间。先看主佛塔，下半段再留意沿途的小佛殿。",
+      "highlight": "从四侧入口抵达的金色主佛塔，周围布有小佛殿。"
+    },
+    "my": {
+      "tip": "တက္ကစီဆင်းမည့် မုခ်ကို သတ်မှတ်ပြီး ရင်ပြင်တစ်ပတ်လျှောက်ကာ ထိုမုခ်သို့ ပြန်ချိန်ချန်ပါ။ ပင်မစေတီကို အရင်ကြည့်ပြီး နောက်ပိုင်းတွင် စေတီငယ်များကို ကြည့်ပါ။",
+      "highlight": "မျက်နှာလေးဘက်မှ တက်နိုင်သော ရွှေစေတီကြီးနှင့် ပတ်လည် စေတီငယ်များ။"
+    },
+    "ja": {
+      "tip": "降車する門を指定し、主テラスを一周して同じ門へ戻る時間を取ります。前半は大塔、後半は小祠の細部を見ます。",
+      "highlight": "四方から上がる金色の大塔と、それを囲む小祠。"
+    },
+    "ko": {
+      "tip": "내릴 문을 지정하고 주 테라스를 한 바퀴 돈 뒤 같은 문으로 돌아갈 시간을 남기세요. 중앙 탑을 먼저 보고 후반에 작은 불전의 세부를 살펴보세요.",
+      "highlight": "네 방향에서 접근하는 황금 중앙탑과 주변 작은 불전."
+    }
+  },
+  "maha-wizaya-pagoda": {
+    "en": {
+      "tip": "Pair this compact visit with Shwedagon’s southern approach. Look at the central chamber before circling the outside platform; the two short circuits show how differently the shrine is experienced from under the roof and in the open.",
+      "highlight": "A central worship chamber, outer platform and a close connection to Shwedagon's southern approach."
+    },
+    "zh": {
+      "tip": "把这处短停与大金塔南侧入口排在一起。先入中央礼拜室，再绕外台一周，比较有顶室内与开敞塔台呈现的空间。",
+      "highlight": "中央礼拜室、外平台，以及与大金塔南侧入口相接的短步行路线。"
+    },
+    "my": {
+      "tip": "ရွှေတိဂုံတောင်မုခ်နှင့် တွဲပါ။ ဗဟိုအခန်းကို အရင်ကြည့်ပြီး အပြင်ရင်ပြင်ပတ်၍ အတွင်းနှင့် အပြင်မြင်ကွင်းကို ယှဉ်ကြည့်ပါ။",
+      "highlight": "ဗဟိုဝတ်ပြုခန်း၊ အပြင်ရင်ပြင်နှင့် ရွှေတိဂုံတောင်မုခ်သို့ လမ်းတို။"
+    },
+    "ja": {
+      "tip": "シュエダゴン南側の参道と組み合わせます。中央の礼拝室から外周テラスへ進み、屋根の下と屋外の空間を見比べます。",
+      "highlight": "中央礼拝室、外周テラス、シュエダゴン南参道との近さ。"
+    },
+    "ko": {
+      "tip": "슈웨다곤 남쪽 접근로와 함께 둘러보세요. 중앙 예배실을 본 뒤 바깥 단을 돌아 실내와 열린 공간을 비교하세요.",
+      "highlight": "중앙 예배실, 바깥 단, 슈웨다곤 남쪽 접근로와의 가까운 거리."
+    }
+  },
+  "chaukhtatgyi-buddha-temple": {
+    "en": {
+      "tip": "Walk from the head end to the soles to read the reclining image in stages. Save a second stop for the seated figure across Shwegondaing Road and use a crossing rather than stepping directly out of the temple approach.",
+      "highlight": "A reclining Buddha about 65 meters long and the patterned soles at its far end."
+    },
+    "zh": {
+      "tip": "从佛首走到佛足，分段看卧姿与足底纹样。对街坐佛另作一站，从合适的过街处穿过瑞贡岱路。",
+      "highlight": "约65米长的卧佛，以及佛足一端的足底纹样。"
+    },
+    "my": {
+      "tip": "ဆင်းတုခေါင်းပိုင်းမှ ခြေဖဝါးအထိ လျှောက်၍ အဆင့်လိုက်ကြည့်ပါ။ ရွှေဂုံတိုင်လမ်းတစ်ဖက်ရှိ ထိုင်တော်မူကို လမ်းကူးရာမှ ကူးပြီး သီးခြားကြည့်ပါ။",
+      "highlight": "အလျား ၆၅ မီတာခန့် လျောင်းတော်မူနှင့် ခြေဖဝါးပုံများ။"
+    },
+    "ja": {
+      "tip": "頭側から足裏まで進み、横たわる姿と足裏の模様を順に見ます。向かいの坐仏は横断できる場所から渡って別に立ち寄ります。",
+      "highlight": "全長約65メートルの寝仏と、足裏の文様。"
+    },
+    "ko": {
+      "tip": "머리 쪽에서 발바닥까지 이동하며 누운 자세와 발바닥 문양을 차례로 보세요. 길 건너 좌불은 건널 곳으로 이동한 뒤 따로 방문하세요.",
+      "highlight": "약 65미터 길이의 와불과 발바닥 문양."
+    }
+  },
+  "ngahtatgyi-buddha-temple": {
+    "en": {
+      "tip": "Walk into the seated Buddha hall on the centerline, then shift sideways to see the carving behind the figure. A visit after the reclining Buddha gives a practical comparison of scale, posture and hall layout.",
+      "highlight": "A monumental seated Buddha and carved backing visible from the side of the hall."
+    },
+    "zh": {
+      "tip": "沿中轴进入坐佛殿，再移到侧面看佛像背后的木雕。接在对街卧佛之后参观，适合比较尺度、姿势和两座殿的布局。",
+      "highlight": "大型坐佛与从殿内侧面可观察的背屏雕刻。"
+    },
+    "my": {
+      "tip": "အလယ်လမ်းမှ ထိုင်တော်မူခန်းမသို့ ဝင်ပြီး ဘေးမှ နောက်ခံသစ်ထွင်းကို ကြည့်ပါ။ လျောင်းတော်မူပြီးနောက် လာကြည့်လျှင် အရွယ်၊ ဟန်နှင့် ခန်းမပုံ ယှဉ်နိုင်သည်။",
+      "highlight": "ကြီးမားသော ထိုင်တော်မူနှင့် ခန်းမဘေးမှ မြင်ရသော နောက်ခံပန်းပု။"
+    },
+    "ja": {
+      "tip": "中央から坐仏堂に入り、脇へ移って背後の彫刻を見ます。向かいの寝仏のあとに回れば大きさと姿勢、堂の構成を比べられます。",
+      "highlight": "大きな坐仏と、堂の脇から見える背面の彫刻。"
+    },
+    "ko": {
+      "tip": "중앙 통로로 좌불전에 들어가 옆으로 이동해 불상 뒤의 목조 장식을 보세요. 맞은편 와불과 규모·자세·전각 배치를 비교하세요.",
+      "highlight": "거대한 좌불과 전각 측면에서 보이는 뒤쪽 조각."
+    }
+  },
+  "kaba-aye-pagoda": {
+    "en": {
+      "tip": "Give the northern temple grounds a separate outing from the downtown walk. Begin on the circular outer path, then look for the central entrance and leave the same way so your driver can use a clear pickup point.",
+      "highlight": "A circular World Peace Pagoda and the nearby Buddhist council cave complex."
+    },
+    "zh": {
+      "tip": "安排北部佛塔半日行程，和老城步行分开。先走外圈看圆形布局，再找主入口；返程走回同一处，方便司机接人。",
+      "highlight": "圆形的世界和平塔，以及邻近的佛教结集洞窟建筑群。"
+    },
+    "my": {
+      "tip": "မြောက်ပိုင်းဘုရားခရီးကို မြို့လယ်လမ်းလျှောက်မှုနှင့် သီးခြားစီစဉ်ပါ။ အပြင်ပတ်လမ်းမှ စကြည့်ပြီး မုခ်ကို မှတ်ထား၍ အပြန် ထိုနေရာတွင် ကားစောင့်ပါ။",
+      "highlight": "စက်ဝိုင်းပုံ ကမ္ဘာအေးစေတီနှင့် အနီးရှိ သင်္ဂါယနာဂူ။"
+    },
+    "ja": {
+      "tip": "北部の仏塔は中心街散策と別に時間を取ります。外周を先に歩いて主入口を確認し、迎車も同じ場所に指定します。",
+      "highlight": "円形の世界平和仏塔と近くの仏教結集の洞窟施設。"
+    },
+    "ko": {
+      "tip": "북쪽 불탑은 도심 도보 일정과 따로 잡으세요. 외곽 길을 먼저 보고 정문을 확인해 돌아올 때 같은 곳에서 차를 타세요.",
+      "highlight": "원형 세계평화탑과 인근 불교 결집 동굴 시설."
+    }
+  },
+  "national-museum-yangon": {
+    "en": {
+      "tip": "Choose one focused gallery sequence rather than racing through the building: start with the Lion Throne and follow it with related royal or decorative objects. Set the Pyay Road entrance as your meeting point.",
+      "highlight": "The Lion Throne, royal regalia and dedicated galleries for scripts, crafts and historical collections."
+    },
+    "zh": {
+      "tip": "先选一条专题展览线。看狮王座之后，接着看相关王室用品或装饰艺术，而不是匆忙跑遍各层。卑谬路入口适合作为会合点。",
+      "highlight": "狮王座、王室典章器物，以及文字、工艺与历史藏品展厅。"
+    },
+    "my": {
+      "tip": "ပြခန်းအားလုံး အလျင်မကြည့်ဘဲ သီဟာသနပလ္လင်မှ စ၍ နန်းတွင်းပစ္စည်းပြခန်းကို ဆက်ကြည့်ပါ။ ပြည်လမ်းဝင်ပေါက်ကို ဆုံရာထားပါ။",
+      "highlight": "သီဟာသနပလ္လင်၊ နန်းတွင်းပစ္စည်းများနှင့် စာပေ၊ လက်မှု၊ သမိုင်းပြခန်းများ။"
+    },
+    "ja": {
+      "tip": "全館を急いで回るより、獅子の玉座から王室調度や装飾工芸へ一つのテーマで巡ります。ピィ通りの入口を集合点にします。",
+      "highlight": "獅子の玉座、王室調度、文字・工芸・歴史資料の展示室。"
+    },
+    "ko": {
+      "tip": "전 층을 서두르기보다 사자 왕좌를 본 뒤 왕실 유물이나 장식 공예를 이어서 보세요. 삐 로드 입구를 만남 장소로 삼으세요.",
+      "highlight": "사자 왕좌와 왕실 의장품, 문자·공예·역사 전시실."
+    }
+  },
+  "kandawgyi-lake": {
+    "en": {
+      "tip": "Choose the public shore you want before calling a car. Set aside the lake view and Karaweik frontage as two stops and join them only along accessible paths; this makes a short lake visit easier to pace.",
+      "highlight": "A broad water view and the barge-shaped Karaweik building along the shore."
+    },
+    "zh": {
+      "tip": "叫车前先选好想走的公开岸段。湖景与卡拉威宫正面可以分成两站，沿开放步道连接，短游也好掌握时间。",
+      "highlight": "开阔湖面与岸边的御舟形卡拉威宫。"
+    },
+    "my": {
+      "tip": "ကားမခေါ်မီ သွားမည့် အများသုံးကမ်းပိုင်းကို ရွေးပါ။ ကန်ရှုခင်းနှင့် ကရဝိက်မျက်နှာစာကို သီးခြားရပ်နားနေရာအဖြစ်ထား၍ ဖွင့်ထားသောလမ်းမှ ဆက်ပါ။",
+      "highlight": "ကျယ်သော ကန်ရှုခင်းနှင့် ကမ်းဘေး နန်းသုံးလှေပုံ ကရဝိက်။"
+    },
+    "ja": {
+      "tip": "車を呼ぶ前に歩く公共岸を決めます。水辺の眺めとカラウェイク正面を二つの立ち寄り先にし、通れる道だけでつなぎます。",
+      "highlight": "開けた水面と、湖畔の舟形カラウェイク宮殿。"
+    },
+    "ko": {
+      "tip": "차를 부르기 전에 걸을 공개 호숫가를 고르세요. 호수 전망과 까라웨익 정면을 두 지점으로 나누고 통행 가능한 길로만 연결하세요.",
+      "highlight": "넓은 수면과 호숫가의 배 모양 까라웨익."
+    }
+  },
+  "karaweik-palace": {
+    "en": {
+      "tip": "Look across the lake first to read the building as a royal barge, then take a closer look at the bow. Plan the evening meal and cultural show around a reservation and keep the daytime lakeside photo stop separate.",
+      "highlight": "A gilded royal-barge silhouette with a restaurant and an evening cultural performance program."
+    },
+    "zh": {
+      "tip": "先隔水辨认皇家御舟式外形，再走近看船首装饰。晚餐与文化表演按预约单独安排，白天湖畔拍照可作为另一站。",
+      "highlight": "金色皇家御舟外形，以及场馆的餐厅与晚间文化表演。"
+    },
+    "my": {
+      "tip": "ရေတစ်ဖက်မှ နန်းသုံးလှေပုံကို ကြည့်ပြီး ဦးပိုင်းအလှကို အနီးမှ ကြည့်ပါ။ ညစာနှင့် ဖျော်ဖြေပွဲကို ကြိုတင်စာရင်းအလိုက် သီးခြားစီစဉ်ပါ။",
+      "highlight": "ရွှေရောင် နန်းသုံးလှေပုံ၊ စားသောက်ဆိုင်နှင့် ညယဉ်ကျေးမှု ဖျော်ဖြေပွဲ။"
+    },
+    "ja": {
+      "tip": "湖越しに王室の舟の形を見てから船首へ近づきます。夕食と公演は予約に合わせ、日中の湖畔撮影とは別に組みます。",
+      "highlight": "金色の王室船を模した外観、レストラン、夜の文化公演。"
+    },
+    "ko": {
+      "tip": "호수 건너에서 왕실 배 모양을 보고 뱃머리 장식을 가까이 살펴보세요. 저녁 식사와 공연은 예약 시간에 맞추고 낮 촬영은 별도로 잡으세요.",
+      "highlight": "금빛 왕실 배 형태, 식당, 저녁 문화 공연."
+    }
+  },
+  "yangon-zoological-gardens": {
+    "en": {
+      "tip": "Use the park map before choosing a circuit. With children, choose one section first and leave time for breaks instead of trying to cover both the zoo and the whole lake on foot in one outing.",
+      "highlight": "A historic zoological garden by Kandawgyi Lake, with animal areas laid out along garden paths."
+    },
+    "zh": {
+      "tip": "先对照园区图选环线。带孩子时挑一个展区先走，留出休息时间；动物园与全湖步行适合分开安排。",
+      "highlight": "皇家湖旁的历史动物园，动物展区沿园路展开。"
+    },
+    "my": {
+      "tip": "ဥယျာဉ်မြေပုံကြည့်ပြီး လမ်းကြောင်းရွေးပါ။ ကလေးများနှင့်ဆိုလျှင် အပိုင်းတစ်ခုကို အရင်ရွေးပြီး နားချိန် ချန်ပါ။ ကန်တစ်ပတ်နှင့် သီးခြားစီစဉ်ပါ။",
+      "highlight": "ကန်တော်ကြီးဘေး သမိုင်းဝင် တိရစ္ဆာန်ဥယျာဉ်နှင့် လမ်းတစ်လျှောက် ပြသနေရာများ။"
+    },
+    "ja": {
+      "tip": "園内地図で周回を決めます。子ども連れなら最初の区画を絞って休憩を取り、湖全周とは別の予定にします。",
+      "highlight": "カンドージー湖畔の歴史ある動物園と、園路沿いの展示エリア。"
+    },
+    "ko": {
+      "tip": "안내도에서 동선을 고르세요. 아이와 함께라면 한 구역을 먼저 정해 쉬는 시간을 두고 호수 한 바퀴는 별도로 계획하세요.",
+      "highlight": "깐도지 호숫가의 오래된 동물원과 산책로를 따라 이어지는 동물 구역."
+    }
+  },
+  "peoples-square-park": {
+    "en": {
+      "tip": "Use the open square for the long eastward view and the planted paths for the second half of the walk. For a combined Shwedagon visit, give the pagoda its own entrance and footwear stop.",
+      "highlight": "A broad public square, shaded garden paths and the eastward view toward Shwedagon."
+    },
+    "zh": {
+      "tip": "广场空地适合先看朝东的长视线，下半段转入绿荫园路。若同游大金塔，单独安排入塔门和脱鞋时间。",
+      "highlight": "开阔公共广场、绿荫园路与朝东看大金塔的视线。"
+    },
+    "my": {
+      "tip": "ရင်ပြင်ပွင့်လင်းရာမှ အရှေ့ဘက်ကို ကြည့်ပြီး နောက်ပိုင်း သစ်ပင်အုပ်လမ်းမှ လျှောက်ပါ။ ရွှေတိဂုံသွားလျှင် မုခ်နှင့် ဖိနပ်ချွတ်ချိန် သီးခြားထားပါ။",
+      "highlight": "ကျယ်ဝန်းသော ရင်ပြင်၊ အရိပ်ရလမ်းနှင့် အရှေ့ ရွှေတိဂုံမြင်ကွင်း။"
+    },
+    "ja": {
+      "tip": "開けた広場で東への眺望を取り、後半は植栽のある道へ。シュエダゴンの参拝は入る門と履物を預ける時間を別に取ります。",
+      "highlight": "広い公共広場、木陰の散策路、東のシュエダゴンへの眺め。"
+    },
+    "ko": {
+      "tip": "열린 광장에서 동쪽 전망을 먼저 보고 후반에는 나무가 있는 길을 걸으세요. 슈웨다곤 참배는 입구와 신발을 벗는 시간을 별도로 잡으세요.",
+      "highlight": "넓은 공공 광장, 그늘진 산책로, 동쪽 슈웨다곤 전망."
+    }
+  },
+  "inya-lake": {
+    "en": {
+      "tip": "Choose a public access point on the Pyay Road side, then walk out and back along the public shore. Drop a pin at your entry so you can return without relying on a continuous lakeside circuit.",
+      "highlight": "Open water and public walking stretches on Yangon's northern lakefront."
+    },
+    "zh": {
+      "tip": "从卑谬路一侧选一个公开入口，沿可通行的湖岸走往返线。到入口先标记返程位置，走到公共路段尽头再原路返回。",
+      "highlight": "仰光北部开阔的湖景与分段开放的湖岸步道。"
+    },
+    "my": {
+      "tip": "ပြည်လမ်းဘက် အများသုံးဝင်ပေါက်ကို ရွေးပြီး ကမ်းလမ်းအတိုင်း သွားပြန်လျှောက်ပါ။ ပြန်ရန် ဝင်ပေါက်ကို မြေပုံတွင် မှတ်ထားပါ။",
+      "highlight": "ရန်ကုန်မြောက်ပိုင်း ကျယ်သော ကန်ရေပြင်နှင့် အများသုံး ကမ်းလမ်းပိုင်းများ။"
+    },
+    "ja": {
+      "tip": "ピィ通り側の公共入口を決め、公共の岸辺を往復します。入口を地図に記録して同じ場所へ戻ります。",
+      "highlight": "ヤンゴン北部の開けた水面と公共の湖畔散策区間。"
+    },
+    "ko": {
+      "tip": "삐 로드 쪽 공개 입구를 골라 호숫가 길을 왕복하세요. 들어간 곳을 지도에 표시하고 같은 곳으로 돌아오세요.",
+      "highlight": "양곤 북부의 탁 트인 수면과 공개 호숫가 산책 구간."
+    }
+  },
+  "national-theatre-yangon": {
+    "en": {
+      "tip": "For a performance, arrange the ticket and arrival time first. For architecture alone, the public street frontage is the stop; place it between the National Museum and the Dagon portion of your itinerary.",
+      "highlight": "A dedicated performance venue with a broad public frontage on Myoma Kyaung Road."
+    },
+    "zh": {
+      "tip": "想看演出，先确定票务和入场时间。只看建筑可在公开临街一侧短停，串联国家博物馆和达贡区的其他站点。",
+      "highlight": "缪马学校路上拥有开阔正立面的专业演出场馆。"
+    },
+    "my": {
+      "tip": "ဖျော်ဖြေပွဲကြည့်ရန် လက်မှတ်နှင့် ရောက်ချိန်ကို အရင်စီစဉ်ပါ။ အဆောက်အအုံကိုသာ ကြည့်လျှင် လမ်းဘက်မှ ကြည့်၍ အမျိုးသားပြတိုက်နှင့် တွဲပါ။",
+      "highlight": "မြို့မကျောင်းလမ်းဘက် ကျယ်သောမျက်နှာစာရှိ ဖျော်ဖြေရေးရုံ။"
+    },
+    "ja": {
+      "tip": "公演を観るなら先にチケットと入場時間を手配します。建築を見るだけなら公道側を見学し、国立博物館やダゴン地区と組み合わせます。",
+      "highlight": "ミョーマ・チャウン通りに開いた幅広い正面を持つ公演会場。"
+    },
+    "ko": {
+      "tip": "공연 관람은 표와 입장 시간을 먼저 정하세요. 건축만 볼 때는 공공 도로 쪽에서 짧게 보고 국립박물관과 다곤 일정을 이어 가세요.",
+      "highlight": "묘마 짜웅 로드에 넓게 면한 전용 공연장."
+    }
+  },
+  "bengali-sunni-jameh-mosque": {
+    "en": {
+      "tip": "Use Sule Pagoda as your landmark, cross at the junction and see the façade from public pavement before approaching. Schedule an interior inquiry outside prayer arrivals and keep shoes ready to remove.",
+      "highlight": "A downtown prayer hall opposite Sule Pagoda, with its towers set over a busy walking route."
+    },
+    "zh": {
+      "tip": "以苏雷佛塔为地标，从路口过街后先在人行道看正面。想入内就避开信众集中到场的时段，并做好脱鞋准备。",
+      "highlight": "与苏雷佛塔相对的礼拜场所，塔楼高出繁忙的老城步行线。"
+    },
+    "my": {
+      "tip": "ဆူးလေကို အမှတ်ထား၍ လမ်းဆုံမှ ကူးပြီး လူသွားလမ်းမှ မျက်နှာစာကို ကြည့်ပါ။ အတွင်းဝင်လိုလျှင် ဝတ်ပြုသူများ စုလာချိန်ကို ရှောင်၍ ဖိနပ်ချွတ်ရန် ပြင်ဆင်ပါ။",
+      "highlight": "ဆူးလေဘုရားမျက်နှာချင်းဆိုင်ရှိ ဝတ်ပြုရာနှင့် လူစည်ကားသော လမ်းပေါ်မှ မျှော်စင်များ။"
+    },
+    "ja": {
+      "tip": "スーレーを目印に交差点を渡り、歩道から正面を見ます。内部は礼拝客の到着時間を外して尋ね、履物を脱ぐ準備をします。",
+      "highlight": "スーレーの向かいにある礼拝所と、人通りの上に見える塔。"
+    },
+    "ko": {
+      "tip": "술레 파고다를 기준으로 교차로를 건너 보도에서 정면을 보세요. 실내 방문은 예배객이 모이는 시간을 피해 문의하고 신발을 벗을 준비를 하세요.",
+      "highlight": "술레 파고다 맞은편의 예배 공간과 혼잡한 길 위로 보이는 탑."
+    }
+  },
+  "gandhi-hall-yangon": {
+    "en": {
+      "tip": "Use the Merchant Street corner to see both sides before continuing downhill toward the waterfront. Give commercial doorways room and keep this a short exterior stop in the Bo Aung Kyaw Street walk.",
+      "highlight": "Two elevations at the Merchant Street corner and a link to the city's Indian community history."
+    },
+    "zh": {
+      "tip": "在商人街转角看过两面立面，再沿街向江岸方向走。给商户门口留出通行空间，将此处作为波昂觉街步行线中的短停。",
+      "highlight": "商人街转角可见的两面立面，以及仰光印度社群历史留下的线索。"
+    },
+    "my": {
+      "tip": "ကုန်သည်လမ်းထောင့်မှ မျက်နှာစာနှစ်ဖက်ကို ကြည့်ပြီး ကမ်းနားဘက် ဆက်လျှောက်ပါ။ ဆိုင်ဝင်ပေါက်များ ဖယ်ထား၍ ဗိုလ်အောင်ကျော်လမ်းခရီးတွင် ခဏရပ်ပါ။",
+      "highlight": "ကုန်သည်လမ်းထောင့်ရှိ မျက်နှာစာနှစ်ဖက်နှင့် မြို့၏ အိန္ဒိယအသိုင်းအဝိုင်း သမိုင်း။"
+    },
+    "ja": {
+      "tip": "マーチャント通りの角で二面を見て、川辺へ向かいます。商店の入口を空け、ボーアウンチョー通り散策の短い立ち寄り先にします。",
+      "highlight": "マーチャント通り角の二つの立面と、インド系住民の歴史とのつながり。"
+    },
+    "ko": {
+      "tip": "머천트 스트리트 모퉁이에서 양쪽 입면을 보고 강변으로 걸으세요. 상점 입구를 비우고 보 아웅 쪼 스트리트 산책의 짧은 정차점으로 삼으세요.",
+      "highlight": "머천트 스트리트 모퉁이의 두 입면과 양곤 인도계 공동체의 역사."
+    }
+  },
+  "surti-sunni-jamah-mosque": {
+    "en": {
+      "tip": "Use the 35th Street address on your map and look for the tower above the narrow frontage. Walk the final block on foot so you can step aside when worshippers arrive, especially around Friday prayers.",
+      "highlight": "A narrow 35th Street frontage and the upper mosque tower rising above the neighboring shops."
+    },
+    "zh": {
+      "tip": "地图按35街门牌导航，到窄街后抬头找塔楼。最后一段步行，方便礼拜人群进出时靠边让路，尤其是周五聚礼。",
+      "highlight": "35街上的窄立面，以及高出相邻店面的清真寺塔楼。"
+    },
+    "my": {
+      "tip": "မြေပုံတွင် ၃၅ လမ်းအိမ်နံပါတ်ကို သုံး၍ ကျဉ်းသောမျက်နှာစာအပေါ်ရှိ မျှော်စင်ကို ရှာပါ။ နောက်ဆုံးလမ်းပိုင်းကို လျှောက်ပြီး သောကြာဝတ်ပြုချိန်တွင် လမ်းဖယ်ပါ။",
+      "highlight": "၃၅ လမ်းရှိ ကျဉ်းသောမျက်နှာစာနှင့် ဆိုင်တန်းထက် မြင့်သော ဗလီမျှော်စင်။"
+    },
+    "ja": {
+      "tip": "地図では35番街の番地を使い、狭い正面上の塔を探します。最後の区画は徒歩で進み、特に金曜礼拝の前後は入口を空けます。",
+      "highlight": "35番街の細い正面と、隣の商店より高く立つモスクの塔。"
+    },
+    "ko": {
+      "tip": "지도에서는 35번가 번지를 쓰고 좁은 정면 위의 탑을 찾으세요. 마지막 구간은 걸어서 가고 특히 금요 예배 때 출입 통로를 비워 주세요.",
+      "highlight": "35번가의 좁은 정면과 옆 점포들보다 높이 솟은 모스크 탑."
+    }
+  }
+}

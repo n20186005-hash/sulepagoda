@@ -1,5 +1,6 @@
 import { buildAlternates, languagesList } from '../i18n/ui';
 import data from './nearby-data.json';
+import addedVenueDetails from './nearby-venue.json';
 
 export const places = data;
 export type NearbyPlace = (typeof places)[number];
@@ -150,7 +151,8 @@ export function notesFor(group: string, lang: NearbyLanguage) {
   return localizedAccess[group][translationIndex[lang]];
 }
 
-const venueDetails: Record<string, { source: string; notes: Record<NearbyLanguage, [string, string]> }> = {
+const venueDetails: Record<string, { source: string; notes: Record<NearbyLanguage, readonly string[]> }> = {
+  ...addedVenueDetails,
   'the-secretariat': {
     source: 'https://thesecretariatyangon.com/tours/',
     notes: {
