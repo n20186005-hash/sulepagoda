@@ -1,6 +1,7 @@
 ---
 import { topics, type Topic } from '../lib/topics';
-import { siteConfig } from '../config';
+import { entityConfig, siteConfig } from '../config';
+import { placeImage, places } from '../lib/nearby';
 
 interface Props {
   topic: Topic;
@@ -10,6 +11,8 @@ const { topic } = Astro.props;
 const base = siteConfig.baseUrl.replace(/\/+$/, '');
 const homeUrl = `${base}/en/`;
 const selfUrl = `${base}/en/${topic.slug}/`;
+const { rating } = entityConfig;
+const nearby = places.filter((place) => ['maha-bandula-park', 'yangon-city-hall', 'high-court-building', 'the-secretariat', 'bogyoke-aung-san-market', 'botahtaung-pagoda'].includes(place.slug));
 const others = topics.filter((t) => t.slug !== topic.slug);
 
 const breadcrumbLd = {
@@ -44,6 +47,17 @@ const faqLd = {
     <p class="text-lg leading-relaxed" style="color: var(--text-secondary);">{topic.intro}</p>
   </header>
 
+  <section class="mb-10 rounded-2xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5">
+    <h2 class="font-display text-2xl font-semibold mb-4">Sule Pagoda visitor information</h2>
+    <dl class="space-y-3">
+      <div><dt class="font-semibold">Address</dt><dd>{entityConfig.streetAddress}, Yangon</dd></div>
+      <div><dt class="font-semibold">Management</dt><dd><a class="underline" href="https://mdn.gov.mm/my/node/63130">Sule Pagoda Board of Trustees</a></dd></div>
+      <div><dt class="font-semibold">Opening hours</dt><dd>{entityConfig.openingHours.opens}–{entityConfig.openingHours.closes} daily</dd></div>
+      <div><dt class="font-semibold">Getting there</dt><dd>From Maha Bandula Park, approach the pagoda at the junction. Use the designated pedestrian crossing to reach the central platform. <a class="underline" href={entityConfig.mapsShareUrl}>Open the Sule Pagoda map</a></dd></div>
+      <div><dt class="font-semibold">Visitor rating and reviews</dt><dd><a class="underline" href={rating.sourceUrl}>{rating.value}/{rating.best} ({rating.count.toLocaleString('en')} reviews) · Google Maps, October 2026</a></dd></div>
+    </dl>
+  </section>
+
   <div class="space-y-10">
     {topic.sections.map((s) => (
       <section>
@@ -63,6 +77,19 @@ const faqLd = {
         </details>
       ))}
     </div>
+  </section>
+
+  <section class="mt-12" aria-labelledby="nearby-heading">
+    <h2 id="nearby-heading" class="font-display text-2xl font-semibold mb-5">Explore nearby Yangon attractions</h2>
+    {topic.slug === 'nearby-attractions' && (
+      <div class="grid sm:grid-cols-2 gap-4 mb-4">
+        {nearby.map((place) => <a href={`/en/nearby/${place.slug}/`} class="block overflow-hidden rounded-2xl border border-[var(--border-color)] bg-[var(--card-bg)]">
+          <img src={placeImage(place)} alt={place.en} width={place.width} height={place.height} loading="lazy" class="aspect-video w-full object-cover" />
+          <span class="block p-4 font-semibold">{place.en}</span>
+        </a>)}
+      </div>
+    )}
+    <a href="/en/nearby/" class="font-semibold text-[var(--accent)]">Browse all nearby attractions</a>
   </section>
 
   <section class="mt-12" aria-labelledby="related-heading">

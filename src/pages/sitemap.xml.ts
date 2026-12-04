@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { languagesList, buildAlternates } from '../i18n/ui';
 import { siteConfig } from '../config';
 import { topics } from '../lib/topics';
+import { nearbyAlternates, nearbyLanguages, places } from '../lib/nearby';
 
 export const prerender = true;
 
@@ -57,10 +58,24 @@ export const GET: APIRoute = () => {
     })
     .join('\n');
 
+  const nearbyUrls = ['', ...places.map((place) => `${place.slug}/`)].flatMap((path) => {
+    const alternates = nearbyAlternates(path);
+    const links = Object.entries(alternates).map(([lang, url]) =>
+      `    <xhtml:link rel="alternate" hreflang="${lang === 'xDefault' ? 'x-default' : hreflang[lang]}" href="${url}" />`,
+    );
+    return nearbyLanguages.map((lang) => [
+      '  <url>',
+      `    <loc>${alternates[lang]}</loc>`,
+      ...links,
+      '  </url>',
+    ].join('\n'));
+  }).join('\n');
+
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${homeUrls}
 ${topicUrls}
+${nearbyUrls}
 </urlset>
 `;
 

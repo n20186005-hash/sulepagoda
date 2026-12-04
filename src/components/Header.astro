@@ -1,14 +1,20 @@
 ---
 import { getI18n, languagesList, languages } from '../i18n/ui';
 
-const { lang, t, messages } = getI18n(Astro.url);
+interface Props {
+  alternateUrls?: Record<string, string>;
+}
+
+const { alternateUrls } = Astro.props;
+const availableLanguages = languagesList.filter((locale) => !alternateUrls || alternateUrls[locale]);
+
+const { lang, messages } = getI18n(Astro.url);
 const h = messages.header;
 const common = messages.common;
-const currentPath = Astro.url.pathname;
 
 // keep the same page route (e.g. /es/privacy-policy) when switching language
 const pageSeg = Astro.url.pathname.split('/').filter(Boolean).slice(1).join('/');
-const switchTo = (l: string) => (pageSeg ? `/${l}/${pageSeg}` : `/${l}`);
+const switchTo = (l: string) => alternateUrls?.[l] ?? (pageSeg ? `/${l}/${pageSeg}` : `/${l}`);
 ---
 
 <header class="sticky top-0 z-50 backdrop-blur" style="background: color-mix(in srgb, var(--bg-primary) 85%, transparent); border-bottom: 1px solid var(--border-color);">
@@ -38,7 +44,7 @@ const switchTo = (l: string) => (pageSeg ? `/${l}/${pageSeg}` : `/${l}`);
           <span set:html={languages[lang]}></span> ▾
         </button>
         <div class="hidden absolute right-0 mt-2 w-40 rounded-xl border bg-[var(--card-bg)] shadow-lg overflow-hidden" style="border-color: var(--border-color);" data-lang-dropdown>
-          {languagesList.map((l) => (
+          {availableLanguages.map((l) => (
             <a href={switchTo(l)} class="block px-4 py-2 text-sm hover:bg-white/10" style="color: var(--text-primary);">
               {languages[l]}
             </a>
@@ -69,7 +75,7 @@ const switchTo = (l: string) => (pageSeg ? `/${l}/${pageSeg}` : `/${l}`);
     <div class="mt-4 pt-4 border-t" style="border-color: var(--border-color);">
       <p class="text-xs uppercase tracking-[0.18em] mb-3" style="color: var(--text-muted);">{common.changeLanguage}</p>
       <div class="grid grid-cols-2 gap-2">
-        {languagesList.map((l) => (
+        {availableLanguages.map((l) => (
           <a href={switchTo(l)} class="rounded-lg px-3 py-2 text-sm border hover:opacity-80" style="border-color: var(--border-color); color: var(--text-primary);">
             {languages[l]}
           </a>

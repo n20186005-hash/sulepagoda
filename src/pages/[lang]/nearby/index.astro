@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { nearbyAlternates, nearbyCopyFor, nearbyLanguages, nearbyLabels, placeImage, places, placeText, type NearbyLanguage } from '../../../lib/nearby';
+
+export const prerender = true;
+export function getStaticPaths() {
+  return nearbyLanguages.map((lang) => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as NearbyLanguage;
+const name = nearbyCopyFor(lang, 'Attractions near Sule Pagoda', '苏雷佛塔周边景点');
+const description = nearbyCopyFor(lang,
+  'Explore Yangon from Sule Pagoda, from downtown heritage streets and riverfront buildings to places of worship and lakeside stops.',
+  '从苏雷佛塔出发，探索仰光市中心的历史街区、江岸建筑、宗教场所和湖畔景点。每处附实景照片与地图。',
+);
+---
+
+<BaseLayout title={name} description={description} entityLd={false} alternates={nearbyAlternates()}>
+  <main class="max-w-6xl mx-auto px-4 py-10">
+    <a href={`/${lang}/`} class="text-sm text-[var(--accent)]">{nearbyCopyFor(lang, 'Sule Pagoda guide', '苏雷佛塔指南')}</a>
+    <h1 class="font-display text-3xl sm:text-4xl font-semibold mt-3 mb-4">{name}</h1>
+    <p class="max-w-3xl text-lg leading-relaxed mb-8">{description}</p>
+    <ul class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5" aria-label={nearbyLabels[lang]}>
+      {places.map((place) => (
+        <li>
+          <a href={`/${lang}/nearby/${place.slug}/`} class="block h-full overflow-hidden rounded-2xl border border-[var(--border-color)] bg-[var(--card-bg)] transition hover:shadow-md">
+            <img src={placeImage(place)} alt={placeText(place, lang).name} width={place.width} height={place.height} loading="lazy" class="aspect-video w-full object-cover" />
+            <div class="p-5">
+              <h2 class="font-display font-semibold text-xl text-[var(--accent)]">{placeText(place, lang).name}</h2>
+              <p class="mt-2 text-sm">{place.address}</p>
+            </div>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </main>
+</BaseLayout>

@@ -24,6 +24,7 @@ import HiddenRules from '../../components/HiddenRules.astro';
 import Reviews from '../../components/Reviews.astro';
 import TopicLinks from '../../components/TopicLinks.astro';
 import MapEmbed from '../../components/MapEmbed.astro';
+import { nearbyLabels } from '../../lib/nearby';
 import NightAndNearby from '../../components/NightAndNearby.astro';
 import DeepDive from '../../components/DeepDive.astro';
 import Downloads from '../../components/Downloads.astro';
@@ -79,6 +80,11 @@ const faqLd = (() => {
   <Stewardship />
   <Lodging />
   <MapEmbed />
+  <div class="max-w-6xl mx-auto px-4 pb-8">
+    <a href={`/${lang}/nearby/`} class="inline-flex rounded-2xl border border-[var(--border-color)] bg-[var(--card-bg)] px-5 py-3 font-semibold text-[var(--accent)]">
+      {nearbyLabels[lang]}
+    </a>
+  </div>
   <NightAndNearby />
   <Downloads />
   <FAQ />

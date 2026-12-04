@@ -1,0 +1,1026 @@
+[
+  {
+    "slug": "yangon-city-hall",
+    "en": "Yangon City Hall",
+    "zh": "仰光市政厅",
+    "address": "Maha Bandula Road, Kyauktada",
+    "group": "civic",
+    "manager": "Yangon City Development Committee",
+    "body": "Compare the stepped Burmese roof towers with the symmetrical municipal façade designed by Sithu U Tin. The municipal offices still occupy the building.",
+    "bodyZh": "从广场看缅式多重屋顶与对称立面的组合。这座由悉都吴丁设计的建筑仍承担市政办公功能。",
+    "walk": "Stand at the park edge for the roofline, then walk along Maha Bandula Road toward the former High Court.",
+    "walkZh": "先在公园一侧看完整屋顶轮廓，再沿班杜拉路走向旧高等法院。",
+    "photo": "https://commons.wikimedia.org/wiki/File:2016_Rangun%2C_Ratusz_%2804%29.jpg",
+    "width": 1200,
+    "height": 800,
+    "translations": {
+      "my": {
+        "name": "ရန်ကုန်မြို့တော်ခန်းမ",
+        "body": "စည်သူဦးတင် ဒီဇိုင်းဆွဲခဲ့သော သပ်ရပ်ညီညာသည့် မျက်နှာစာနှင့် မြန်မာ့ပြာသာဒ်အဆင့်ဆင့်ကို ယှဉ်ကြည့်ပါ။ ယနေ့တိုင် စည်ပင်ရုံးများ ရှိသည်။",
+        "route": "ပန်းခြံအနားမှ ခေါင်မိုးပုံစံကို ကြည့်ပြီး မဟာဗန္ဓုလလမ်းအတိုင်း တရားရုံးဟောင်းဆီ လျှောက်ပါ။"
+      },
+      "ja": {
+        "name": "ヤンゴン市庁舎",
+        "body": "シートゥー・ウー・ティン設計の左右対称の正面と、ミャンマー式の多層屋根を見比べましょう。現在も市の庁舎です。",
+        "route": "公園の縁から屋根を眺め、マハバンドゥーラ通りを旧高等法院まで歩きます。"
+      },
+      "ko": {
+        "name": "양곤 시청",
+        "body": "시투 우 틴이 설계한 좌우 대칭 정면과 미얀마식 다층 지붕을 비교해 보세요. 현재도 시 행정 사무실로 쓰입니다.",
+        "route": "공원 가장자리에서 지붕을 본 뒤 마하 반둘라 로드를 따라 옛 고등법원까지 걸으세요."
+      }
+    }
+  },
+  {
+    "slug": "maha-bandula-park",
+    "en": "Maha Bandula Park",
+    "zh": "班杜拉公园",
+    "address": "Maha Bandula Garden Street, Kyauktada",
+    "group": "park",
+    "manager": "",
+    "body": "The central Independence Monument gives the lawns a clear axis. The park also gives you enough distance to take in the City Hall roof and the former High Court clock tower together.",
+    "bodyZh": "独立纪念碑立在草坪中轴上。退到公园步道，可以同时看市政厅屋顶和旧法院钟楼。",
+    "walk": "Start at the corner facing Sule Pagoda, follow the paths to the obelisk and leave on the court side.",
+    "walkZh": "从面向苏雷佛塔的公园一角进入，沿步道走到方尖碑，再从法院一侧离开。",
+    "photo": "https://commons.wikimedia.org/wiki/File:Myanmar-Yangon-Independence_Monument_in_Mahabandoola_park.jpg",
+    "width": 533,
+    "height": 800,
+    "translations": {
+      "my": {
+        "name": "မဟာဗန္ဓုလပန်းခြံ",
+        "body": "လွတ်လပ်ရေးကျောက်တိုင်သည် မြက်ခင်းများ၏ အလယ်ဗဟိုတွင် တည်ရှိသည်။ လမ်းပေါ်မှ မြို့တော်ခန်းမခေါင်မိုးနှင့် တရားရုံးဟောင်းနာရီစင်ကို တစ်ပြိုင်နက် မြင်ရသည်။",
+        "route": "ဆူးလေဘုရားဘက်ထောင့်မှ ဝင်ပြီး ကျောက်တိုင်အထိ လျှောက်ကာ တရားရုံးဘက်မှ ထွက်ပါ။"
+      },
+      "ja": {
+        "name": "マハバンドゥーラ公園",
+        "body": "独立記念塔が芝生の中心軸を作っています。園路からは市庁舎の屋根と旧高等法院の時計塔を一緒に眺められます。",
+        "route": "スーレー・パゴダ側から入り、記念塔まで歩いて旧高等法院側に抜けます。"
+      },
+      "ko": {
+        "name": "마하 반둘라 공원",
+        "body": "독립기념탑이 잔디밭의 중심축에 서 있습니다. 산책로에서는 시청 지붕과 옛 고등법원 시계탑을 함께 볼 수 있습니다.",
+        "route": "술레 파고다 쪽에서 들어가 기념탑까지 걸은 뒤 옛 법원 쪽으로 나가세요."
+      }
+    }
+  },
+  {
+    "slug": "high-court-building",
+    "en": "Former High Court Building",
+    "zh": "仰光旧高等法院",
+    "address": "Pansodan Street, Kyauktada",
+    "group": "civic",
+    "manager": "",
+    "body": "The red brick, light stone trim and clock tower are easy to distinguish from the park. The façade shows the scale of the courts once built for colonial Rangoon.",
+    "bodyZh": "红砖、浅色石饰与钟楼从公园一侧就能看清。高大的正立面保留了殖民时期法院建筑的尺度。",
+    "walk": "Read the full elevation from the park before walking around the block to see the Pansodan Street side.",
+    "walkZh": "先从公园看完整立面，再绕到班梭丹街观察建筑另一侧。",
+    "photo": "https://commons.wikimedia.org/wiki/File:High_Court%2C_Yangon%2C_Myanmar.jpg",
+    "width": 557,
+    "height": 800,
+    "translations": {
+      "my": {
+        "name": "တရားလွှတ်တော် အဆောက်အအုံဟောင်း",
+        "body": "ပန်းခြံဘက်မှ အနီရောင်အုတ်၊ အရောင်ဖျော့ကျောက်အနားနှင့် နာရီစင်တို့ကို ထင်ထင်ရှားရှား မြင်ရသည်။ မျက်နှာစာက ကိုလိုနီခေတ်တရားရုံး၏ အတိုင်းအတာကို ပြသည်။",
+        "route": "ပန်းခြံမှ အဆောက်အအုံတစ်ခုလုံးကို ကြည့်ပြီး ပန်းဆိုးတန်းလမ်းဘက်သို့ ပတ်လျှောက်ပါ။"
+      },
+      "ja": {
+        "name": "旧高等法院",
+        "body": "赤れんが、淡い石の縁取り、時計塔が公園からよく見えます。正面から植民地期の裁判所の規模が伝わります。",
+        "route": "公園から全体を眺めてから角を回り、パンソーダン通り側の外観を見ます。"
+      },
+      "ko": {
+        "name": "옛 고등법원",
+        "body": "붉은 벽돌, 밝은 석재 장식, 시계탑이 공원에서 잘 보입니다. 정면에서 식민지 시대 법원 건물의 규모를 느낄 수 있습니다.",
+        "route": "공원에서 정면 전체를 본 뒤 블록을 돌아 판소단 스트리트 쪽 외관을 보세요."
+      }
+    }
+  },
+  {
+    "slug": "the-secretariat",
+    "en": "The Secretariat Yangon",
+    "zh": "仰光秘书处旧址",
+    "address": "300 Thein Phyu Road, Botahtaung",
+    "group": "museum",
+    "manager": "The Secretariat Conservation Group",
+    "body": "The red-brick wings enclose a large courtyard. This former administrative complex is where Aung San and other cabinet members were killed in 1947.",
+    "bodyZh": "红砖建筑围合出宽阔的庭院。1947 年，昂山和多名内阁成员在这座前行政建筑内遇刺。",
+    "walk": "Walk the block to see the corner towers, then ask at the visitor entrance about the current tour and its route through the compound.",
+    "walkZh": "先绕街区观察转角塔楼，再到访客入口询问导览安排和可进入的区域。",
+    "photo": "https://commons.wikimedia.org/wiki/File:Inside_picture_of_The_Secretariat%2C_Yangon.png",
+    "width": 1067,
+    "height": 800,
+    "translations": {
+      "my": {
+        "name": "ရန်ကုန် ဝန်ကြီးများရုံး",
+        "body": "အနီရောင်အုတ်ဆောင်များက ကျယ်ဝန်းသည့် ခြံဝင်းကို ပတ်ရံထားသည်။ ၁၉၄၇ ခုနှစ်တွင် ဗိုလ်ချုပ်အောင်ဆန်းနှင့် ဝန်ကြီးအဖွဲ့ဝင်များ ဤရုံးဟောင်းတွင် လုပ်ကြံခံခဲ့ရသည်။",
+        "route": "လမ်းကွက်ကို ပတ်၍ ထောင့်မျှော်စင်များကို ကြည့်ပြီး ဧည့်ဝင်ပေါက်တွင် လမ်းညွှန်ခရီးစဉ်ကို မေးပါ။"
+      },
+      "ja": {
+        "name": "ヤンゴン旧政庁",
+        "body": "赤れんがの棟が広い中庭を囲みます。1947年、アウンサンと閣僚らがこの旧行政施設で暗殺されました。",
+        "route": "街区を一周して角の塔を眺め、見学入口で当日のガイドツアーを尋ねます。"
+      },
+      "ko": {
+        "name": "양곤 옛 청사",
+        "body": "붉은 벽돌 건물들이 넓은 안뜰을 둘러쌉니다. 1947년 아웅산과 여러 각료가 이 옛 행정 청사에서 암살됐습니다.",
+        "route": "블록을 돌아 모퉁이 탑을 보고 방문객 입구에서 당일 안내 투어를 문의하세요."
+      }
+    }
+  },
+  {
+    "slug": "bogyoke-aung-san-market",
+    "en": "Bogyoke Aung San Market",
+    "zh": "昂山市场",
+    "address": "Bogyoke Aung San Road, Pabedan",
+    "group": "market",
+    "manager": "",
+    "body": "The covered aisles of the former Scott Market bring together textiles, jewelry and handicrafts. A comparison between two or three shops is more useful than rushing down every corridor.",
+    "bodyZh": "旧称斯科特市场，室内通道集中售卖纺织品、珠宝和手工艺品。挑几家相近店铺对照材质和做工，比匆忙走完所有通道更实用。",
+    "walk": "Enter from Bogyoke Aung San Road, use the main aisle to orient yourself and leave time to return to your chosen stall.",
+    "walkZh": "从昂山路进入后先认清主通道，再留时间返回挑中的摊位。",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bogyoke_Aung_San_Market.JPG",
+    "width": 1200,
+    "height": 800,
+    "translations": {
+      "my": {
+        "name": "ဗိုလ်ချုပ်အောင်ဆန်းဈေး",
+        "body": "စကော့ဈေးဟု ခေါ်ခဲ့သော ဤဈေး၏ အမိုးပါလမ်းကြားများတွင် အထည်အလိပ်၊ လက်ဝတ်ရတနာနှင့် လက်မှုပစ္စည်းများ စုပေါင်းရောင်းချသည်။ ဆိုင်အနည်းငယ်ကို နှိုင်းယှဉ်ကြည့်ပါ။",
+        "route": "ဗိုလ်ချုပ်အောင်ဆန်းလမ်းမှ ဝင်၍ ပင်မလမ်းကြားကို မှတ်ထားပြီး နှစ်သက်သည့်ဆိုင်သို့ ပြန်လာရန် အချိန်ချန်ပါ။"
+      },
+      "ja": {
+        "name": "ボージョー・アウンサン市場",
+        "body": "旧スコット市場の屋根付き通路には布地、宝飾品、工芸品が並びます。数軒を比べると素材や仕上げの違いが見えてきます。",
+        "route": "ボージョー・アウンサン通りから入り、主通路を目印にして、気に入った店に戻る時間を取ります。"
+      },
+      "ko": {
+        "name": "보족 아웅산 시장",
+        "body": "옛 스콧 시장의 지붕 있는 통로에 직물, 보석, 공예품이 모여 있습니다. 두세 가게를 비교하면 재료와 마감의 차이가 보입니다.",
+        "route": "보족 아웅산 로드에서 들어가 주 통로를 기준으로 위치를 파악한 뒤 원하는 가게에 돌아갈 시간을 남기세요."
+      }
+    }
+  },
+  {
+    "slug": "yangon-central-station",
+    "en": "Yangon Central Railway Station",
+    "zh": "仰光中央火车站",
+    "address": "Kun Chan Road, Mingala Taungnyunt",
+    "group": "civic",
+    "manager": "Myanma Railways",
+    "body": "The station rebuilt after World War II has a tiered roof by architect Sithu U Tin. Its steep profile makes a useful comparison with his City Hall nearby.",
+    "bodyZh": "二战后重建的车站采用建筑师悉都吴丁设计的多重屋顶，可与他设计的市政厅对照。",
+    "walk": "Start in the public forecourt. If you plan to ride a train, continue to the ticketing area for current schedules and platform directions.",
+    "walkZh": "先在公共站前广场看屋顶。要乘车的话，再到售票处核对车次和站台。",
+    "photo": "https://commons.wikimedia.org/wiki/File:Yangon_RailwayStation.jpg",
+    "width": 1200,
+    "height": 800,
+    "translations": {
+      "my": {
+        "name": "ရန်ကုန်ဘူတာကြီး",
+        "body": "ဒုတိယကမ္ဘာစစ်အပြီး ပြန်လည်တည်ဆောက်ခဲ့သော ဘူတာတွင် စည်သူဦးတင် ဒီဇိုင်းဆွဲသည့် အဆင့်ဆင့်ခေါင်မိုး ရှိသည်။ မြို့တော်ခန်းမနှင့် ယှဉ်ကြည့်နိုင်သည်။",
+        "route": "ဘူတာရှေ့ အများပြည်သူနေရာမှ စတင်ပါ။ ရထားစီးမည်ဆိုလျှင် လက်မှတ်ရုံ၌ အချိန်ဇယားနှင့် စင်္ကြံကို မေးပါ။"
+      },
+      "ja": {
+        "name": "ヤンゴン中央駅",
+        "body": "第二次大戦後に再建された駅にはシートゥー・ウー・ティン設計の多層屋根があります。同じ設計者の市庁舎と見比べられます。",
+        "route": "駅前広場から外観を見ます。列車に乗る場合は窓口で最新の時刻とホームを確認しましょう。"
+      },
+      "ko": {
+        "name": "양곤 중앙역",
+        "body": "제2차 세계대전 뒤 재건된 역에는 시투 우 틴이 설계한 다층 지붕이 있습니다. 같은 건축가의 시청과 비교해 보세요.",
+        "route": "역 앞 공개 광장에서 시작하세요. 열차를 탈 때는 매표소에서 현재 운행 시간과 승강장을 확인하세요."
+      }
+    }
+  },
+  {
+    "slug": "holy-trinity-cathedral",
+    "en": "Holy Trinity Cathedral",
+    "zh": "圣三一座堂",
+    "address": "Bogyoke Aung San Road, Latha",
+    "group": "worship",
+    "manager": "Church of the Province of Myanmar",
+    "body": "This Anglican cathedral faces one of downtown’s busiest streets. Look for its pointed openings and brickwork as you move west from the market area.",
+    "bodyZh": "这座圣公会座堂面向繁忙的昂山路。从市场一带向西走时，留意尖拱和砖砌立面。",
+    "walk": "Pause at the street frontage first, then ask at the gate about quiet entry outside services.",
+    "walkZh": "先在临街一侧看建筑正面，想入内时在门口询问礼拜之外的参观安排。",
+    "photo": "https://commons.wikimedia.org/wiki/File:Holy_Trinity_Cathedral_Yangon.JPG",
+    "width": 533,
+    "height": 800,
+    "translations": {
+      "my": {
+        "name": "သန့်ရှင်းသော သုံးပါးပေါင်းတစ်ဆူ ဘုရားရှိခိုးကျောင်း",
+        "body": "ဤအင်္ဂလီကန် ဘုရားရှိခိုးကျောင်းသည် မြို့လယ်လမ်းမကြီးကို မျက်နှာမူသည်။ ဈေးမှ အနောက်ဘက်သို့ လျှောက်ရင်း ချွန်ထိပ်မုခ်များနှင့် အုတ်စီပုံကို ကြည့်ပါ။",
+        "route": "လမ်းဘက်မျက်နှာစာကို ကြည့်ပြီး ဝတ်ပြုချိန်ပြင်ပ ဝင်ကြည့်နိုင်မှုကို တံခါးဝ၌ မေးပါ။"
+      },
+      "ja": {
+        "name": "ホーリー・トリニティ大聖堂",
+        "body": "英国国教会系の大聖堂が中心街の大通りに面しています。市場から西へ歩きながら尖頭アーチとれんがの外壁に注目しましょう。",
+        "route": "通り側から正面を見て、礼拝時間外の見学について門で尋ねます。"
+      },
+      "ko": {
+        "name": "성삼위일체 대성당",
+        "body": "성공회 대성당이 도심의 큰길을 마주합니다. 시장에서 서쪽으로 걸으며 뾰족한 아치와 벽돌 외벽을 살펴보세요.",
+        "route": "길에서 정면을 본 뒤 예배 시간 외에 관람할 수 있는지 입구에서 문의하세요."
+      }
+    }
+  },
+  {
+    "slug": "st-marys-cathedral",
+    "en": "St. Mary’s Cathedral",
+    "zh": "圣玛利亚主教座堂",
+    "address": "Bo Aung Kyaw Street, Botahtaung",
+    "group": "worship",
+    "manager": "Roman Catholic Archdiocese of Yangon",
+    "body": "Twin spires and patterned brickwork give the Catholic cathedral a distinct profile. Inside, when open to visitors, take time for the stained glass and the long nave.",
+    "bodyZh": "双塔尖和有纹样的砖砌立面辨识度很高。开放参观时，可以留意彩色玻璃和纵深较长的中殿。",
+    "walk": "Approach along Bo Aung Kyaw Street and continue toward the Secretariat after seeing the cathedral frontage.",
+    "walkZh": "沿波昂觉街走到教堂正面，再把秘书处旧址接进同一段步行路线。",
+    "photo": "https://commons.wikimedia.org/wiki/File:2016_Rangun%2C_Katedra_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_%2801%29.jpg",
+    "width": 504,
+    "height": 800,
+    "translations": {
+      "my": {
+        "name": "စိန့်မေရီ ကက်သလစ်ဘုရားရှိခိုးကျောင်း",
+        "body": "အမွှာမျှော်စင်နှင့် အုတ်စီအလှဆင်ပုံက ကက်သလစ်ဘုရားရှိခိုးကျောင်းကို ထင်ရှားစေသည်။ ဝင်ကြည့်နိုင်ချိန်တွင် ရောင်စုံမှန်နှင့် ရှည်လျားသော အလယ်ခန်းကို ကြည့်ပါ။",
+        "route": "ဗိုလ်အောင်ကျော်လမ်းမှ ရှေ့မျက်နှာစာကို ကြည့်ပြီး ဝန်ကြီးများရုံးဘက် ဆက်လျှောက်ပါ။"
+      },
+      "ja": {
+        "name": "セント・メアリー大聖堂",
+        "body": "二つの尖塔と模様のあるれんが壁が目を引くカトリック大聖堂です。見学時はステンドグラスと奥行きのある身廊に注目しましょう。",
+        "route": "ボーアウンチョー通りで正面を見たあと、そのまま旧政庁へ向かいます。"
+      },
+      "ko": {
+        "name": "성모 마리아 대성당",
+        "body": "쌍첨탑과 무늬 벽돌이 눈에 띄는 가톨릭 대성당입니다. 방문객에게 개방될 때 색유리 창과 긴 중앙 회랑을 살펴보세요.",
+        "route": "보 아웅 쪼 스트리트에서 성당 정면을 보고 옛 청사 쪽으로 이어서 걸으세요."
+      }
+    }
+  },
+  {
+    "slug": "musmeah-yeshua-synagogue",
+    "en": "Musmeah Yeshua Synagogue",
+    "zh": "穆斯梅亚耶书亚犹太会堂",
+    "address": "85 26th Street, Pabedan",
+    "group": "worship",
+    "manager": "",
+    "body": "The modest street frontage opens onto a prayer hall with a central reading platform and an upper gallery. The building documents Yangon’s Baghdadi Jewish heritage.",
+    "bodyZh": "临街入口低调，祈祷厅内设中央读经台和二层廊座，见证了仰光巴格达犹太社群的历史。",
+    "walk": "Look for the entrance on 26th Street and arrange access before making the synagogue the anchor of your day.",
+    "walkZh": "在 26 街找入口；若将会堂作为当天的主要一站，先安排参观。",
+    "photo": "https://commons.wikimedia.org/wiki/File:Musmeah_Yeshua_synagogue_altar.jpg",
+    "width": 1024,
+    "height": 681,
+    "translations": {
+      "my": {
+        "name": "မူဆ်မေအာ ယေရှုအာ ဂျူးဘုရားကျောင်း",
+        "body": "ရိုးရှင်းသော လမ်းဘက်အဝင်နောက်တွင် အလယ်စာဖတ်စင်နှင့် အပေါ်ထပ်ဝရန်တာပါ ဆုတောင်းခန်းရှိသည်။ ရန်ကုန်ရှိ ဘဂ္ဂဒက်အနွယ် ဂျူးအသိုက်အဝန်း၏ အမွေအနှစ်ဖြစ်သည်။",
+        "route": "၂၆ လမ်းရှိ တံခါးပေါက်ကို ရှာပါ။ အဓိကလည်ပတ်စရာအဖြစ် စီစဉ်ပါက ဝင်ခွင့်ကို ကြိုတင်စီစဉ်ပါ။"
+      },
+      "ja": {
+        "name": "ムスメア・イェシュア・シナゴーグ",
+        "body": "控えめな入口の奥に、中央の朗読台と上階の回廊を備えた祈りの空間があります。バグダード系ユダヤ人の歴史を伝える建物です。",
+        "route": "26番通りの入口を目印にし、見学を旅の中心にするなら入館を事前に調整します。"
+      },
+      "ko": {
+        "name": "무스메아 예슈아 회당",
+        "body": "소박한 입구 안쪽에 중앙 낭독대와 위층 회랑이 있는 예배실이 있습니다. 바그다드계 유대인 공동체의 역사를 보여주는 건물입니다.",
+        "route": "26번가에서 입구를 찾으세요. 주요 일정으로 삼을 경우 관람을 미리 조율하세요."
+      }
+    }
+  },
+  {
+    "slug": "kheng-hock-keong",
+    "en": "Kheng Hock Keong Temple",
+    "zh": "庆福宫",
+    "address": "Strand Road, Latha",
+    "group": "worship",
+    "manager": "",
+    "body": "The Hokkien temple honors Mazu near Yangon's riverfront. Roof ornaments and the red entrance make the link between the old waterfront and the Chinese trading community tangible.",
+    "bodyZh": "这座闽南庙宇在江岸附近供奉妈祖。屋脊装饰和红色门厅体现了旧港口与华人商贸社群的联系。",
+    "walk": "Approach from the Chinatown lanes, look up at the ridge ornaments, then step aside from the doorway to take photos.",
+    "walkZh": "从唐人街小巷走到江岸一侧，先抬头看屋脊，再站到门边空处拍照。",
+    "photo": "https://commons.wikimedia.org/wiki/File:Keng_Hock_Keong.jpg",
+    "width": 1067,
+    "height": 800,
+    "translations": {
+      "my": {
+        "name": "ခိန်ဟော့ကိန်း တရုတ်ဘုရားကျောင်း",
+        "body": "ဆိပ်ကမ်းနားရှိ ဟော့ကိန်းဘုရားကျောင်းတွင် မာဇူးကို ကိုးကွယ်ကြသည်။ ခေါင်မိုးအလှနှင့် အနီရောင်မုခ်က ဆိပ်ကမ်းနှင့် တရုတ်ကုန်သည်အသိုက်အဝန်း၏ ဆက်စပ်မှုကို ပြသည်။",
+        "route": "တရုတ်တန်းလမ်းကြားမှ လာ၍ ခေါင်မိုးအလှကို ကြည့်ပါ။ ဓာတ်ပုံရိုက်ချိန် တံခါးဝဘေးသို့ ရွှေ့ပါ။"
+      },
+      "ja": {
+        "name": "慶福宮",
+        "body": "川沿いに近い福建系の廟で媽祖を祀ります。屋根の装飾や赤い入口に、旧港と中国系の商人社会とのつながりが表れています。",
+        "route": "中華街の路地から近づいて屋根飾りを見上げ、撮影は入口の脇の空いた場所で行います。"
+      },
+      "ko": {
+        "name": "켕혹키옹 사원",
+        "body": "강가에 가까운 푸젠계 사원으로 마조를 모십니다. 지붕 장식과 붉은 입구는 옛 항구와 중국계 상인 사회의 관계를 보여줍니다.",
+        "route": "차이나타운 골목에서 접근해 용마루 장식을 본 뒤 입구 옆 빈 공간에서 사진을 찍으세요."
+      }
+    }
+  },
+  {
+    "slug": "guanyin-gumiao",
+    "en": "Guanyin Gumiao Temple",
+    "zh": "观音古庙",
+    "address": "Maha Bandula Road and Latha Street, Latha",
+    "group": "worship",
+    "manager": "",
+    "body": "This Chinatown temple stands at a street corner and is dedicated to Guanyin. The entrance and the active incense area explain its role in the everyday life of the neighborhood.",
+    "bodyZh": "这座供奉观音的古庙位于唐人街街角。入口和上香区域仍融入街区的日常生活。",
+    "walk": "Walk in from Maha Bandula Road and give worshippers space before continuing through the Latha Street lanes.",
+    "walkZh": "从班杜拉路走到庙门，给上香信众留出通道，再沿拉达街的小巷继续游览。",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bonchaungyangon.jpg",
+    "width": 640,
+    "height": 480,
+    "translations": {
+      "my": {
+        "name": "ကွမ်ယင် ရှေးဘုရားကျောင်း",
+        "body": "ကွမ်ယင်ကို ကိုးကွယ်သည့် ဘုရားကျောင်းသည် တရုတ်တန်းလမ်းထောင့်တွင် ရှိသည်။ အဝင်မုခ်နှင့် အမွှေးတိုင်ထွန်းရာနေရာသည် ရပ်ကွက်၏ နေ့စဉ်ဘဝနှင့် ဆက်စပ်နေသည်။",
+        "route": "မဟာဗန္ဓုလလမ်းမှ လာပြီး ဝတ်ပြုသူများကို လမ်းဖယ်ပေးကာ လသာလမ်းကြားများဘက် ဆက်သွားပါ။"
+      },
+      "ja": {
+        "name": "観音古廟",
+        "body": "観音を祀る廟が中華街の角に立っています。門と線香を供える場所に、今も地域の日常と結びついた信仰が見られます。",
+        "route": "マハバンドゥーラ通りから門へ進み、参拝者の通路を空けてからラター通りの路地へ向かいます。"
+      },
+      "ko": {
+        "name": "관음고묘",
+        "body": "관음을 모시는 차이나타운 모퉁이 사원입니다. 입구와 향을 피우는 곳에서 지역 일상에 자리 잡은 신앙을 볼 수 있습니다.",
+        "route": "마하 반둘라 로드에서 입구로 접근하고 참배객의 길을 비워 준 뒤 라타 스트리트 골목으로 이어 가세요."
+      }
+    }
+  },
+  {
+    "slug": "immanuel-baptist-church",
+    "en": "Immanuel Baptist Church",
+    "zh": "以马内利浸信会教堂",
+    "address": "441 Maha Bandula Road, Kyauktada",
+    "group": "worship",
+    "manager": "Immanuel Baptist Church",
+    "body": "The white church tower marks a corner of Maha Bandula Park. Compare its tall narrow proportions with the broader civic buildings facing the same green.",
+    "bodyZh": "白色教堂塔楼立在班杜拉公园一角。可以将它修长的轮廓与公园旁宽阔的市政建筑对照。",
+    "walk": "Start on the park side to see the height of the tower, then turn onto Maha Bandula Road for the entrance façade.",
+    "walkZh": "先从公园一侧看清塔楼高度，再走到班杜拉路一侧看入口立面。",
+    "photo": "https://commons.wikimedia.org/wiki/File:Immanuel_Church_Yangon.jpg",
+    "width": 800,
+    "height": 800,
+    "translations": {
+      "my": {
+        "name": "ဧမာနွေလ နှစ်ခြင်းဘုရားကျောင်း",
+        "body": "အဖြူရောင်ဘုရားကျောင်းမျှော်စင်သည် မဟာဗန္ဓုလပန်းခြံထောင့်ကို အမှတ်အသားပြုသည်။ ပန်းခြံမျက်နှာမူသည့် ကျယ်ပြန့်သော အစိုးရအဆောက်အအုံများနှင့် ပုံသဏ္ဌာန်ယှဉ်ကြည့်ပါ။",
+        "route": "ပန်းခြံဘက်မှ မျှော်စင်ကို ကြည့်ပြီး မဟာဗန္ဓုလလမ်းဘက်တွင် အဝင်မျက်နှာစာကို ကြည့်ပါ။"
+      },
+      "ja": {
+        "name": "インマヌエル・バプテスト教会",
+        "body": "白い教会塔がマハバンドゥーラ公園の角に立っています。ほっそりとした塔を、同じ公園に面した幅広い公共建築と比べましょう。",
+        "route": "公園側で塔の高さを見てから、マハバンドゥーラ通り側の入口正面へ回ります。"
+      },
+      "ko": {
+        "name": "임마누엘 침례교회",
+        "body": "흰 교회탑이 마하 반둘라 공원 모퉁이를 표시합니다. 가늘고 높은 탑을 공원을 마주한 폭넓은 공공건축물과 비교해 보세요.",
+        "route": "공원 쪽에서 탑의 높이를 본 뒤 마하 반둘라 로드 쪽으로 돌아 입구 정면을 보세요."
+      }
+    }
+  },
+  {
+    "slug": "the-strand-yangon",
+    "en": "The Strand Yangon",
+    "zh": "仰光斯特兰德酒店",
+    "address": "92 Strand Road, Kyauktada",
+    "group": "hotel",
+    "manager": "The Strand Yangon",
+    "body": "The hotel opened in 1901 on the former commercial waterfront. Its street façade still reads as part of the same ensemble as the post office and Customs House.",
+    "bodyZh": "酒店 1901 年在旧商贸江岸开业，临街立面与邮政总局、海关大楼共同构成江岸历史建筑群。",
+    "walk": "See the façade from the sidewalk, then reserve dining or a room with the hotel if you want to go inside as a guest.",
+    "walkZh": "先从人行道看立面。想以宾客身份入内，可直接向酒店订餐或订房。",
+    "photo": "https://commons.wikimedia.org/wiki/File:Yangon%2C_Strand_Hotel%2C_Myanmar.jpg",
+    "width": 1067,
+    "height": 800,
+    "translations": {
+      "my": {
+        "name": "စထရန်းဟိုတယ်",
+        "body": "၁၉၀၁ ခုနှစ်တွင် ဆိပ်ကမ်းကုန်သွယ်ရေးရပ်ကွက်၌ ဖွင့်လှစ်ခဲ့သည်။ လမ်းဘက်မျက်နှာစာကို စာတိုက်ကြီးနှင့် အကောက်ခွန်ရုံးတို့နှင့် တွဲ၍ ကြည့်နိုင်သည်။",
+        "route": "လူသွားလမ်းမှ မျက်နှာစာကို ကြည့်ပါ။ ဧည့်သည်အဖြစ် အတွင်းဝင်လိုပါက ဟိုတယ်တွင် စားပွဲ သို့မဟုတ် အခန်း ကြိုတင်ယူပါ။"
+      },
+      "ja": {
+        "name": "ザ・ストランド・ヤンゴン",
+        "body": "1901年に旧商港の一角で開業したホテルです。通り側の正面は中央郵便局や税関とともに川沿いの歴史的な景観を作っています。",
+        "route": "歩道から外観を眺め、館内で食事や宿泊をする場合はホテルで予約します。"
+      },
+      "ko": {
+        "name": "더 스트랜드 양곤",
+        "body": "1901년 옛 무역항 주변에서 문을 연 호텔입니다. 도로 쪽 정면은 중앙우체국, 세관과 함께 강변의 역사 경관을 이룹니다.",
+        "route": "보도에서 외관을 보고, 식사나 숙박을 원하면 호텔에 예약하세요."
+      }
+    }
+  },
+  {
+    "slug": "yangon-general-post-office",
+    "en": "Yangon General Post Office",
+    "zh": "仰光邮政总局",
+    "address": "39–41 Bo Aung Kyaw Street at Strand Road, Kyauktada",
+    "group": "civic",
+    "manager": "Myanmar Post",
+    "body": "The corner building marks where the old waterfront meets Bo Aung Kyaw Street. The two street elevations are easier to read once you move away from the main doorway.",
+    "bodyZh": "邮政大楼坐落在旧江岸与波昂觉街的转角。离开主入口后，较容易看清沿两条街展开的立面。",
+    "walk": "Start at the Strand Road corner and continue toward the hotel. Keep customer entrances clear if you stop to look at the building.",
+    "walkZh": "从斯特兰德路街角出发，沿街走向酒店。停留观赏时给办事顾客留出入口。",
+    "photo": "https://commons.wikimedia.org/wiki/File:General_Post_Office%2C_Yangon.jpg",
+    "width": 1200,
+    "height": 723,
+    "translations": {
+      "my": {
+        "name": "ရန်ကုန် စာတိုက်ကြီး",
+        "body": "ရှေးဆိပ်ကမ်းနှင့် ဗိုလ်အောင်ကျော်လမ်း ဆုံရာတွင် စာတိုက်ကြီး တည်ရှိသည်။ အဝင်ပေါက်မှ အနည်းငယ်ခွာလျှင် လမ်းနှစ်လမ်းဘက် မျက်နှာစာကို ပိုရှင်းစွာ မြင်ရသည်။",
+        "route": "ကမ်းနားလမ်းထောင့်မှ စတင်၍ ဟိုတယ်ဘက် ဆက်လျှောက်ပါ။ စာတိုက်သုံးသူများ ဝင်ထွက်ရာကို မပိတ်ပါနှင့်။"
+      },
+      "ja": {
+        "name": "ヤンゴン中央郵便局",
+        "body": "旧河岸とボーアウンチョー通りが交わる角に建ちます。玄関から少し離れると二つの通りに面した外観がよく見えます。",
+        "route": "ストランド通りの角からホテルへ歩きます。立ち止まるときは郵便局利用者の出入口を空けます。"
+      },
+      "ko": {
+        "name": "양곤 중앙우체국",
+        "body": "옛 강변과 보 아웅 쪼 스트리트가 만나는 모퉁이에 있습니다. 정문에서 조금 물러서면 두 도로를 향한 외관이 잘 보입니다.",
+        "route": "스트랜드 로드 모퉁이에서 호텔 쪽으로 걸으세요. 외관을 볼 때 우체국 이용객의 출입구를 비워 주세요."
+      }
+    }
+  },
+  {
+    "slug": "yangon-custom-house",
+    "en": "Yangon Custom House",
+    "zh": "仰光海关大楼",
+    "address": "132 Strand Road, Kyauktada",
+    "group": "civic",
+    "manager": "Myanmar Customs Department",
+    "body": "The building's red masonry and pale dressings stand out along the old docks. Its location helps explain why customs, port offices and hotels developed on this stretch of road.",
+    "bodyZh": "红色墙体和浅色装饰在旧码头一带很醒目。沿街观察海关、港务办公室和酒店的距离，就能看出这段江岸过去的功能。",
+    "walk": "Stay on the public pavement and compare the façade with the Strand Hotel and the port authority building.",
+    "walkZh": "沿公共人行道看外观，再与斯特兰德酒店和港务局大楼做对照。",
+    "photo": "https://commons.wikimedia.org/wiki/File:2016_Rangun%2C_Urz%C4%85d_Celny_%2801%29.jpg",
+    "width": 1200,
+    "height": 800,
+    "translations": {
+      "my": {
+        "name": "ရန်ကုန် အကောက်ခွန်ရုံး",
+        "body": "အုတ်နီနှင့် အရောင်ဖျော့ကျောက်အနားတို့သည် ဆိပ်ခံဟောင်းတစ်လျှောက် ထင်ရှားသည်။ အကောက်ခွန်ရုံး၊ ဆိပ်ကမ်းရုံးနှင့် ဟိုတယ်တို့ ဘာကြောင့် အနီးကပ်တည်ခဲ့ကြသည်ကို နေရာအနေအထားက ပြသည်။",
+        "route": "အများပြည်သူလူသွားလမ်းမှ ကြည့်ပြီး စထရန်းဟိုတယ်နှင့် ဆိပ်ကမ်းအာဏာပိုင်ရုံးတို့နှင့် ယှဉ်ကြည့်ပါ။"
+      },
+      "ja": {
+        "name": "ヤンゴン税関",
+        "body": "赤い壁と淡い石の装飾が旧埠頭沿いで目を引きます。税関と港湾事務所、ホテルが並ぶ位置関係から当時の河岸の役割が見えてきます。",
+        "route": "公共の歩道から外観を見て、ストランド・ホテルや港湾局の建物と見比べます。"
+      },
+      "ko": {
+        "name": "양곤 세관",
+        "body": "붉은 벽과 옅은 석재 장식이 옛 부두에서 눈에 띕니다. 세관, 항만청, 호텔이 늘어선 위치로 당시 강변의 역할을 이해할 수 있습니다.",
+        "route": "공공 보도에서 정면을 살피고 스트랜드 호텔과 항만청 건물의 외관을 비교하세요."
+      }
+    }
+  },
+  {
+    "slug": "myanma-port-authority-building",
+    "en": "Myanma Port Authority Building",
+    "zh": "缅甸港务局大楼",
+    "address": "2–20 Pansodan Street, Kyauktada",
+    "group": "civic",
+    "manager": "Myanma Port Authority",
+    "body": "The port authority occupies a historic building near the foot of Pansodan Street. Its corner position links the downtown street grid with the riverfront yards and jetties.",
+    "bodyZh": "港务局位于班梭丹街南端附近的历史建筑内。它的转角位置把市中心街网与江岸码头联系起来。",
+    "walk": "Approach down Pansodan Street and look back at the building from the public Strand Road sidewalk.",
+    "walkZh": "沿班梭丹街向江岸走，再从斯特兰德路的公共人行道回看港务局大楼。",
+    "photo": "https://commons.wikimedia.org/wiki/File:Myanma_Port_Authority_%288391610824%29.jpg",
+    "width": 1024,
+    "height": 768,
+    "translations": {
+      "my": {
+        "name": "မြန်မာ့ဆိပ်ကမ်းအာဏာပိုင်ရုံး",
+        "body": "ပန်းဆိုးတန်းလမ်းအဆုံးနားရှိ သမိုင်းဝင် အဆောက်အအုံကို ဆိပ်ကမ်းအာဏာပိုင်ရုံးအဖြစ် အသုံးပြုသည်။ မြို့လယ်လမ်းကွက်နှင့် မြစ်ဆိပ်ကို ဆက်သွယ်ပေးသည့် ထောင့်နေရာဖြစ်သည်။",
+        "route": "ပန်းဆိုးတန်းလမ်းအတိုင်း ဆင်းပြီး ကမ်းနားလမ်း လူသွားလမ်းမှ နောက်ပြန်လှည့်ကြည့်ပါ။"
+      },
+      "ja": {
+        "name": "ミャンマー港湾局庁舎",
+        "body": "パンソーダン通りの川側に立つ歴史的な建物を港湾局が使っています。通りの格子と船着き場を結ぶ角の立地です。",
+        "route": "パンソーダン通りを川へ向かい、ストランド通りの公共歩道から振り返ります。"
+      },
+      "ko": {
+        "name": "미얀마 항만청 건물",
+        "body": "항만청이 판소단 스트리트 강변 쪽의 역사 건물을 사용합니다. 모퉁이의 위치가 도심 가로망과 강변 선착장을 연결합니다.",
+        "route": "판소단 스트리트를 따라 강 쪽으로 걸어가 스트랜드 로드 공공 보도에서 뒤돌아보세요."
+      }
+    }
+  },
+  {
+    "slug": "botahtaung-pagoda",
+    "en": "Botahtaung Pagoda",
+    "zh": "波特涛佛塔",
+    "address": "Strand Road, Botahtaung",
+    "group": "pagoda",
+    "manager": "Botahtaung Pagoda Board of Trustees",
+    "body": "The gilded pagoda stands near the Yangon River. One of its distinctive features is the walk inside the stupa, with a relic chamber route unlike the outdoor circuit at Sule.",
+    "bodyZh": "金色佛塔靠近仰光河。这里的一大看点是进入佛塔内部、沿舍利供奉空间行走，与苏雷佛塔的室外绕塔体验不同。",
+    "walk": "Visit the pagoda first, then head toward the riverfront to see how the shrine sits beside the working waterfront.",
+    "walkZh": "先参观佛塔，再向江岸走，看看寺塔与码头之间的距离。",
+    "photo": "https://commons.wikimedia.org/wiki/File:2016_Rangun%2C_Pagoda_Botahtaung_%2852%29.jpg",
+    "width": 965,
+    "height": 800,
+    "translations": {
+      "my": {
+        "name": "ဗိုလ်တထောင်ဘုရား",
+        "body": "ရန်ကုန်မြစ်နားရှိ ရွှေရောင်ဘုရားတွင် စေတီအတွင်း ဝင်၍ ဓာတ်တော်ခန်းလမ်းအတိုင်း သွားနိုင်သည်။ ဆူးလေဘုရား၏ အပြင်ဘက်ရင်ပြင်နှင့် ကွဲပြားသော အတွေ့အကြုံဖြစ်သည်။",
+        "route": "ဘုရားဖူးပြီးမှ မြစ်ကမ်းဘက်သို့ လျှောက်၍ ဘုရားနှင့် ဆိပ်ကမ်း အနီးကပ်တည်ရှိပုံကို ကြည့်ပါ။"
+      },
+      "ja": {
+        "name": "ボータタウン・パゴダ",
+        "body": "川の近くに立つ金色の仏塔です。内部の仏舎利を祀る空間を歩くのが特徴で、屋外を巡るスーレーでの参拝と好対照です。",
+        "route": "先に仏塔を訪ねてから川沿いへ歩き、仏塔と船着き場が隣り合う様子を見ます。"
+      },
+      "ko": {
+        "name": "보타타웅 파고다",
+        "body": "양곤강 가까이 있는 금빛 불탑입니다. 내부의 사리 봉안 공간을 걷는 것이 특징으로 술레 파고다의 야외 순례로와는 다른 경험을 줍니다.",
+        "route": "먼저 불탑을 방문한 뒤 강변으로 걸어가 불탑과 선착장을 함께 보세요."
+      }
+    }
+  },
+  {
+    "slug": "shwedagon-pagoda",
+    "en": "Shwedagon Pagoda",
+    "zh": "仰光大金塔",
+    "address": "Shwedagon Pagoda Road, Dagon",
+    "group": "pagoda",
+    "manager": "Shwedagon Pagoda Board of Trustees",
+    "body": "The central golden stupa rises from a broad platform reached by four approaches. The smaller shrines and planetary posts give the circuit as much detail as the main tower.",
+    "bodyZh": "四面通道通往大金塔的高台。绕行时，除了主塔，还可以留意小佛殿和按出生星期礼拜的供奉点。",
+    "walk": "Pick an entrance with your driver, make one circuit of the upper platform and agree on the same gate for pickup.",
+    "walkZh": "下车前选定入口，上平台绕行一圈后从约好的同一处出口会合。",
+    "photo": "https://commons.wikimedia.org/wiki/File:Shwedagon_Pagoda_2017.jpg",
+    "width": 1200,
+    "height": 771,
+    "translations": {
+      "my": {
+        "name": "ရွှေတိဂုံစေတီတော်",
+        "body": "လမ်းဝင်လေးသွယ်က ရွှေရောင်စေတီကြီးရှိရာ ကျယ်ပြန့်သောရင်ပြင်ဆီ ရောက်သည်။ ပတ်လျှောက်ရာတွင် ဘုရားဆောင်ငယ်များနှင့် မွေးနေ့ထောင့်များကိုလည်း ကြည့်ပါ။",
+        "route": "ယာဉ်မောင်းနှင့် ဝင်ပေါက်တစ်ခု သတ်မှတ်ပါ။ ရင်ပြင်ကို တစ်ပတ်ပတ်ပြီး မူလတံခါးဝ၌ ပြန်ဆုံပါ။"
+      },
+      "ja": {
+        "name": "シュエダゴン・パゴダ",
+        "body": "四方向の参道が金色の大塔を囲む広い基壇へ上がります。小さな祠や生まれ曜日ごとの参拝所にも目を向けましょう。",
+        "route": "車を降りる前に門を決め、基壇を一周したら同じ門で迎えの車と合流します。"
+      },
+      "ko": {
+        "name": "슈웨다곤 파고다",
+        "body": "네 방향 진입로가 금빛 대탑을 둘러싼 넓은 단으로 이어집니다. 작은 사당과 태어난 요일별 참배 지점도 살펴보세요.",
+        "route": "차에서 내리기 전 기사와 문을 정하고 위쪽 단을 한 바퀴 돈 뒤 같은 문에서 만나세요."
+      }
+    }
+  },
+  {
+    "slug": "maha-wizaya-pagoda",
+    "en": "Maha Wizaya Pagoda",
+    "zh": "玛哈维扎亚佛塔",
+    "address": "Shwedagon Pagoda Road, Dagon",
+    "group": "pagoda",
+    "manager": "Maha Wizaya Pagoda Board of Trustees",
+    "body": "The pagoda sits south of Shwedagon and has a chamber inside its main structure. Look at the difference between the quiet interior and the broad gilded exterior.",
+    "bodyZh": "佛塔在大金塔南侧，主体中央设有可入内的空间。参观时可以对照内部安静的礼拜空间和外部开阔的金色塔身。",
+    "walk": "See the approach and exterior first, then go inside in the direction indicated at the entrance.",
+    "walkZh": "先沿入口通道看完整塔身，再按门口指引进入礼拜空间。",
+    "photo": "https://commons.wikimedia.org/wiki/File:Yangon%2C_Maha_Wizaya_Zedi_Pagode_01.jpg",
+    "width": 1200,
+    "height": 732,
+    "translations": {
+      "my": {
+        "name": "မဟာဝိဇယစေတီ",
+        "body": "ရွှေတိဂုံတောင်ဘက်ရှိ စေတီ၏ အလယ်ပိုင်းတွင် အတွင်းခန်း ရှိသည်။ ဆိတ်ငြိမ်သည့် အတွင်းဝတ်ပြုနေရာနှင့် ရွှေရောင်အပြင်ပိုင်းကို ယှဉ်ကြည့်ပါ။",
+        "route": "အဝင်လမ်းမှ စေတီတစ်ခုလုံးကို အရင်ကြည့်ပြီး ဝင်ပေါက်ညွှန်ကြားချက်အတိုင်း အတွင်းသို့ ဝင်ပါ။"
+      },
+      "ja": {
+        "name": "マハーウィザヤ・パゴダ",
+        "body": "シュエダゴンの南にある仏塔で、中心部に礼拝空間があります。静かな内部と広がりのある金色の外観を見比べましょう。",
+        "route": "参道からまず外観を眺め、入口の案内に沿って仏塔の中へ進みます。"
+      },
+      "ko": {
+        "name": "마하 위자야 파고다",
+        "body": "슈웨다곤 남쪽 불탑의 중심부에는 실내 예배 공간이 있습니다. 조용한 내부와 넓게 펼쳐지는 금빛 외관을 비교해 보세요.",
+        "route": "진입로에서 외관을 먼저 보고 입구 안내를 따라 예배 공간에 들어가세요."
+      }
+    }
+  },
+  {
+    "slug": "chaukhtatgyi-buddha-temple",
+    "en": "Chaukhtatgyi Buddha Temple",
+    "zh": "乔达基卧佛寺",
+    "address": "Shwegondaing Road, Bahan",
+    "group": "pagoda",
+    "manager": "Chaukhtatgyi Pagoda Board of Trustees",
+    "body": "The enormous reclining Buddha lies beneath a roof. Walk toward the feet to read the soles’ panels, then back toward the head to study the face and pose.",
+    "bodyZh": "巨型卧佛安置在有顶佛殿内。先走到足端读足底图案，再回到头部一侧看卧佛的表情和姿态。",
+    "walk": "Use the public entrance on Shwegondaing Road and compare the reclining pose with the seated Buddha at Ngahtatgyi on a separate stop.",
+    "walkZh": "从瑞贡岱路的公开入口进入；另停一站到五层佛塔，对照坐佛和卧佛的姿态。",
+    "photo": "https://commons.wikimedia.org/wiki/File:01-yangon-chaukhtatgyi-paya-d01.jpg",
+    "width": 1067,
+    "height": 800,
+    "translations": {
+      "my": {
+        "name": "ခြောက်ထပ်ကြီးဘုရား",
+        "body": "အလွန်ကြီးမားသော လျောင်းတော်မူရုပ်ပွားတော်ကို အမိုးပါဆောင်အတွင်း ဖူးမြော်ရသည်။ ခြေဖဝါးပေါ်ရှိ ပုံများကို ကြည့်ပြီး ဦးခေါင်းဘက်မှ မျက်နှာနှင့် ဟန်ပန်ကို ကြည့်ပါ။",
+        "route": "ရွှေဂုံတိုင်လမ်းရှိ ဝင်ပေါက်ကို သုံးပါ။ သီးခြားဝင်ပေါက်ရှိ ငါးထပ်ကြီးဘုရားတွင် ထိုင်တော်မူဆင်းတုနှင့် ယှဉ်ကြည့်နိုင်သည်။"
+      },
+      "ja": {
+        "name": "チャウッタッジー寝仏寺院",
+        "body": "屋根のある堂内に巨大な寝仏が横たわります。足裏の図柄を見てから頭の側へ戻り、表情と姿勢を眺めましょう。",
+        "route": "シュエゴンダイン通りの一般入口を使います。別の立ち寄り先として、向かいの坐仏と姿勢を見比べられます。"
+      },
+      "ko": {
+        "name": "차욱타지 와불 사원",
+        "body": "지붕 아래 거대한 와불이 누워 있습니다. 발바닥의 문양을 보고 머리 쪽으로 돌아와 얼굴과 자세를 살펴보세요.",
+        "route": "쉐곤다인 로드의 공개 입구로 들어가세요. 맞은편 응아타지 사원은 별도 방문지로, 좌불과 자세를 비교할 수 있습니다."
+      }
+    }
+  },
+  {
+    "slug": "ngahtatgyi-buddha-temple",
+    "en": "Ngahtatgyi Buddha Temple",
+    "zh": "五层佛塔坐佛寺",
+    "address": "Shwegondaing Road, Bahan",
+    "group": "pagoda",
+    "manager": "Ngahtatgyi Pagoda Board of Trustees",
+    "body": "The great seated Buddha fills the shrine hall. Wooden ornament around the figure rewards a longer look from the center aisle before you move to the sides.",
+    "bodyZh": "高大的坐佛占据佛殿主体。从中轴停留片刻看佛像与周围木雕，再到侧面观察层次。",
+    "walk": "Visit after the reclining Buddha across the road. Cross at a suitable point and use the entrance to this temple on its own side of the street.",
+    "walkZh": "可在对面的卧佛寺之后参观。从合适的位置过街，沿这一侧的寺门进入。",
+    "photo": "https://commons.wikimedia.org/wiki/File:Ngatatgyibuddhayangon.jpg",
+    "width": 480,
+    "height": 640,
+    "translations": {
+      "my": {
+        "name": "ငါးထပ်ကြီးဘုရား",
+        "body": "ထိုင်တော်မူရုပ်ပွားတော်ကြီးသည် ဘုရားဆောင်၏ အဓိကနေရာကို ယူထားသည်။ အလယ်လမ်းမှ သစ်သားပန်းပုအလှများကို ကြည့်ပြီး ဘေးမှ ထပ်မံကြည့်ပါ။",
+        "route": "လမ်းတစ်ဖက်ရှိ လျောင်းတော်မူဘုရားမှ လာလျှင် သင့်တော်ရာနေရာမှ လမ်းကူးပြီး ဤကျောင်း၏ ဝင်ပေါက်ကို သုံးပါ။"
+      },
+      "ja": {
+        "name": "ガータッジー坐仏寺院",
+        "body": "大きな坐仏が礼拝堂の中心を占めます。中央通路で周囲の木彫りを眺めてから横へ回ると奥行きが分かります。",
+        "route": "向かいの寝仏寺院のあと、渡りやすい場所で道路を横断し、こちらの寺院の入口を使います。"
+      },
+      "ko": {
+        "name": "응아타지 좌불 사원",
+        "body": "큰 좌불이 불전의 중심을 차지합니다. 중앙 통로에서 불상과 주변 목조 장식을 본 뒤 옆으로 이동해 깊이감을 살펴보세요.",
+        "route": "맞은편 와불 사원 다음에 방문할 수 있습니다. 건너기 좋은 곳에서 길을 건너 이 사원의 입구로 들어가세요."
+      }
+    }
+  },
+  {
+    "slug": "kaba-aye-pagoda",
+    "en": "Kaba Aye Pagoda",
+    "zh": "世界和平塔",
+    "address": "Kaba Aye Pagoda Road, Mayangon",
+    "group": "pagoda",
+    "manager": "Kaba Aye Pagoda Board of Trustees",
+    "body": "Built in the 1950s, the World Peace Pagoda is associated with the period of the Sixth Buddhist Council. The circular plan gives the visit a different rhythm from Sule’s octagonal tower.",
+    "bodyZh": "世界和平塔建于 20 世纪 50 年代，与第六次佛教结集时期有关。圆形布局与苏雷佛塔的八角塔身形成对照。",
+    "walk": "Take a taxi from downtown to the named pagoda gate and spend the first part of the visit walking around the circular exterior.",
+    "walkZh": "从市中心打车前往这座佛塔的入口，先围绕圆形塔身走一圈。",
+    "photo": "https://commons.wikimedia.org/wiki/File:Kaba_Aye_Paya_2.JPG",
+    "width": 1200,
+    "height": 800,
+    "translations": {
+      "my": {
+        "name": "ကမ္ဘာအေးစေတီ",
+        "body": "၁၉၅၀ ပြည့်နှစ်များတွင် တည်ခဲ့သော ကမ္ဘာအေးစေတီသည် ဆဋ္ဌသင်္ဂါယနာခေတ်နှင့် ဆက်စပ်သည်။ စက်ဝိုင်းပုံစံက ဆူးလေ၏ ရှစ်မြှောင့်ပုံနှင့် ကွဲပြားသည်။",
+        "route": "မြို့လယ်မှ တက္ကစီဖြင့် ဘုရားဝင်ပေါက်သို့ သွားပြီး စက်ဝိုင်းပုံ စေတီအပြင်ဘက်ကို ပတ်လျှောက်ပါ။"
+      },
+      "ja": {
+        "name": "カバーエー・パゴダ",
+        "body": "1950年代に造られた世界平和仏塔は第六回仏典結集の時代にゆかりがあります。円形の造りはスーレーの八角形と好対照です。",
+        "route": "市中心部からタクシーで仏塔の門へ向かい、まず円形の外周を歩きます。"
+      },
+      "ko": {
+        "name": "까바에 파고다",
+        "body": "1950년대에 세워진 세계평화 불탑은 제6차 불교 경전 결집이 열린 시대와 관련이 있습니다. 원형 구조가 술레의 팔각형과 대조됩니다.",
+        "route": "도심에서 택시로 불탑 입구까지 가서 먼저 원형 외곽을 한 바퀴 걸으세요."
+      }
+    }
+  },
+  {
+    "slug": "national-museum-yangon",
+    "en": "National Museum of Myanmar, Yangon",
+    "zh": "缅甸国家博物馆（仰光）",
+    "address": "66/74 Pyay Road, Dagon",
+    "group": "museum",
+    "manager": "Department of Archaeology and National Museum",
+    "body": "The Lion Throne is a focal point for the royal collections. Add an adjacent gallery for sculpture, decorative arts or regional material instead of rushing every floor.",
+    "bodyZh": "狮子王座是王室藏品中最值得停留的一件。可以再选雕塑、工艺或地方文化展厅细看。",
+    "walk": "Use the Pyay Road entrance and ask at the desk which galleries are open before choosing your circuit.",
+    "walkZh": "从卑谬路入口进入，先询问当天开放的展厅，再安排参观顺序。",
+    "photo": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Myanmar.jpg",
+    "width": 1024,
+    "height": 768,
+    "translations": {
+      "my": {
+        "name": "အမျိုးသားပြတိုက် (ရန်ကုန်)",
+        "body": "သီဟာသနပလ္လင်သည် နန်းတွင်းစုဆောင်းပစ္စည်းများ၏ အဓိကပြကွက်ဖြစ်သည်။ ထို့နောက် ပန်းပု၊ လက်မှုအနုပညာ သို့မဟုတ် ဒေသဆိုင်ရာ ပြခန်းတစ်ခုကို ရွေးကြည့်ပါ။",
+        "route": "ပြည်လမ်းဝင်ပေါက်မှ ဝင်၍ ဖွင့်ထားသည့် ပြခန်းများကို ကောင်တာ၌ မေးပြီး လမ်းကြောင်းရွေးပါ။"
+      },
+      "ja": {
+        "name": "ミャンマー国立博物館（ヤンゴン）",
+        "body": "王室コレクションの見どころは獅子の玉座です。彫刻、工芸、地域文化の展示からもう一つ選んでじっくり見ましょう。",
+        "route": "ピィ通り側の入口を使い、窓口で当日開いている展示室を聞いて見学順を決めます。"
+      },
+      "ko": {
+        "name": "미얀마 국립박물관(양곤)",
+        "body": "왕실 소장품 중 사자 왕좌가 중심입니다. 조각, 장식 공예, 지역 문화 전시 가운데 한 곳을 골라 더 둘러보세요.",
+        "route": "삐 로드 입구에서 들어가 안내 데스크에 당일 개방 전시실을 물은 뒤 순서를 정하세요."
+      }
+    }
+  },
+  {
+    "slug": "kandawgyi-lake",
+    "en": "Kandawgyi Lake",
+    "zh": "皇家湖",
+    "address": "Kandawgyi Lake Park, Bahan",
+    "group": "park",
+    "manager": "",
+    "body": "The lake opens up views of Shwedagon beyond the trees and across the water. The eastern shore draws the eye toward the Karaweik barge, while other segments give a broader view of the water.",
+    "bodyZh": "隔湖能看到树梢后的大金塔。东岸适合望向卡拉威宫船形建筑，其他岸段则能展开更宽的湖面。",
+    "walk": "Choose a park gate for the stretch of shore you want to walk and follow the marked paths available from that gate.",
+    "walkZh": "先按想走的湖岸选公园入口，再沿该入口开放的步道游览。",
+    "photo": "https://commons.wikimedia.org/wiki/File:Kandawgyilakecentralfountain.jpg",
+    "width": 1081,
+    "height": 800,
+    "translations": {
+      "my": {
+        "name": "ကန်တော်ကြီး",
+        "body": "ရေပြင်တစ်ဖက် သစ်ပင်ထိပ်များအပေါ်မှ ရွှေတိဂုံကို မြင်ရသည်။ အရှေ့ဘက်ကမ်းမှ ကရဝိက်ကို ကြည့်နိုင်ပြီး အခြားကမ်းပိုင်းများတွင် ရေပြင်ပိုကျယ်စွာ မြင်ရသည်။",
+        "route": "လျှောက်လိုသည့် ကမ်းပိုင်းအလိုက် ပန်းခြံဝင်ပေါက် ရွေးပြီး ဖွင့်ထားသော အမှတ်အသားပါလမ်းများကို လိုက်ပါ။"
+      },
+      "ja": {
+        "name": "カンドージー湖",
+        "body": "湖越しに木々の上のシュエダゴンを望めます。東岸ではカラウェイクの船形建築が見え、別の岸辺からは水面を広く見渡せます。",
+        "route": "歩きたい岸に近い園の入口を選び、そこから通行できる案内付きの園路を歩きます。"
+      },
+      "ko": {
+        "name": "깐도지 호수",
+        "body": "수면 너머 나무 위로 슈웨다곤이 보입니다. 동쪽 호숫가에서는 까라웨익의 배 모양 건물이, 다른 구간에서는 더 넓은 수면이 보입니다.",
+        "route": "걷고 싶은 호숫가 구간에 맞춰 공원 문을 고른 뒤 그 문에서 연결되는 개방 산책로를 이용하세요."
+      }
+    }
+  },
+  {
+    "slug": "karaweik-palace",
+    "en": "Karaweik Palace",
+    "zh": "卡拉威宫",
+    "address": "Eastern shore of Kandawgyi Lake, Bahan",
+    "group": "hotel",
+    "manager": "",
+    "body": "The twin gilded bird forms are modeled on a royal barge. From the shore, the pair and their reflection explain the design more clearly than a close view at the door.",
+    "bodyZh": "两座金色神鸟造型取自王室御舟。从湖岸看双鸟和倒影，比站在门口更容易看懂整体形态。",
+    "walk": "Walk to a shore viewpoint first and make separate arrangements with the venue for dining or a performance.",
+    "walkZh": "先沿湖岸找到全景机位，想用餐或看演出时再向场馆单独确认安排。",
+    "photo": "https://commons.wikimedia.org/wiki/File:Karaweik-Palace.JPG",
+    "width": 1200,
+    "height": 793,
+    "translations": {
+      "my": {
+        "name": "ကရဝိက်နန်းတော်",
+        "body": "ရွှေရောင်ငှက်ရုပ်နှစ်ခုကို တော်ဝင်ဖောင်ပုံစံဖြင့် တည်ဆောက်ထားသည်။ တံခါးဝထက် ကမ်းပေါ်မှ ကြည့်လျှင် ငှက်ရုပ်နှစ်ခုနှင့် ရေပြင်အရိပ်ကို ပိုပြည့်စုံစွာ မြင်ရသည်။",
+        "route": "ကမ်းနားမြင်ကွင်းနေရာကို အရင်သွားပါ။ စားသောက်ရန် သို့မဟုတ် ဖျော်ဖြေပွဲကြည့်ရန် နန်းတော်ထံ သီးခြားစီစဉ်ပါ။"
+      },
+      "ja": {
+        "name": "カラウェイク・パレス",
+        "body": "二羽の金色の鳥をあしらった建物は王室の御座船を模しています。岸からなら二羽の姿と水面への映り込みがよく分かります。",
+        "route": "まず岸辺の展望位置へ進み、食事や公演を楽しむ場合は施設に予約を問い合わせます。"
+      },
+      "ko": {
+        "name": "까라웨익 팰리스",
+        "body": "금빛 새 두 마리가 장식된 건물은 왕실 전용 배를 본떴습니다. 입구 바로 앞보다 호숫가에서 새 두 마리와 물에 비친 모습을 함께 보기 좋습니다.",
+        "route": "먼저 호숫가 전망 지점에 가고, 식사나 공연은 시설에 따로 문의하세요."
+      }
+    }
+  },
+  {
+    "slug": "yangon-zoological-gardens",
+    "en": "Yangon Zoological Gardens",
+    "zh": "仰光动物园",
+    "address": "Kan Yeik Tha Road, near Kandawgyi Lake",
+    "group": "museum",
+    "manager": "",
+    "body": "The zoo is an independent stop beside the lake, with its own entrance and paths. Families can select one walking loop and allow time for shade and water breaks.",
+    "bodyZh": "动物园在湖边另设入口和园内路线。亲子游可以选一段环线，给遮阴休息和补水留出时间。",
+    "walk": "Enter from the signed zoo gate, follow the visitor map for the exhibits you want and leave the lake walk for a separate stop.",
+    "walkZh": "从标示的动物园入口进场，按园区图挑想看的展区，再另安排湖边散步。",
+    "photo": "https://commons.wikimedia.org/wiki/File:Yangon_Zoo.JPG",
+    "width": 960,
+    "height": 574,
+    "translations": {
+      "my": {
+        "name": "ရန်ကုန်တိရစ္ဆာန်ဥယျာဉ်",
+        "body": "ကန်ဘေးရှိ တိရစ္ဆာန်ဥယျာဉ်တွင် သီးခြားဝင်ပေါက်နှင့် အတွင်းလမ်းများ ရှိသည်။ မိသားစုအတွက် လမ်းတစ်ပတ်စာ ရွေးပြီး အရိပ်တွင် နားရန်နှင့် ရေသောက်ရန် အချိန်ချန်ပါ။",
+        "route": "အမှတ်အသားပါ ဥယျာဉ်ဝင်ပေါက်မှ ဝင်ပါ။ ပြမြေပုံအတိုင်း စိတ်ဝင်စားသည့်အပိုင်းကို ရွေး၍ ကန်ပတ်လမ်းကို သီးခြားစီစဉ်ပါ။"
+      },
+      "ja": {
+        "name": "ヤンゴン動物園",
+        "body": "湖のそばに独立した入口と園内通路があります。子ども連れなら一つの周回路を選び、日陰での休憩と水分補給の時間を取ります。",
+        "route": "動物園の案内のある門から入り、園内図で見たい展示を選びます。湖畔散歩は別の立ち寄り先として組み込みます。"
+      },
+      "ko": {
+        "name": "양곤 동물원",
+        "body": "호수 옆 동물원에는 별도 출입구와 원내 길이 있습니다. 가족은 한 바퀴 도는 동선을 골라 그늘 휴식과 물 마실 시간을 남겨 두세요.",
+        "route": "표시된 동물원 문으로 들어가 안내도에서 원하는 전시를 고르세요. 호숫가 산책은 별도 일정으로 잡으세요."
+      }
+    }
+  },
+  {
+    "slug": "peoples-square-park",
+    "en": "People’s Square and Park",
+    "zh": "人民广场与公园",
+    "address": "Pyay Road and U Wisara Road, Dagon",
+    "group": "park",
+    "manager": "",
+    "body": "The wide lawns and plazas west of Shwedagon offer views toward its golden spire. The room between foreground paths and the skyline is a useful change after the dense city center.",
+    "bodyZh": "大金塔西侧的宽阔草坪和广场可以远望金塔。前景步道与远处天际线之间留有开阔空间，和紧凑的市区街道很不一样。",
+    "walk": "Start on the side facing Shwedagon, then use the park paths for a longer walk before exiting toward Pyay Road.",
+    "walkZh": "先从面向大金塔一侧观景，再沿园路多走一段，从卑谬路方向离开。",
+    "photo": "https://commons.wikimedia.org/wiki/File:People%27s_Square_and_Park.JPG",
+    "width": 960,
+    "height": 520,
+    "translations": {
+      "my": {
+        "name": "ပြည်သူ့ရင်ပြင်နှင့် ပြည်သူ့ဥယျာဉ်",
+        "body": "ရွှေတိဂုံအနောက်ဘက်ရှိ ကျယ်ဝန်းသော မြက်ခင်းနှင့် ရင်ပြင်များမှ ရွှေရောင်စေတီထိပ်ကို လှမ်းမြင်ရသည်။ မြို့လယ်လမ်းကျဉ်းများကို လျှောက်ပြီးနောက် နေရာကျယ်ဝန်းမှုကို ခံစားနိုင်သည်။",
+        "route": "ရွှေတိဂုံဘက်မျက်နှာမူသော နေရာမှ စပြီး ပန်းခြံလမ်းအတိုင်း လျှောက်ကာ ပြည်လမ်းဘက်မှ ထွက်ပါ။"
+      },
+      "ja": {
+        "name": "人民広場と人民公園",
+        "body": "シュエダゴン西側の広い芝生と広場から金色の尖塔を望めます。密集した中心街を歩いたあとに広い景色を楽しめます。",
+        "route": "シュエダゴンに面した側で眺めを楽しみ、園路を歩いてピィ通り側へ出ます。"
+      },
+      "ko": {
+        "name": "인민광장과 공원",
+        "body": "슈웨다곤 서쪽의 넓은 잔디와 광장에서 금빛 첨탑을 볼 수 있습니다. 밀집한 도심을 걸은 뒤 한층 열린 풍경을 만날 수 있습니다.",
+        "route": "슈웨다곤을 바라보는 쪽에서 전망을 즐긴 뒤 공원 길을 걸어 삐 로드 쪽으로 나가세요."
+      }
+    }
+  },
+  {
+    "slug": "inya-lake",
+    "en": "Inya Lake",
+    "zh": "茵雅湖",
+    "address": "Public lakeside access from Pyay Road, Kamayut",
+    "group": "park",
+    "manager": "",
+    "body": "Yangon’s large northern lake gives an open horizon beyond the downtown grid. Plan around a specific public shore section, since the lake has private frontage as well as public access.",
+    "bodyZh": "这座北部大湖拥有开阔水面。湖岸同时有公共地段和私人用地，出发前选准公开入口。",
+    "walk": "Use a signed public approach from Pyay Road and turn back along the same path when the public stretch ends.",
+    "walkZh": "由卑谬路有标识的公共入口前往湖岸，在公共路段尽头原路折返。",
+    "photo": "https://commons.wikimedia.org/wiki/File:Inya_Lake_19_Nov_2009.JPG",
+    "width": 1067,
+    "height": 800,
+    "translations": {
+      "my": {
+        "name": "အင်းလျားကန်",
+        "body": "မြို့မြောက်ပိုင်းရှိ ကန်ကြီးတွင် ရေပြင်ကျယ်ကို မြင်ရသည်။ အများပြည်သူနားနေနိုင်သော ကမ်းပိုင်းနှင့် သီးသန့်ကမ်းပိုင်း နှစ်မျိုးလုံးရှိ၍ အများသုံးဝင်ပေါက်ကို ရွေးပါ။",
+        "route": "ပြည်လမ်းရှိ အများသုံး အမှတ်အသားပါ ဝင်ပေါက်မှ သွားပြီး လမ်းဆုံးတွင် မူလလမ်းအတိုင်း ပြန်လှည့်ပါ။"
+      },
+      "ja": {
+        "name": "インヤー湖",
+        "body": "市の北側に広い水面が広がります。湖岸には公共の区間と私有地があるので、歩ける区間を選んで向かいます。",
+        "route": "ピィ通りの標識のある一般入口を使い、公共区間の終点から来た道を戻ります。"
+      },
+      "ko": {
+        "name": "인야 호수",
+        "body": "도시 북쪽에 넓은 수면이 펼쳐집니다. 공개된 호숫가와 사유지가 함께 있으므로 출발 전에 공개 접근 지점을 고르세요.",
+        "route": "삐 로드에 표시된 공개 진입로를 이용하고 공개 구간 끝에서 왔던 길로 돌아오세요."
+      }
+    }
+  },
+  {
+    "slug": "national-theatre-yangon",
+    "en": "National Theatre of Yangon",
+    "zh": "仰光国家剧院",
+    "address": "Myoma Kyaung Road, Dagon",
+    "group": "civic",
+    "manager": "",
+    "body": "This performing-arts venue has a broad purpose-built façade. Visiting for a performance and viewing the building from the street are two distinct ways to fit it into a Dagon itinerary.",
+    "bodyZh": "剧院有开阔的专用演出场馆立面。到场看演出或从街道看建筑，都可以纳入达贡区行程。",
+    "walk": "Approach from Myoma Kyaung Road and arrange tickets through the event organizer if you are attending a show.",
+    "walkZh": "从缪马学校路靠近剧院；如果来看演出，请通过活动主办方购票。",
+    "photo": "https://commons.wikimedia.org/wiki/File:National_Theatre_of_Yangon.JPG",
+    "width": 960,
+    "height": 720,
+    "translations": {
+      "my": {
+        "name": "ရန်ကုန် အမျိုးသားကဇာတ်ရုံ",
+        "body": "ဖျော်ဖြေပွဲအတွက် သီးသန့်တည်ဆောက်ထားသည့် ကျယ်ဝန်းသော မျက်နှာစာ ရှိသည်။ ပွဲကြည့်ရန် သို့မဟုတ် လမ်းဘက်မှ အဆောက်အအုံကြည့်ရန် ဒဂုံခရီးစဉ်တွင် ထည့်နိုင်သည်။",
+        "route": "မြို့မကျောင်းလမ်းမှ သွားပါ။ ပွဲကြည့်မည်ဆိုလျှင် ပွဲစီစဉ်သူထံ လက်မှတ်ရယူပါ။"
+      },
+      "ja": {
+        "name": "ヤンゴン国立劇場",
+        "body": "舞台芸術のために建てられた劇場で、幅の広い正面が特徴です。公演鑑賞や通りからの外観見学をダゴン地区の散策に組み込めます。",
+        "route": "ミョーマチャウン通りから向かいます。公演に行く場合は主催者からチケットを手配します。"
+      },
+      "ko": {
+        "name": "양곤 국립극장",
+        "body": "공연을 위해 지어진 건물로 폭넓은 정면이 특징입니다. 공연 관람 또는 길에서 보는 외관을 다곤 일정에 넣을 수 있습니다.",
+        "route": "묘마 짜웅 로드에서 접근하세요. 공연을 보려면 주최 측을 통해 표를 구하세요."
+      }
+    }
+  },
+  {
+    "slug": "bengali-sunni-jameh-mosque",
+    "en": "Bengali Sunni Jameh Mosque",
+    "zh": "孟加拉逊尼派聚礼清真寺",
+    "address": "93 Sule Pagoda Road, Kyauktada",
+    "group": "worship",
+    "manager": "",
+    "body": "The mosque stands across from Sule Pagoda. The clustered street frontage makes the proximity of Buddhist and Muslim places of worship visible within a single block.",
+    "bodyZh": "清真寺与苏雷佛塔隔路相望，走过同一个街区就能看到佛教与伊斯兰教礼拜场所彼此相邻。",
+    "walk": "View the façade from the public sidewalk and ask before entering or photographing the prayer space.",
+    "walkZh": "从公共人行道看临街立面；入内或拍摄礼拜空间前先征得同意。",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bengali_Sunni_Jameh_Mosque%2C_Yangon.jpg",
+    "width": 960,
+    "height": 720,
+    "translations": {
+      "my": {
+        "name": "ဘင်္ဂါလီ ဆွန်နီ ဂျာမေဗလီ",
+        "body": "ဗလီသည် ဆူးလေဘုရား၏ တစ်ဖက်ခြမ်း၌ ရှိသည်။ မြို့လယ်လမ်းကွက်တစ်ခုတည်းတွင် ဗုဒ္ဓဘာသာနှင့် အစ္စလာမ် ဝတ်ပြုရာနေရာများ အနီးကပ်တည်ရှိပုံကို မြင်နိုင်သည်။",
+        "route": "အများပြည်သူလူသွားလမ်းမှ မျက်နှာစာကို ကြည့်ပါ။ ဝင်ရန် သို့မဟုတ် ဝတ်ပြုခန်းကို ဓာတ်ပုံရိုက်ရန် ခွင့်တောင်းပါ။"
+      },
+      "ja": {
+        "name": "ベンガル・スンニ・ジャーメ・モスク",
+        "body": "スーレー・パゴダの向かいにあるモスクです。同じ街区を歩くと仏教とイスラム教の礼拝施設が近くにあることが分かります。",
+        "route": "公共の歩道から外観を見ます。内部への立ち入りや礼拝室の撮影は事前に許可を尋ねます。"
+      },
+      "ko": {
+        "name": "벵갈 수니 자메 모스크",
+        "body": "모스크가 술레 파고다 건너에 있습니다. 한 블록을 걸으며 불교와 이슬람 예배 공간이 서로 가까이 자리한 모습을 볼 수 있습니다.",
+        "route": "공공 보도에서 정면을 보고, 안에 들어가거나 예배실을 찍기 전에 허락을 받으세요."
+      }
+    }
+  },
+  {
+    "slug": "gandhi-hall-yangon",
+    "en": "Gandhi Hall Yangon",
+    "zh": "仰光甘地纪念堂",
+    "address": "486 Merchant Street at Bo Aung Kyaw Street, Botahtaung",
+    "group": "civic",
+    "manager": "Mahatma Gandhi Memorial Trust",
+    "body": "The heritage building connects Merchant Street with the history of Yangon’s Indian communities and their civic associations. The corner gives a view of two faces of the building.",
+    "bodyZh": "这座老建筑把商人街与仰光印度社群及其团体的历史联系起来。站在转角能看到两侧立面。",
+    "walk": "Take in the corner elevation and continue toward the old post office along Bo Aung Kyaw Street.",
+    "walkZh": "先看转角立面，再沿波昂觉街往旧邮政总局方向走。",
+    "photo": "https://commons.wikimedia.org/wiki/File:Gandhi_Hall_Yangon_Front.jpg",
+    "width": 960,
+    "height": 526,
+    "translations": {
+      "my": {
+        "name": "ရန်ကုန် ဂန္ဒီခန်းမ",
+        "body": "သမိုင်းဝင်ခန်းမက ကုန်သည်လမ်းနှင့် ရန်ကုန်ရှိ အိန္ဒိယနွယ်ဖွား အသိုက်အဝန်းတို့၏ သမိုင်းကို ဆက်စပ်ပြသည်။ ထောင့်မှ မျက်နှာစာနှစ်ဖက်ကို ကြည့်နိုင်သည်။",
+        "route": "ထောင့်မျက်နှာစာကို ကြည့်ပြီး ဗိုလ်အောင်ကျော်လမ်းအတိုင်း စာတိုက်ကြီးဘက် ဆက်လျှောက်ပါ။"
+      },
+      "ja": {
+        "name": "ヤンゴン・ガンディー記念館",
+        "body": "マーチャント通りと、ヤンゴンのインド系住民や団体の歴史を結ぶ建物です。角から二つの立面を見られます。",
+        "route": "角から外観を見たら、ボーアウンチョー通りを郵便局へ向けて歩きます。"
+      },
+      "ko": {
+        "name": "양곤 간디 기념관",
+        "body": "머천트 스트리트와 양곤 인도계 주민 및 단체의 역사를 이어 주는 건물입니다. 모퉁이에서 두 면을 볼 수 있습니다.",
+        "route": "모퉁이 외관을 보고 보 아웅 쪼 스트리트를 따라 옛 우체국 방향으로 걸으세요."
+      }
+    }
+  },
+  {
+    "slug": "surti-sunni-jamah-mosque",
+    "en": "Surti Sunni Jamah Mosque",
+    "zh": "苏尔蒂逊尼派聚礼清真寺",
+    "address": "224–228 35th Street, Kyauktada",
+    "group": "worship",
+    "manager": "",
+    "body": "The mosque’s façades and towers belong to the trading-street landscape shaped by the Surti Muslim community. It is a separate stop from the Bengali mosque on Sule Pagoda Road.",
+    "bodyZh": "清真寺的立面与塔楼融入苏尔蒂穆斯林社群留下的商贸街景。它位于 35 街，与苏雷佛塔路上的孟加拉清真寺是两处独立地点。",
+    "walk": "Turn onto 35th Street for the mosque and step aside from the entrance during prayers.",
+    "walkZh": "转入 35 街前往清真寺，礼拜时给入口通道留出空间。",
+    "photo": "https://commons.wikimedia.org/wiki/File:2016_Rangun%2C_Meczet_Surti_Sunni_Jamah_%2801%29.jpg",
+    "width": 960,
+    "height": 709,
+    "translations": {
+      "my": {
+        "name": "ဆူရတီ ဆွန်နီ ဂျာမေဗလီ",
+        "body": "ဗလီ၏ မျက်နှာစာနှင့် မျှော်စင်တို့သည် ဆူရတီမွတ်စလင်အသိုက်အဝန်း၏ ကုန်သွယ်လမ်းမ ရှုခင်းတွင် ပါဝင်သည်။ ဆူးလေဘုရားလမ်းရှိ ဘင်္ဂါလီဗလီနှင့် သီးခြားနေရာဖြစ်သည်။",
+        "route": "၃၅ လမ်းသို့ ချိုးဝင်ပါ။ ဝတ်ပြုချိန်တွင် ဝင်ပေါက်ဘေးသို့ ရွှေ့၍ လမ်းဖယ်ပေးပါ။"
+      },
+      "ja": {
+        "name": "スルティ・スンニ・ジャマー・モスク",
+        "body": "スルティ系ムスリムの商人社会が築いた街並みに、モスクの正面と塔が溶け込んでいます。スーレー通りのベンガル・モスクとは別の場所です。",
+        "route": "35番通りへ入り、礼拝の時間には出入口を空けて見学します。"
+      },
+      "ko": {
+        "name": "수르티 수니 자마 모스크",
+        "body": "수르티 무슬림 공동체가 형성한 상업 거리 풍경에 모스크 정면과 탑이 어우러집니다. 술레 파고다 로드의 벵갈 모스크와는 별개입니다.",
+        "route": "35번가로 들어가 모스크를 찾고, 예배 시간에는 출입구를 비워 주세요."
+      }
+    }
+  }
+]

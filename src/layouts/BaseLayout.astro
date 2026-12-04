@@ -19,9 +19,10 @@ interface Props {
    * 避免 hreflang 指向尚未创建的页面。缺省时按 path 由 buildAlternates 推导全部语种。
    */
   alternates?: Record<string, string>;
+  socialImage?: { path: string; alt: string; width: number; height: number };
 }
 
-const { title, description, path = '', robots, entityLd = true, alternates } = Astro.props;
+const { title, description, path = '', robots, entityLd = true, alternates, socialImage } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const htmlLang = htmlLangAttr(lang);
 const alts = alternates ?? buildAlternates(path);
@@ -38,8 +39,8 @@ const hreflangLinks = Object.entries(alts).map(([code, href]) => ({
 // 站点与实体绑定（见 src/config.ts 变量表）
 const siteUrl = siteConfig.baseUrl.replace(/\/+$/, '');
 const abs = (p: string) => `${siteUrl}${p.startsWith('/') ? p : '/' + p}`;
-const ogImage = abs(entityConfig.heroImage);
-const heroAlt = `${entityConfig.attractionFullName} in ${entityConfig.cityName}`;
+const ogImage = abs(socialImage?.path ?? entityConfig.heroImage);
+const heroAlt = socialImage?.alt ?? `${entityConfig.attractionFullName} in ${entityConfig.cityName}`;
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -144,8 +145,8 @@ const breadcrumbLd = (() => {
     <meta property="og:locale" content={ogLocale[lang] ?? lang} />
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:alt" content={heroAlt} />
-    <meta property="og:image:width" content={String(entityConfig.heroImageWidth)} />
-    <meta property="og:image:height" content={String(entityConfig.heroImageHeight)} />
+    <meta property="og:image:width" content={String(socialImage?.width ?? entityConfig.heroImageWidth)} />
+    <meta property="og:image:height" content={String(socialImage?.height ?? entityConfig.heroImageHeight)} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
@@ -192,7 +193,7 @@ const breadcrumbLd = (() => {
     <slot name="head" />
   </head>
   <body class="min-h-screen">
-    <Header />
+    <Header alternateUrls={alternates} />
     <NoticeBanner />
     <main>
       <slot />
