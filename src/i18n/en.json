@@ -21,7 +21,7 @@
     "toggleTheme": "Toggle theme"
   },
   "nonprofitBanner": {
-    "text": "This is a non-profit independent guide put together by travel enthusiasts, offering the most objective visitor information on Sule Pagoda free of charge, affiliated with no organization.",
+    "text": "This is a independent guide put together by travel enthusiasts, offering the most objective visitor information on Sule Pagoda free of charge, affiliated with no organization.",
     "dataSource": "All information on this site is cross-checked against public materials from the Ministry of Hotels and Tourism (Myanmar) and the Yangon Region Government, with no commercial endorsements."
   },
   "mission": {
@@ -554,7 +554,7 @@
   },
   "footer": {
     "siteName": "Sule Pagoda (Yangon, Myanmar)",
-    "rights": "© 2026 Sule Pagoda Guide — an independent non-profit visitor-information project. All rights reserved.",
+    "rights": "© 2026 Sule Pagoda Guide — an independent visitor-information project. All rights reserved.",
     "mission": {
       "title": "Our Mission",
       "text": "So that every traveler to downtown Yangon won't miss this golden pagoda that has stood at the city's heart for two millennia, we have gathered scattered official information into this guide — to give you the purest experience of 'in the city center, gazing at the pagoda, and setting the mind at ease'."
@@ -571,7 +571,7 @@
       { "name": "Yangon Region Government", "url": "https://www.yangonregion.gov.mm" },
       { "name": "Tourism Myanmar", "url": "https://tourism.gov.mm" }
     ],
-    "disclaimer": "This website is an independent non-profit visitor-information project. We are not affiliated with any government agency or official organization.",
+    "disclaimer": "This website is an independent visitor-information project. We are not affiliated with any government agency or official organization.",
     "dataSource": "Information cited on this site is cross-checked against public materials from the Ministry of Hotels and Tourism and the Yangon Region Government, with no commercial endorsements.",
     "dataSourceLabel": "Data Source",
     "imageCopyright": "Image rights: all images displayed on this website remain the property and copyright of their respective photographers."
@@ -608,7 +608,7 @@
       },
       {
         "heading": "2. Use of Service",
-        "content": "This website is an independent non-profit visitor-information project. The information provided is for general informational purposes only. You agree to use the website responsibly and lawfully."
+        "content": "This website is an independent visitor-information project. The information provided is for general informational purposes only. You agree to use the website responsibly and lawfully."
       },
       {
         "heading": "3. Intellectual Property",
@@ -845,7 +845,7 @@
         "text": "Sule Pagoda didn't erase the faith background but, through the body and signage, lets the public sense what this land has been through while visiting.",
         "items": [
           "Story depth and viewing experience complete in one place.",
-          "Exactly the value a non-profit science site should amplify."
+          "Exactly the value an independent educational site should amplify."
         ]
       }
     ]
@@ -1041,7 +1041,7 @@
   },
   "sources": {
     "title": "Sources & References",
-    "subtitle": "Every fact on this page is cross-checked against the public sources listed below. This is an independent, non-profit visitor guide and is not affiliated with any official body.",
+    "subtitle": "Every fact on this page is cross-checked against the public sources listed below. This is an independent visitor guide and is not affiliated with any official body.",
     "ratingLabel": "Visitor rating",
     "ratingValue": "4.4 / 5 · 6,618 Google reviews",
     "ratingNote": "Rating and review count are taken from Google Maps at the time of the latest update (October 2026) and may change.",
@@ -1051,7 +1051,7 @@
       { "name": "Ministry of Hotels and Tourism, Myanmar", "desc": "Official tourism portal of Myanmar", "url": "https://www.tourism.gov.mm" },
       { "name": "Yangon Region Government", "desc": "Official regional government portal", "url": "https://www.yangonregion.gov.mm" },
       { "name": "Wikipedia — Sule Pagoda", "desc": "History, legend and architectural background", "url": "https://en.wikipedia.org/wiki/Sule_Pagoda" },
-      { "name": "Open-Meteo", "desc": "Live weather and sunset data used by the light planner on this page", "url": "https://open-meteo.com" }
+      {"name":"DMH","desc":"Official forecast","url":"https://moezala.gov.mm/en/"}
     ],
     "officialNote": "For official updates and regional tourism information, visit the Myanmar / Yangon Region official tourism portal.",
     "officialLinkLabel": "Myanmar / Yangon Region Official Tourism Portal",

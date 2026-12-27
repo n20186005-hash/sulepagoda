@@ -1,24 +1,15 @@
 ---
 import { getI18n } from '../i18n/ui';
-import { getWeather, conditionIcon, conditionKey, clockFromIso, shiftClock } from '../lib/weather';
+import { forecastText } from '../lib/official-forecast';
 
-const { messages } = getI18n(Astro.url);
+const { lang, messages } = getI18n(Astro.url);
+const copy = forecastText(lang);
 const h = messages.hero;
 const facts = h.quickFacts ?? [];
 const factsSource = h.factsSource ?? {};
 const live = h.liveInfo ?? {};
 const planner = h.sunsetPlanner ?? {};
 
-const weather = await getWeather();
-const conditions: Record<string, string> = messages.weather?.conditions ?? {};
-
-const weatherIcon = weather ? conditionIcon[conditionKey(weather.current.weatherCode)] : '🌤️';
-const weatherText = weather
-  ? `${conditions[conditionKey(weather.current.weatherCode)] ?? ''} ${weather.current.temperature}°C`.trim()
-  : '—';
-const sunsetText = weather ? clockFromIso(weather.today.sunset) : '—';
-const arriveText = weather ? shiftClock(sunsetText, -60) : '—';
-const blueHourText = weather ? `${sunsetText}–${shiftClock(sunsetText, 30)}` : '—';
 ---
 
 <section id="overview" class="relative min-h-[84vh] sm:min-h-[90vh] flex items-center justify-center text-center overflow-hidden">
@@ -75,18 +66,18 @@ const blueHourText = weather ? `${sunsetText}–${shiftClock(sunsetText, 30)}` :
     )}
 
     <!-- Live data widget -->
-    <div class="flex justify-center mb-6">
+    <div data-hero-weather class="flex justify-center mb-6">
       <a href="#weather" class="inline-flex items-center gap-4 px-5 py-2.5 rounded-full transition hover:bg-white/20" style="background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2); backdrop-filter: blur(8px);">
         <div class="flex items-center gap-2 text-sm text-white/90">
-          <span class="text-base" aria-hidden="true">{weatherIcon}</span>
+          <span class="text-base" aria-hidden="true">🌤️</span>
           <span>{live.weather}</span>
-          <span class="font-medium">{weatherText}</span>
+          <span class="font-medium">{copy.label}</span>
         </div>
         <div class="w-px h-4 bg-white/20"></div>
         <div class="flex items-center gap-2 text-sm text-white/90">
           <span class="text-base">🌅</span>
           <span>{live.sunset}</span>
-          <span class="font-medium">{sunsetText}</span>
+          <span class="font-medium">{copy.sunset}</span>
         </div>
       </a>
     </div>
@@ -131,16 +122,16 @@ const blueHourText = weather ? `${sunsetText}–${shiftClock(sunsetText, 30)}` :
               <path d="M0,34 C40,34 60,30 110,18 C150,9 175,7 200,12 C230,18 260,30 320,33" fill="none" stroke="url(#lightWave)" stroke-width="3" stroke-linecap="round"/>
               <circle cx="200" cy="12" r="3.5" fill="#fff"/>
             </svg>
-            {planner.lightCaption && <p class="text-[10px] uppercase tracking-[0.18em] mt-1 text-white/55">{planner.lightCaption}</p>}
+            <p data-weather-caption class="text-[10px] uppercase tracking-[0.18em] mt-1 text-white/55">{copy.caption}</p>
           </div>
           <div class="grid grid-cols-2 gap-3 shrink-0">
             <div class="rounded-2xl px-4 py-3" style="background: rgba(15,32,21,0.28);">
               <p class="text-xs uppercase tracking-[0.18em] text-white/65">{planner.arriveLabel}</p>
-              <p class="text-xl font-semibold text-white mt-1">{arriveText}</p>
+              <p id="sunset-arrive-time" data-weather-estimate class="text-xl font-semibold text-white mt-1">{copy.arrive}</p>
             </div>
             <div class="rounded-2xl px-4 py-3" style="background: rgba(15,32,21,0.28);">
               <p class="text-xs uppercase tracking-[0.18em] text-white/65">{planner.blueHourLabel}</p>
-              <p class="text-xl font-semibold text-white mt-1">{blueHourText}</p>
+              <p id="blue-hour-window" data-weather-estimate class="text-xl font-semibold text-white mt-1">{copy.sunset}</p>
             </div>
           </div>
         </div>
